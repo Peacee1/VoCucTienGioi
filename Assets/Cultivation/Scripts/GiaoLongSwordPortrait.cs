@@ -39,6 +39,18 @@ public sealed class GiaoLongSwordPortrait : MonoBehaviour
         {
             height = ExpeditionPlayerVisual.SwordHeight / .14f;
             aspect = orbitAspect;
+            // The hall blade is larger and circles more slowly than an expedition strike.
+            var trail = aura.FlightTrail;
+            if (trail)
+            {
+                trail.time = 1.1f;
+                trail.widthMultiplier = Mathf.Clamp(trail.widthMultiplier * HallSwordScale, height * .025f, height * .12f);
+                trail.minVertexDistance = height / 512f;
+                trail.numCornerVertices = 3;
+                trail.enabled = true;
+                trail.emitting = false;
+                trail.Clear();
+            }
             Vector2 pivotOffset = bounds.center - aura.transform.position;
             Vector2 extents = bounds.extents;
             float clearance = new Vector2(Mathf.Abs(pivotOffset.x) + extents.x,
