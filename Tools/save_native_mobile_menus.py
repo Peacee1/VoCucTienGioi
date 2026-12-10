@@ -1,7 +1,7 @@
 from pathlib import Path
 import re,json,shutil
 root=Path(r'C:/Users/Admin/Ghep doi tik tok');scene=root/'Assets/Scenes/Mobile/KhuTapDich.unity';original=scene.read_text(encoding='utf-8-sig')
-helpers=(root/'tools/save_native_inventory_scene.py').read_text(encoding='utf-8-sig');exec(helpers[:helpers.index("base='Assets/Resources/Mobile/UI/Inventory/'")])
+helpers=(root/'tools/save_native_inventory_scene.py').read_text(encoding='utf-8-sig');exec(helpers[:helpers.index("base='Assets/Resources/TuiDo/Sprites/'")])
 s=original;seq=2200000000;nodes=[];out=[]
 parts=re.split(r'(?=^--- !u!)',s,flags=re.M);parts=[b for b in parts if not(re.match(r'--- !u!\d+ &(\d+)',b) and 2200000000<int(re.match(r'--- !u!\d+ &(\d+)',b)[1])<2200100000)];s=''.join(parts);s=re.sub(r'^  - \{fileID: 2200\d+\}\n','',s,flags=re.M)
 backup=root/'MigrationReports/2026-11-22-native-all-ui';backup.mkdir(exist_ok=True)
@@ -38,8 +38,8 @@ def scroll(parent,height=744):
 menus=canvas('Mobile Menus UI',19);roots=[menus]
 keys=['Character','Equipment','Wings','Mounts','Relics','Titles','Outfits','Skills','Enhancement','Sect','Crystals'];labels=['Nhân Vật','Trang bị','Cánh','Tọa Kỵ','Pháp Bảo','Danh Hiệu','Ngoại Trang','Kĩ Năng','Cường Hóa','Tông Môn','Huyền Tinh']
 for key,title in zip(keys,labels):
- p=Node(key,menus,stretch=True,active=0);Node('Painted Background',p,stretch=True).raw('Assets/Resources/Mobile/UI/Inventory/InventoryBackground.png');d=Node('Layout',p,w=430,h=932,center=True,scale=2.05)
- back=Node('Back Artwork',d,12,24,84,64);back.raw('Assets/Resources/Mobile/UI/Inventory/Button-Back.png',(391/1835,18/857,1065/1835,813/857),ray=0)
+ p=Node(key,menus,stretch=True,active=0);Node('Painted Background',p,stretch=True).raw('Assets/Resources/TuiDo/Sprites/InventoryBackground.png');d=Node('Layout',p,w=430,h=932,center=True,scale=2.05)
+ back=Node('Back Artwork',d,12,24,84,64);back.raw('Assets/Resources/TuiDo/Sprites/Button-Back.png',(391/1835,18/857,1065/1835,813/857),ray=0)
  hit=Node('Back',d,12,24,84,30);hit.button(hit.raw(color='{r: 0, g: 0, b: 0, a: 0}'));d.label('Title',title.upper(),100,24,310,48,22,color=gold);d.label('Feedback','',16,894,398,32,10,color=jade)
  if key!='Character':d.label('Subtitle','Linh Khê Tông',16,91,230,24,11,color=jade)
  if key=='Character':

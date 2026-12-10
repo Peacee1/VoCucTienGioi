@@ -67,7 +67,7 @@ def scroll(name,parent,x,y,w,h):
 
 questguid=re.search(r'guid: (\w+)',Path('Assets/Cultivation/Scripts/MobileQuestBoard.cs.meta').read_text())[1]
 boardid=next(k for k,d in docs.items() if d.get('MonoBehaviour',{}).get('m_Script',{}).get('guid')==questguid);board=docs[boardid]['MonoBehaviour'];detailgo=docs[board['details']['fileID']]['GameObject'];detail=detailgo['m_Component'][0]['component']['fileID']
-inv=lambda n:'Assets/Resources/Mobile/UI/Inventory/'+n+'.png'
+inv=lambda n:'Assets/Resources/TuiDo/Sprites/'+n+'.png'
 rootid=rect('Quest Interaction',0,0,0,406,780);stretch(rootid)
 previous=button('Previous',rootid,inv('Button-Previous'),24,-669,84,31);page=label('Page',rootid,'1 / 1',140,-669,126,30,14,align=4);nxt=button('Next',rootid,inv('Button-Next'),298,-669,84,31)
 sel=rect('Selection',rootid,8,-62,390,642,False);art(sel,color={'r':.03,'g':.09,'b':.12,'a':1},ray=True)

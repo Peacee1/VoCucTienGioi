@@ -29,6 +29,13 @@ public static class GameResources
                 return "CuongHoa/Sprites/" + key.Substring(split + 1);
             case "Mobile/UI/Equipment":
                 return "TrangBi/Prefabs/" + key.Substring(split + 1);
+            case "Mobile/UI/Inventory":
+                if (typeof(T) == typeof(Shader)) return "TuiDo/Shaders/" + key.Substring(split + 1);
+                if (key == "Mobile/UI/Inventory/EquipmentIconBounds") return "TuiDo/Data/" + key.Substring(split + 1);
+                return "TuiDo/Sprites/" + key.Substring(split + 1);
+            case "Mobile/UI/Inventory/Rarity":
+                if (key == "Mobile/UI/Inventory/Rarity/Generation-Manifest" || key == "Mobile/UI/Inventory/Rarity/RaritySlotConfig") return "TuiDo/Data/Rarity/" + key.Substring(split + 1);
+                return "TuiDo/Sprites/Rarity/" + key.Substring(split + 1);
             case "Mobile/UI/Mail":
                 if (typeof(T) == typeof(GameObject)) return "Thu/Prefabs/" + key.Substring(split + 1);
                 return "Thu/Sprites/" + key.Substring(split + 1);

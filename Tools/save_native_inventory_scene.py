@@ -49,7 +49,7 @@ class Node:
   n=Node(name,self,x,y,w,h);g=n.raw(asset,uv,color='{r: 1, g: 1, b: 1, a: 1}' if asset else '{r: 0.09, g: 0.23, b: 0.27, a: 1}');n.button(g)
   if text is not None:n.label('Label',text,3,0,w-6,h,12,4)
   return n
-base='Assets/Resources/Mobile/UI/Inventory/'
+base='Assets/Resources/TuiDo/Sprites/'
 canvas=Node('Inventory Scene UI',center=True)
 i=uid();canvas.components.append(i)
 canvasblock=next(b for b in allblocks if b.startswith('--- !u!223 '));canvasblock=re.sub(r'^--- !u!223 &\d+',f'--- !u!223 &{i}',canvasblock);canvasblock=field(canvasblock,'m_GameObject',ref(canvas.go));canvasblock=field(canvasblock,'m_SortingOrder',20);canvasblock=field(canvasblock,'m_Camera',ref(0));out.append(canvasblock)

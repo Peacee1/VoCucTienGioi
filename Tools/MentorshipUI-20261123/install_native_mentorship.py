@@ -66,7 +66,7 @@ def scroll(name,parent,x,y,w,h):
  v=copy.deepcopy(scroll_template);v.update(m_Content={'fileID':content},m_Horizontal=0,m_Vertical=1,m_MovementType=2,m_Elasticity=.1,m_Inertia=1,m_DecelerationRate=.135,m_ScrollSensitivity=30,m_Viewport={'fileID':rid},m_HorizontalScrollbar={'fileID':0},m_VerticalScrollbar={'fileID':0},m_OnValueChanged={'m_PersistentCalls':{'m_Calls':[]}});comp(rid,114,'MonoBehaviour',v);return rid,content
 
 mentor=lambda n:'Assets/Resources/SuDo/Sprites/Mentorship-'+n+'.png'
-inv=lambda n:'Assets/Resources/Mobile/UI/Inventory/'+n+'.png'
+inv=lambda n:'Assets/Resources/TuiDo/Sprites/'+n+'.png'
 def ratio(path):
  im=Image.open(path).convert('RGBA');l,t,r,b=im.getchannel('A').point(lambda a:255 if a>24 else 0).getbbox();return (r-l)/(b-t)
 def fitart(name,parent,path,x,y,w):
