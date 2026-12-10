@@ -15,7 +15,7 @@ public class CultivationTitleFx : MonoBehaviour
     float nextBurst,burst;
     int count;
     static readonly Dictionary<string,Texture2D> textures=new Dictionary<string,Texture2D>();
-    static Texture2D Load(string name){if(!textures.TryGetValue(name,out var t)){t=Resources.Load<Texture2D>("Shared/Cultivation/"+name);textures[name]=t;}return t;}
+    static Texture2D Load(string name){if(!textures.TryGetValue(name,out var t)){t=GameResources.Load<Texture2D>("Shared/Cultivation/"+name);textures[name]=t;}return t;}
     RawImage Add(string asset)
     {
         var im=new GameObject(asset,typeof(RawImage)).GetComponent<RawImage>();im.transform.SetParent(transform,false);im.texture=Load(asset);im.raycastTarget=false;effects.Add(im);return im;

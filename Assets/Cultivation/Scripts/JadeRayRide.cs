@@ -9,7 +9,7 @@ public sealed class JadeRayRide : MonoBehaviour
     SortingGroup group;
     static GameObject Spawn(Transform parent)
     {
-        var art=Resources.Load<WaterPalaceArt>("Mobile/UI/Mounts/WaterPalaceArt");
+        var art=GameResources.Load<WaterPalaceArt>("Mobile/UI/Mounts/WaterPalaceArt");
         return Instantiate(art.ride,parent,false);
     }
 

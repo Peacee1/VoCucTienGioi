@@ -31,7 +31,7 @@ public sealed class SpiritSwordAura : MonoBehaviour
         if (!prefabs[index])
         {
             string folder = index < 3 ? "Mobile/UI/Expedition/FX/" : "LinhThu/Prefabs/SwordAura/";
-            var asset = Resources.Load<GameObject>(folder + names[index]);
+            var asset = GameResources.Load<GameObject>(folder + names[index]);
             if (asset) prefabs[index] = asset.GetComponent<SpiritSwordAura>();
         }
         return prefabs[index];

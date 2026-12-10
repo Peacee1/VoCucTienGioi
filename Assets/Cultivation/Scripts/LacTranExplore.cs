@@ -22,7 +22,7 @@ public sealed class LacTranExplore : MonoBehaviour
         var state = MobileServantArea.CurrentProfile?.character;
         string gender = state?.Gender == 1 ? "Female" : "Male";
         body.sprite = (state == null ? null : CultivationAppearances.Outfit(state))
-                   ?? Resources.Load<Sprite>($"Mobile/Characters/LinhKhe/LinhKhe-{gender}-LuyenKhi");
+                   ?? GameResources.Load<Sprite>($"Mobile/Characters/LinhKhe/LinhKhe-{gender}-LuyenKhi");
         if (body.sprite)
             body.transform.localScale = Vector3.one * (2f / Mathf.Max(.01f, body.sprite.bounds.size.y));
         body.transform.position = new Vector3(destination.x, destination.y, -1);

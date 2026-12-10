@@ -103,7 +103,7 @@ public sealed class ExpeditionPlayerVisual : MonoBehaviour
         var name = new GameObject("Bảng tên", typeof(TextMesh)).GetComponent<TextMesh>();
         name.transform.SetParent(root, false);
         name.transform.localPosition = new Vector3(0, nameplateOffsetY, 0);
-        name.font = Resources.Load<Font>("Shared/Cultivation/Fonts/BeVietnamPro-SemiBold")
+        name.font = GameResources.Load<Font>("Shared/Cultivation/Fonts/BeVietnamPro-SemiBold")
             ?? Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
         name.richText = false;
         name.text = state.displayName;
@@ -179,9 +179,9 @@ public sealed class ExpeditionPlayerVisual : MonoBehaviour
 
     internal Sprite Load(string path)
     {
-        var sprite = Resources.Load<Sprite>(path);
+        var sprite = GameResources.Load<Sprite>(path);
         if (sprite) return sprite;
-        var texture = Resources.Load<Texture2D>(path) ?? MobileDownloadArt.Load<Texture2D>(path);
+        var texture = GameResources.Load<Texture2D>(path) ?? MobileDownloadArt.Load<Texture2D>(path);
         if (!texture) return null;
         sprite = Sprite.Create(texture, new Rect(0, 0, texture.width, texture.height), Vector2.one * .5f, 100);
         ownedSprites.Add(sprite);
@@ -191,7 +191,7 @@ public sealed class ExpeditionPlayerVisual : MonoBehaviour
     internal Canvas DrawTitle(Transform root, string id, float nameplateY, int order)
     {
         if (string.IsNullOrEmpty(id) || id == "none") return null;
-        var asset = Resources.Load<GameObject>("Mobile/UI/Titles/" + id);
+        var asset = GameResources.Load<GameObject>("Mobile/UI/Titles/" + id);
         var prefab = asset ? asset.GetComponent<MobileTitlePrefabFx>() : null;
         if (!prefab || !prefab.badge) return null;
         var size = prefab.badge.rectTransform.sizeDelta;

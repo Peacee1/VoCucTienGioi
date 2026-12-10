@@ -23,7 +23,7 @@ public static class CultivationNameFonts
         fallbackFonts=new List<TMP_FontAsset>();
         foreach(string file in new[]{"NotoSansTaiViet-Regular","NotoSansNewTaiLue","seguihis","seguisym","seguiemj"})
         {
-            Font source=Resources.Load<Font>("Shared/Cultivation/Fonts/"+file);
+            Font source=GameResources.Load<Font>("Shared/Cultivation/Fonts/"+file);
             if(source==null)continue;
             TMP_FontAsset asset=TMP_FontAsset.CreateFontAsset(source,90,9,
                 UnityEngine.TextCore.LowLevel.GlyphRenderMode.SDFAA,1024,1024,

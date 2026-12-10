@@ -196,7 +196,7 @@ public sealed partial class MobileGameMenus
         };
         if (displayedSectBanner != banner)
         {
-            var texture = Resources.Load<Texture2D>("Mobile/UI/Sect/Sect-Banner-" + banner);
+            var texture = GameResources.Load<Texture2D>("Mobile/UI/Sect/Sect-Banner-" + banner);
             if (texture)
             {
                 SectControl<RawImage>("Sect Crest Backdrop").texture = texture;

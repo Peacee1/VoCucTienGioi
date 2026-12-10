@@ -24,8 +24,8 @@ public sealed class MobileJoystick : MonoBehaviour,IPointerDownHandler,IDragHand
         if(visual&&!knob)knob=visual.Find("Handle") as RectTransform;
         if(!visual||!knob)return;
         string prefix="Mobile/UI/Expedition/Joystick-"+sect;
-        SetArt(visual.GetComponent<Image>(),Resources.Load<Sprite>(prefix+"-Base"));
-        SetArt(knob.GetComponent<Image>(),Resources.Load<Sprite>(prefix+"-Handle"));
+        SetArt(visual.GetComponent<Image>(),GameResources.Load<Sprite>(prefix+"-Base"));
+        SetArt(knob.GetComponent<Image>(),GameResources.Load<Sprite>(prefix+"-Handle"));
     }
     static void SetArt(Image image,Sprite sprite)
     {

@@ -330,7 +330,7 @@ public sealed class ExpeditionTerrain : MonoBehaviour
 
         var floor=new Material(ExpeditionGroundCover.Plains){name="Forest Leaf Litter"};
 
-        floor.mainTexture=Resources.Load<Texture2D>("Mobile/Expedition/Map/Textures/ForestFloor");
+        floor.mainTexture=GameResources.Load<Texture2D>("Mobile/Expedition/Map/Textures/ForestFloor");
 
         floor.mainTexture.wrapMode=TextureWrapMode.Mirror;
 
@@ -450,7 +450,7 @@ public sealed class ExpeditionTerrain : MonoBehaviour
 
         // Immortal tree sprites include their complete canopy.
 
-        for(int i=0;i<sprites.Length;i++)sprites[i]=Resources.Load<Sprite>("Mobile/Expedition/Map/Terrain/"+(i>=4?"SpiritFern":i==2?"SpiritBlossom":i==3?"SpiritPine":"ForestBanyan"));
+        for(int i=0;i<sprites.Length;i++)sprites[i]=GameResources.Load<Sprite>("Mobile/Expedition/Map/Terrain/"+(i>=4?"SpiritFern":i==2?"SpiritBlossom":i==3?"SpiritPine":"ForestBanyan"));
 
         var random=new System.Random(Random.Range(1,int.MaxValue));
 
@@ -858,7 +858,7 @@ public sealed class ExpeditionTerrain : MonoBehaviour
 
         var renderer=root.AddComponent<MeshRenderer>();
 
-        var shader=Resources.Load<Shader>("Mobile/Expedition/Map/Shaders/ZooPaintedSurface");
+        var shader=GameResources.Load<Shader>("Mobile/Expedition/Map/Shaders/ZooPaintedSurface");
 
         if(shader&&shader.isSupported)
 
@@ -914,7 +914,7 @@ public sealed class ExpeditionTerrain : MonoBehaviour
 
         float size=Random.Range(.7f,1.4f);
 
-        var sprite=Resources.Load<Sprite>("Mobile/Expedition/Map/Props/CoastalCactus");
+        var sprite=GameResources.Load<Sprite>("Mobile/Expedition/Map/Props/CoastalCactus");
 
         if(!sprite)return;
 
@@ -940,9 +940,9 @@ public sealed class ExpeditionTerrain : MonoBehaviour
 
         var life=new Sprite[8];
 
-        for(int i=0;i<plants.Length;i++)plants[i]=Resources.Load<Sprite>($"Mobile/Expedition/Map/Props/Undergrowth{i:00}");
+        for(int i=0;i<plants.Length;i++)plants[i]=GameResources.Load<Sprite>($"Mobile/Expedition/Map/Props/Undergrowth{i:00}");
 
-        for(int i=0;i<life.Length;i++)life[i]=Resources.Load<Sprite>($"Mobile/Expedition/Map/Props/ForestLife{i:00}");
+        for(int i=0;i<life.Length;i++)life[i]=GameResources.Load<Sprite>($"Mobile/Expedition/Map/Props/ForestLife{i:00}");
 
         for(int row=0;row<MapRows;row++)
 
@@ -1011,7 +1011,7 @@ public sealed class ExpeditionTerrain : MonoBehaviour
 
     {
 
-        var shader=Resources.Load<Shader>("Mobile/Expedition/Map/Shaders/ZooForestMist");
+        var shader=GameResources.Load<Shader>("Mobile/Expedition/Map/Shaders/ZooForestMist");
 
         if(!shader||!shader.isSupported)return;
 
@@ -1191,7 +1191,7 @@ public sealed class ExpeditionTerrain : MonoBehaviour
 
         {
 
-            var shader=Resources.Load<Shader>("Mobile/Expedition/Map/Shaders/ZooWater");
+            var shader=GameResources.Load<Shader>("Mobile/Expedition/Map/Shaders/ZooWater");
 
             if(!shader||!shader.isSupported)return;
 
@@ -1479,7 +1479,7 @@ public sealed class ExpeditionTerrain : MonoBehaviour
 
         };
 
-        var sprite=Resources.Load<Sprite>("Mobile/Expedition/Map/Props/SavannaRock"+style);
+        var sprite=GameResources.Load<Sprite>("Mobile/Expedition/Map/Props/SavannaRock"+style);
 
         if(!sprite)return;
 
@@ -1533,7 +1533,7 @@ public sealed class ExpeditionTerrain : MonoBehaviour
 
             };
 
-            var grassSprite=Resources.Load<Sprite>("Mobile/Expedition/Map/Terrain/"+(style==3?"SpiritFern":"SpiritGrass"));
+            var grassSprite=GameResources.Load<Sprite>("Mobile/Expedition/Map/Terrain/"+(style==3?"SpiritFern":"SpiritGrass"));
 
             if(grassSprite){var blade=AddSavannaSprite(tuft.transform,grassSprite,0,seed%2==0,true);tuft.transform.localScale*=2.1f/grassSprite.bounds.size.x;tuft.AddComponent<UnityEngine.Rendering.SortingGroup>().sortingOrder=DepthOrder(blade.bounds.min.y);}
 
@@ -1556,7 +1556,7 @@ public sealed class ExpeditionTerrain : MonoBehaviour
 
         };
 
-        var trunk=Resources.Load<Sprite>("Mobile/Expedition/Map/Terrain/"+(style==5?"GrasslandGinkgo":style==7?"ForestBanyan":"SpiritPine"));
+        var trunk=GameResources.Load<Sprite>("Mobile/Expedition/Map/Terrain/"+(style==5?"GrasslandGinkgo":style==7?"ForestBanyan":"SpiritPine"));
 
         Sprite leaves=null;
 
@@ -1607,7 +1607,7 @@ public sealed class ExpeditionTerrain : MonoBehaviour
 
         {
 
-            var shader=Resources.Load<Shader>("Mobile/Expedition/Map/Shaders/ChickenCartoon");
+            var shader=GameResources.Load<Shader>("Mobile/Expedition/Map/Shaders/ChickenCartoon");
 
             savannaTreeMaterial=new Material(shader){name="Savanna Solid"};
 
@@ -1712,7 +1712,7 @@ public sealed class ExpeditionTerrain : MonoBehaviour
 
         var soil=new Material(ExpeditionGroundCover.Plains){name="Plains Dry Soil"};
 
-        var drySoil=Resources.Load<Texture2D>("Mobile/Expedition/Map/Textures/PlainsDrySoil");
+        var drySoil=GameResources.Load<Texture2D>("Mobile/Expedition/Map/Textures/PlainsDrySoil");
 
         if(drySoil)drySoil.wrapMode=TextureWrapMode.Mirror;
 
@@ -1724,7 +1724,7 @@ public sealed class ExpeditionTerrain : MonoBehaviour
 
         renderer.sortingOrder=-100;
 
-        var dustShader=Resources.Load<Shader>("Mobile/Expedition/Map/Shaders/ZooForestMist");
+        var dustShader=GameResources.Load<Shader>("Mobile/Expedition/Map/Shaders/ZooForestMist");
 
         if(!dustShader||!dustShader.isSupported)return;
 

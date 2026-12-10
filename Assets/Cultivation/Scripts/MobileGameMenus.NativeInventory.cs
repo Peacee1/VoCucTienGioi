@@ -182,10 +182,10 @@ public sealed partial class MobileGameMenus
 
   int waterIndex=key switch {"bichThuyGiao"=>0,"kimLanNgu"=>1,"huyenGiapGiai"=>2,"ngocTraiVanXa"=>3,_=>-1};
   if(waterIndex>=0){
-   if(!waterPalaceArt)waterPalaceArt=Resources.Load<WaterPalaceArt>("Mobile/UI/Mounts/WaterPalaceArt");
+   if(!waterPalaceArt)waterPalaceArt=GameResources.Load<WaterPalaceArt>("Mobile/UI/Mounts/WaterPalaceArt");
    if(waterPalaceArt&&waterPalaceArt.members.Length>waterIndex)return textures[key]=waterPalaceArt.members[waterIndex];
   }
-  var t=(key.StartsWith("Mobile/Expedition/Mounts/",StringComparison.Ordinal)?Resources.Load<Texture2D>(key):null)??MobileDownloadArt.Load<Texture2D>("Mobile/UI/Skills/Banners/"+key)??MobileDownloadArt.Load<Texture2D>("Mobile/UI/Portraits/"+key)??MobileDownloadArt.Load<Texture2D>("Shared/Cultivation/"+key)??MobileDownloadArt.Load<Texture2D>("Mobile/Characters/Wings/"+key)??MobileDownloadArt.Load<Texture2D>("Shared/Cultivation/Mounts/"+key)??MobileDownloadArt.Load<Texture2D>("Shared/Cultivation/Equipment/"+key);
+  var t=(key.StartsWith("Mobile/Expedition/Mounts/",StringComparison.Ordinal)?GameResources.Load<Texture2D>(key):null)??MobileDownloadArt.Load<Texture2D>("Mobile/UI/Skills/Banners/"+key)??MobileDownloadArt.Load<Texture2D>("Mobile/UI/Portraits/"+key)??MobileDownloadArt.Load<Texture2D>("Shared/Cultivation/"+key)??MobileDownloadArt.Load<Texture2D>("Mobile/Characters/Wings/"+key)??MobileDownloadArt.Load<Texture2D>("Shared/Cultivation/Mounts/"+key)??MobileDownloadArt.Load<Texture2D>("Shared/Cultivation/Equipment/"+key);
 
   if(t)textures[key]=t;return t;
 

@@ -11,7 +11,7 @@ public sealed class MobileBackgroundMusic : MonoBehaviour
     {
         if (instance) return;
 
-        var clip = Resources.Load<AudioClip>(ClipPath);
+        var clip = GameResources.Load<AudioClip>(ClipPath);
         if (!clip) return;
 
         var root = new GameObject("Mobile Background Music");

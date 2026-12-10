@@ -204,7 +204,7 @@ public sealed class CultivationDesert : MonoBehaviour
 
         if(art.TryGetValue(name,out var sprite))return sprite;
 
-        var texture=Resources.Load<Texture2D>("Shared/Cultivation/"+name);
+        var texture=GameResources.Load<Texture2D>("Shared/Cultivation/"+name);
 
         if(!texture){Debug.LogError("Missing desert art: "+name);return null;}
 
@@ -264,7 +264,7 @@ public sealed class CultivationDesert : MonoBehaviour
 
         var label=new GameObject("TRƯỜNG THÀNH KHÁNG MAN",typeof(TextMeshProUGUI)).GetComponent<TextMeshProUGUI>();label.transform.SetParent(panel.transform,false);label.rectTransform.anchorMin=Vector2.zero;label.rectTransform.anchorMax=Vector2.one;label.rectTransform.offsetMin=new Vector2(12,8);label.rectTransform.offsetMax=new Vector2(-12,-8);
 
-        var source=Resources.Load<Font>("Shared/Cultivation/Fonts/BeVietnamPro-SemiBold");if(source){label.font=TMP_FontAsset.CreateFontAsset(source);owned.Add(label.font);}
+        var source=GameResources.Load<Font>("Shared/Cultivation/Fonts/BeVietnamPro-SemiBold");if(source){label.font=TMP_FontAsset.CreateFontAsset(source);owned.Add(label.font);}
 
         label.text="TRƯỜNG THÀNH KHÁNG MAN";label.fontSize=42;label.color=new Color(1,.81f,.43f);label.alignment=TextAlignmentOptions.Center;label.raycastTarget=false;
 
@@ -432,7 +432,7 @@ public sealed class CultivationDesert : MonoBehaviour
 
                     string portrait=sects[side]=="dankhe"?CultivationAppearances.DanKhePath(state.appearance,state.realm):CultivationAppearances.ResourcePath(state.appearance,state.realm,side==1);
 
-                    var body=Place("Tu sĩ",CultivationAppearances.Outfit(state)??Resources.Load<Sprite>(portrait),Vector2.zero,1.8f,5000+i);body.transform.SetParent(root.transform,false);body.transform.localPosition=Vector3.zero;
+                    var body=Place("Tu sĩ",CultivationAppearances.Outfit(state)??GameResources.Load<Sprite>(portrait),Vector2.zero,1.8f,5000+i);body.transform.SetParent(root.transform,false);body.transform.localPosition=Vector3.zero;
 
                     int wheels=CultivationArtifactSelection.VisibleWheels(state.realm);
 
@@ -486,7 +486,7 @@ public sealed class CultivationDesert : MonoBehaviour
 
         if(art.TryGetValue(key,out var cached))return cached;
 
-        var texture=Resources.Load<Texture2D>("Shared/Cultivation/"+resource);
+        var texture=GameResources.Load<Texture2D>("Shared/Cultivation/"+resource);
 
         if(!texture)return null;
 

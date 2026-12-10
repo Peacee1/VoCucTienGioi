@@ -22,11 +22,11 @@ static class MobileTitlePrefabInstaller
   {
    string path=dir+"/"+ids[n]+".prefab";var existing=AssetDatabase.LoadAssetAtPath<GameObject>(path);if(existing){prefabs[n]=existing;continue;}
    var root=new GameObject(ids[n],typeof(RectTransform));var rect=root.GetComponent<RectTransform>();rect.sizeDelta=new Vector2(260,85);
-   var badge=new GameObject("Sprite danh hiệu",typeof(RectTransform),typeof(RawImage)).GetComponent<RawImage>();badge.transform.SetParent(root.transform,false);badge.texture=Resources.Load<Texture2D>("Shared/Cultivation/"+arts[n]);badge.raycastTarget=false;badge.rectTransform.sizeDelta=new Vector2(260,260f*badge.texture.height/badge.texture.width);
+   var badge=new GameObject("Sprite danh hiệu",typeof(RectTransform),typeof(RawImage)).GetComponent<RawImage>();badge.transform.SetParent(root.transform,false);badge.texture=GameResources.Load<Texture2D>("Shared/Cultivation/"+arts[n]);badge.raycastTarget=false;badge.rectTransform.sizeDelta=new Vector2(260,260f*badge.texture.height/badge.texture.width);
    var fx=root.AddComponent<MobileTitlePrefabFx>();fx.titleId=ids[n];fx.badge=badge;int count=n==0?18:n==2?6:n==4?0:5;fx.effects=new RawImage[count];
    for(int i=0;i<count;i++){
     string art=n==0?"Peach-Petal":n==1?"Title-Violet-Lightning":n==2?"Title-Beast-Shockwave":"TitleLightning"+(i%3+1);
-    var image=new GameObject("FX "+i+" · "+art,typeof(RectTransform),typeof(RawImage)).GetComponent<RawImage>();image.transform.SetParent(root.transform,false);image.texture=Resources.Load<Texture2D>("Shared/Cultivation/"+art);image.raycastTarget=false;image.rectTransform.sizeDelta=n==0?Vector2.one*8:n==2?new Vector2(265,95):new Vector2(82,26);image.color=new Color(1,1,1,n==0?.65f:0);fx.effects[i]=image;
+    var image=new GameObject("FX "+i+" · "+art,typeof(RectTransform),typeof(RawImage)).GetComponent<RawImage>();image.transform.SetParent(root.transform,false);image.texture=GameResources.Load<Texture2D>("Shared/Cultivation/"+art);image.raycastTarget=false;image.rectTransform.sizeDelta=n==0?Vector2.one*8:n==2?new Vector2(265,95):new Vector2(82,26);image.color=new Color(1,1,1,n==0?.65f:0);fx.effects[i]=image;
    }
    prefabs[n]=PrefabUtility.SaveAsPrefabAsset(root,path);Object.DestroyImmediate(root);
   }

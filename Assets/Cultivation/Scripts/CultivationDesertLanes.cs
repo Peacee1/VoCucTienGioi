@@ -70,7 +70,7 @@ public sealed class CultivationDesertLanes : MonoBehaviour
 
         material=new Material(Shader.Find("Universal Render Pipeline/2D/Sprite-Unlit-Default"));owned.Add(material);
 
-        var source=Resources.Load<Font>("Shared/Cultivation/Fonts/BeVietnamPro-SemiBold");font=TMP_FontAsset.CreateFontAsset(source);owned.Add(font);
+        var source=GameResources.Load<Font>("Shared/Cultivation/Fonts/BeVietnamPro-SemiBold");font=TMP_FontAsset.CreateFontAsset(source);owned.Add(font);
 
         for(int i=0;i<3;i++)
 
@@ -86,7 +86,7 @@ public sealed class CultivationDesertLanes : MonoBehaviour
 
         }
 
-        for(int i=0;i<beasts.Length;i++)beasts[i]=Resources.Load<Sprite>("Shared/Cultivation/Spirits/SilverGhost-"+(i+1).ToString("D2"));
+        for(int i=0;i<beasts.Length;i++)beasts[i]=GameResources.Load<Sprite>("Shared/Cultivation/Spirits/SilverGhost-"+(i+1).ToString("D2"));
 
         healthPixel=Sprite.Create(Texture2D.whiteTexture,new Rect(0,0,1,1),new Vector2(0,.5f),1);owned.Add(healthPixel);
 
@@ -102,7 +102,7 @@ public sealed class CultivationDesertLanes : MonoBehaviour
 
         }
 
-        var wallTexture=Resources.Load<Texture2D>("Shared/Cultivation/FortressWall");
+        var wallTexture=GameResources.Load<Texture2D>("Shared/Cultivation/FortressWall");
 
         var wall=Sprite.Create(wallTexture,new Rect(0,0,wallTexture.width,wallTexture.height),new Vector2(.5f,.15f),100);owned.Add(wall);
 

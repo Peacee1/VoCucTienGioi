@@ -61,7 +61,7 @@ public sealed partial class MobileGameMenus {
   homeEventRow.sizeDelta = Vector2.zero;
 
   var live = MakeEventButton("Livestream Event Button", "Icon-Livestream");
-  live.GetComponent<RawImage>().material = Resources.Load<Material>("Mobile/UI/MenuIcons/LivestreamOrbit");
+  live.GetComponent<RawImage>().material = GameResources.Load<Material>("Mobile/UI/MenuIcons/LivestreamOrbit");
   liveSlot = live.gameObject.AddComponent<CanvasGroup>();
   live.onClick.AddListener(() => StartCoroutine(UpdateLivestreamButton(live, true)));
 
@@ -88,7 +88,7 @@ public sealed partial class MobileGameMenus {
   rect.sizeDelta = Vector2.one * (eventSettings.rect.width * SettingsDiscFraction / EventDiscFraction);
   rect.anchoredPosition = Vector2.zero;
   var art = obj.GetComponent<RawImage>();
-  art.texture = Resources.Load<Texture2D>("Mobile/UI/MenuIcons/" + iconName);
+  art.texture = GameResources.Load<Texture2D>("Mobile/UI/MenuIcons/" + iconName);
   var button = obj.GetComponent<Button>();
   // Align the painted outer rim with the 232/256 diameter of the LIVE and menu art.
   if (iconName == "Icon-HuntEvent")
@@ -270,11 +270,11 @@ public sealed partial class MobileGameMenus {
    crystalCard = HuntRect(crystalOverlay,"Bảng Huyền Tinh",0,0,420,586);
    crystalCard.anchorMin = crystalCard.anchorMax = crystalCard.pivot = Vector2.one * .5f;
    var frame = crystalCard.gameObject.AddComponent<Image>();
-   frame.sprite = Resources.Load<Sprite>("Mobile/UI/Inventory/Item-Description-Scroll");
+   frame.sprite = GameResources.Load<Sprite>("Mobile/UI/Inventory/Item-Description-Scroll");
    if (frame.sprite) { frame.type = Image.Type.Sliced; frame.pixelsPerUnitMultiplier = 6; }
    else frame.color = HuntInk;
    var icon = HuntRect(crystalCard,"Tinh thạch",20,22,60,60).gameObject.AddComponent<RawImage>();
-   icon.texture = Resources.Load<Texture2D>("Mobile/UI/MenuIcons/Icon-CrystalEvent");
+   icon.texture = GameResources.Load<Texture2D>("Mobile/UI/MenuIcons/Icon-CrystalEvent");
    icon.raycastTarget = false;
    HuntText(crystalCard,"Huyền Tinh Địa Uyên",90,23,240,35,22,HuntGold);
    HuntText(crystalCard,"Thứ Ba · Thứ Năm · Thứ Bảy",90,60,243,24,15,HuntPaper);
@@ -349,7 +349,7 @@ public sealed partial class MobileGameMenus {
    for(int j=0;j<5;j++)HuntText(crystalContent,cells[j],left[j],yRow,left[j+1]-left[j],30,16,HuntPaper,TextAnchor.MiddleCenter);
    i=end;yRow+=40;
   }
-  var title=Resources.Load<GameObject>("Mobile/UI/Titles/dia-mach-chi-ton");
+  var title=GameResources.Load<GameObject>("Mobile/UI/Titles/dia-mach-chi-ton");
   if(title){
    var slot=HuntRect(crystalContent,"Danh hiệu Địa Mạch Chí Tôn",0,yRow,368,48);
    var preview=(RectTransform)Instantiate(title,slot,false).transform;
@@ -368,10 +368,10 @@ public sealed partial class MobileGameMenus {
    huntCard=HuntRect(huntOverlay,"Bảng sự kiện",0,0,420,586);
    huntCard.anchorMin=huntCard.anchorMax=huntCard.pivot=Vector2.one*.5f;
    var frame=huntCard.gameObject.AddComponent<Image>();
-   frame.sprite=Resources.Load<Sprite>("Mobile/UI/Inventory/Item-Description-Scroll");
+   frame.sprite=GameResources.Load<Sprite>("Mobile/UI/Inventory/Item-Description-Scroll");
    if(frame.sprite){frame.type=Image.Type.Sliced;frame.pixelsPerUnitMultiplier=6;}else frame.color=HuntInk;
    var icon=HuntRect(huntCard,"Yêu Thú",21,24,58,58).gameObject.AddComponent<RawImage>();
-   icon.texture=Resources.Load<Texture2D>("Mobile/UI/MenuIcons/Icon-HuntEvent");icon.raycastTarget=false;
+   icon.texture=GameResources.Load<Texture2D>("Mobile/UI/MenuIcons/Icon-HuntEvent");icon.raycastTarget=false;
    HuntText(huntCard,"Yêu Thú Bạo Động",88,23,248,38,24,HuntGold);
    HuntText(huntCard,"Man Hoang Thảo Nguyên",89,59,238,23,14,HuntPaper);
    HuntButton(huntCard,"Đóng",338,29,60,37,CloseHuntGuide);
@@ -453,7 +453,7 @@ public sealed partial class MobileGameMenus {
    top+=36;i=end;
   }
   HuntText(huntContent,"Hạng 1 nhận thêm danh hiệu",0,top+20,370,28,15,HuntPaper);
-  var prefab=Resources.Load<GameObject>("Mobile/UI/Titles/van-thu-chi-ton");
+  var prefab=GameResources.Load<GameObject>("Mobile/UI/Titles/van-thu-chi-ton");
   if(prefab)
   {
    var slot=HuntRect(huntContent,"Danh hiệu hạng 1",0,top+49,370,76);

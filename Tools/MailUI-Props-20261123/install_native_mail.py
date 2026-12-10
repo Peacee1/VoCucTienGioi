@@ -65,7 +65,7 @@ def scroll(name,parent,x,y,w,h):
  content=rect('Content',rid,0,0,w,h);new[content]['RectTransform'].update(m_AnchorMin={'x':0,'y':1},m_AnchorMax={'x':1,'y':1},m_SizeDelta={'x':0,'y':h})
  v=copy.deepcopy(scroll_template);v.update(m_Content={'fileID':content},m_Horizontal=0,m_Vertical=1,m_MovementType=2,m_Elasticity=.1,m_Inertia=1,m_DecelerationRate=.135,m_ScrollSensitivity=30,m_Viewport={'fileID':rid},m_HorizontalScrollbar={'fileID':0},m_VerticalScrollbar={'fileID':0},m_OnValueChanged={'m_PersistentCalls':{'m_Calls':[]}});comp(rid,114,'MonoBehaviour',v);return rid,content
 
-mail=lambda n:'Assets/Resources/Mobile/UI/Mail/'+n+'.png'
+mail=lambda n:'Assets/Resources/Thu/Sprites/'+n+'.png'
 inv=lambda n:'Assets/Resources/Mobile/UI/Inventory/'+n+'.png'
 rootid=rect('Mail Scene UI',0,0,0,0,0,False);stretch(rootid);c=copy.deepcopy(canvas_template);c.update(m_Enabled=1,m_RenderMode=0,m_OverrideSorting=1,m_SortingOrder=70,m_Camera={'fileID':0});comp(rootid,223,'Canvas',c);comp(rootid,114,'MonoBehaviour',copy.deepcopy(ray_template));art(rootid,color={'r':0,'g':0,'b':0,'a':.62},ray=True)
 layout=rect('Layout',rootid,0,0,430,932);new[layout]['RectTransform'].update(m_AnchorMin={'x':.5,'y':.5},m_AnchorMax={'x':.5,'y':.5},m_Pivot={'x':.5,'y':.5});v={'m_ObjectHideFlags':0,'m_CorrespondingSourceObject':{'fileID':0},'m_PrefabInstance':{'fileID':0},'m_PrefabAsset':{'fileID':0},'m_Enabled':1,'m_EditorHideFlags':0,'m_Script':{'fileID':11500000,'guid':layout_guid,'type':3},'m_Name':'','m_EditorClassIdentifier':'Assembly-CSharp::MobileUILayout'};comp(layout,114,'MonoBehaviour',v)
@@ -96,7 +96,7 @@ button('Back',reading,filterpath,40,-723,106,35,'Danh sách');button('Claim',rea
 button('Accept',reading,filterpath,88,-773,112,34,'Chấp nhận');button('Reject',reading,filterpath,230,-773,112,34,'Từ chối')
 label('Status',layout,'',40,-808,350,44,13,color=(.95,.81,.48),align=1)
 # Save native prefab before parenting root into the scene.
-prefab=Path('Assets/Resources/Mobile/UI/Mail/MailPanel.prefab');prefab.write_text('%YAML 1.1\n%TAG !u! tag:unity3d.com,2011:\n'+''.join('--- !u!'+str(kind[k])+' &'+str(k)+'\n'+yaml.safe_dump(d,sort_keys=False,allow_unicode=True,width=100000) for k,d in new.items()),encoding='utf-8')
+prefab=Path('Assets/Resources/Thu/Prefabs/MailPanel.prefab');prefab.write_text('%YAML 1.1\n%TAG !u! tag:unity3d.com,2011:\n'+''.join('--- !u!'+str(kind[k])+' &'+str(k)+'\n'+yaml.safe_dump(d,sort_keys=False,allow_unicode=True,width=100000) for k,d in new.items()),encoding='utf-8')
 Path(str(prefab)+'.meta').write_text('fileFormatVersion: 2\nguid: '+uuid.uuid4().hex+'\nPrefabImporter:\n  externalObjects: {}\n',encoding='utf-8')
 home=next(k for k,d in docs.items() if d.get('RectTransform',{}).get('m_GameObject',{}).get('fileID') in [gid for gid,gd in docs.items() if gd.get('GameObject',{}).get('m_Name')=='Mobile Home UI'])
 new[rootid]['RectTransform']['m_Father']={'fileID':home};docs[home]['RectTransform']['m_Children'].append({'fileID':rootid});blocks[indices[home]]='--- !u!224 &'+str(home)+'\n'+yaml.safe_dump(docs[home],sort_keys=False,allow_unicode=True,width=100000)

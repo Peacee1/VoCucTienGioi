@@ -18,7 +18,7 @@ public sealed partial class MobileGameMenus {
  int MountStars(int set,int member){var ratings=set==0?profile.gear?.mounts:profile.gear?.extraMounts;int index=set==0?member:(set-1)*4+member;return ratings!=null&&index<ratings.Length?Mathf.Clamp(ratings[index],0,5):0;}
  void UpdateSceneMounts(RectTransform page){
   var browser=page.Find("Layout/Mount Browser");if(!browser){Debug.LogError("Native Mount Browser is missing from scene.");return;}foreach(string name in new[]{"Viewport","Page","Previous","Next","Empty","Unequip"}){var old=page.Find("Layout/"+name);if(old)MobileUIPanelMotion.SetVisible(old.gameObject,false);}MobileUIPanelMotion.SetVisible(browser.gameObject,true);
-  if(mobileMountCatalog==null){var asset=Resources.Load<TextAsset>("Mobile/UI/Mounts/MountSets");if(asset)mobileMountCatalog=JsonUtility.FromJson<MobileMountCatalog>(asset.text);}if(mobileMountCatalog?.sets==null)return;
+  if(mobileMountCatalog==null){var asset=GameResources.Load<TextAsset>("Mobile/UI/Mounts/MountSets");if(asset)mobileMountCatalog=JsonUtility.FromJson<MobileMountCatalog>(asset.text);}if(mobileMountCatalog?.sets==null)return;
   if(selectedMount<0){selectedMount=Mathf.Clamp(profile.gear?.mountSet??0,0,4)*4;for(int i=0;i<4;i++)if(MountStars(selectedMount/4,i)>0){selectedMount=selectedMount/4*4+i;break;}}
   foreach(var set in mobileMountCatalog.sets){string path="Viewport/Content/Set "+set.id;var holder=MountUI<RectTransform>(page,path);if(!holder)continue;bool owned=false;int count=0;for(int i=0;i<4;i++)if(MountStars(set.id,i)>0){owned=true;count++;}bool equipped=profile.gear!=null&&profile.gear.mountSet==set.id&&owned;
    MountUI<Text>(page,path+"/Name").text=set.name;MountUI<Text>(page,path+"/Status").text=(equipped?"Đang trang bị":owned?"Đã sở hữu":"Chưa sở hữu")+" · "+count+"/4 linh thú";
@@ -61,7 +61,7 @@ public sealed partial class MobileGameMenus {
   if(!template)return;
   var card=template.parent.Find("Set 6") as RectTransform;
   if(!card){card=Instantiate(template,template.parent);card.name="Set 6";}
-  if(!waterPalaceArt)waterPalaceArt=Resources.Load<WaterPalaceArt>("Mobile/UI/Mounts/WaterPalaceArt");
+  if(!waterPalaceArt)waterPalaceArt=GameResources.Load<WaterPalaceArt>("Mobile/UI/Mounts/WaterPalaceArt");
   var items=bag?.items;
   int[] counts={items?.bichThuyGiao??0,items?.kimLanNgu??0,items?.huyenGiapGiai??0,items?.ngocTraiVanXa??0};
   int owned=0;
@@ -119,7 +119,7 @@ public sealed partial class MobileGameMenus {
    member.Find("Name").GetComponent<Text>().text="Mảnh "+(i+1);
    member.Find("Stars").GetComponent<Text>().text=(owned?Mathf.Clamp(counts[i],1,5)+"/5 sao":"Chưa sở hữu")+"\n"+LotusPartBonus(partKeys[i],Mathf.Clamp(counts[i],1,5));
    var icon=member.Find("Icon").GetComponent<RawImage>();
-   icon.texture=Resources.Load<Texture2D>("Mobile/Expedition/Mounts/ThuyenMa-"+suffixes[i]);
+   icon.texture=GameResources.Load<Texture2D>("Mobile/Expedition/Mounts/ThuyenMa-"+suffixes[i]);
    icon.uvRect=new Rect(0,0,1,1);
    icon.enabled=icon.texture!=null;
    ApplyCollectionOwnership((RectTransform)member,owned);

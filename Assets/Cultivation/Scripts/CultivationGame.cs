@@ -254,11 +254,11 @@ public sealed partial class CultivationGame : MonoBehaviour
 
         for (int i = 0; i < portraits.Length; i++)
 
-            portraits[i] = (elixirSect ? Resources.Load<Sprite>(CultivationAppearances.DanKhePath(i, 0)) : null) ?? Resources.Load<Sprite>(CultivationAppearances.ResourcePath(i, 0, bloodSect)) ??
+            portraits[i] = (elixirSect ? GameResources.Load<Sprite>(CultivationAppearances.DanKhePath(i, 0)) : null) ?? GameResources.Load<Sprite>(CultivationAppearances.ResourcePath(i, 0, bloodSect)) ??
 
-                Resources.Load<Sprite>(CultivationAppearances.ResourcePath(i, 0));
+                GameResources.Load<Sprite>(CultivationAppearances.ResourcePath(i, 0));
 
-        caveSprite = Resources.Load<Sprite>("Shared/Cultivation/DongPhu");
+        caveSprite = GameResources.Load<Sprite>("Shared/Cultivation/DongPhu");
 
         if (backgroundMusic != null)
 
@@ -1652,7 +1652,7 @@ public sealed partial class CultivationGame : MonoBehaviour
 
                 siegeMusicSource.volume = musicVolume;
 
-                siegeMusicSource.clip = Resources.Load<AudioClip>("Shared/Cultivation/Audio/AncientBridgeMusic");
+                siegeMusicSource.clip = GameResources.Load<AudioClip>("Shared/Cultivation/Audio/AncientBridgeMusic");
 
             }
 

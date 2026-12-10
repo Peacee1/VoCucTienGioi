@@ -67,7 +67,7 @@ public sealed class MobileExpeditionControls : MonoBehaviour
     {
         bossMapPosition = ground;
         if (bossMarker || !ground.HasValue || !minimap) return;
-        var icon = Resources.Load<Texture2D>("Mobile/UI/Expedition/Boss-Minimap");
+        var icon = GameResources.Load<Texture2D>("Mobile/UI/Expedition/Boss-Minimap");
         if (!icon) return;
         bossMarker = new GameObject("Boss Minimap", typeof(RectTransform), typeof(RawImage)).GetComponent<RawImage>();
         bossMarker.transform.SetParent(minimap.transform, false);
@@ -336,7 +336,7 @@ public sealed class MobileExpeditionControls : MonoBehaviour
     {
         if (mapTitleShown || lacTran) return;
         mapTitleShown = true;
-        var sprite = Resources.Load<Sprite>("Mobile/UI/Expedition/ManHoangThaoNguyen");
+        var sprite = GameResources.Load<Sprite>("Mobile/UI/Expedition/ManHoangThaoNguyen");
         if (sprite) StartCoroutine(FadeMapTitle(sprite));
     }
 
@@ -663,7 +663,7 @@ public sealed class MobileExpeditionControls : MonoBehaviour
     private static void ApplyActionIcon(Button button, string key)
     {
         if (!button || !button.image) return;
-        var art = Resources.Load<Sprite>("Mobile/UI/Expedition/Action-" + key);
+        var art = GameResources.Load<Sprite>("Mobile/UI/Expedition/Action-" + key);
         if (!art) return;
         button.image.sprite = art;
         button.image.color = Color.white;

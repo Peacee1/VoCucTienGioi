@@ -9,7 +9,7 @@ public sealed class MobileCharacterVisualSettings : MonoBehaviour
 
     private static MobileCharacterVisualSettings shared;
     internal static MobileCharacterVisualSettings Shared =>
-        shared ??= Resources.Load<GameObject>("Mobile/Characters/CharacterVisualSettings").GetComponent<MobileCharacterVisualSettings>();
+        shared ??= GameResources.Load<GameObject>("Mobile/Characters/CharacterVisualSettings").GetComponent<MobileCharacterVisualSettings>();
 
     internal float BodySize => bodySize;
     internal float MountSize => mountSize;

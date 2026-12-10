@@ -31,9 +31,9 @@ public static class CultivationArtifacts
         wheels = new Sprite[WheelFiles.Length];
         relics = new Sprite[RelicFiles.Length];
         for (int i = 0; i < wheels.Length; i++)
-            wheels[i] = Resources.Load<Sprite>("Shared/Cultivation/Artifacts/Wheels/" + WheelFiles[i]);
+            wheels[i] = GameResources.Load<Sprite>("Shared/Cultivation/Artifacts/Wheels/" + WheelFiles[i]);
         for (int i = 0; i < relics.Length; i++)
-            relics[i] = Resources.Load<Sprite>("Shared/Cultivation/Artifacts/Relics/" + RelicFiles[i]);
+            relics[i] = GameResources.Load<Sprite>("Shared/Cultivation/Artifacts/Relics/" + RelicFiles[i]);
     }
 
     public static Sprite Wheel(int index)

@@ -19,7 +19,7 @@ namespace Cultivation.Expedition
         void Awake()
         {
             if (Application.isPlaying) ExpeditionTerrain.ConfigurePlayCamera(Camera.main);
-            var shader = Resources.Load<Shader>(ResourceRoot + "LacTran/LacTranGround");
+            var shader = GameResources.Load<Shader>(ResourceRoot + "LacTran/LacTranGround");
             if (!shader || !shader.isSupported)
             {
                 Debug.LogError("Lac Tran ground shader is unavailable.", this);
@@ -27,11 +27,11 @@ namespace Cultivation.Expedition
             }
 
             groundMaterial = new Material(shader) { name = "Lac Tran Terrain" };
-            groundMaterial.SetTexture("_Forest", Resources.Load<Texture2D>(ResourceRoot + "LacTran/Forest"));
-            groundMaterial.SetTexture("_Trail", Resources.Load<Texture2D>(ResourceRoot + "LacTran/Trail"));
-            groundMaterial.SetTexture("_Paving", Resources.Load<Texture2D>(ResourceRoot + "LacTran/Paving"));
-            groundMaterial.SetTexture("_Grass", Resources.Load<Texture2D>(ResourceRoot + "LacTran/Meadow"));
-            groundMaterial.SetTexture("_Scree", Resources.Load<Texture2D>(ResourceRoot + "LacTran/Scree"));
+            groundMaterial.SetTexture("_Forest", GameResources.Load<Texture2D>(ResourceRoot + "LacTran/Forest"));
+            groundMaterial.SetTexture("_Trail", GameResources.Load<Texture2D>(ResourceRoot + "LacTran/Trail"));
+            groundMaterial.SetTexture("_Paving", GameResources.Load<Texture2D>(ResourceRoot + "LacTran/Paving"));
+            groundMaterial.SetTexture("_Grass", GameResources.Load<Texture2D>(ResourceRoot + "LacTran/Meadow"));
+            groundMaterial.SetTexture("_Scree", GameResources.Load<Texture2D>(ResourceRoot + "LacTran/Scree"));
             ground = BuildGround();
             GetComponent<MeshFilter>().sharedMesh = ground;
             var groundRenderer = GetComponent<MeshRenderer>();

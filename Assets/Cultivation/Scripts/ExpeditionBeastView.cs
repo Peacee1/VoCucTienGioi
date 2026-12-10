@@ -205,7 +205,7 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
         player = GetComponent<ExpeditionPlayerVisual>();
         expeditionCamera = Camera.main;
         playerSect = MobileServantArea.CurrentProfile?.sect;
-        demonArt = Resources.Load<Sprite>("Mobile/UI/Expedition/FX/DemonBodyAura");
+        demonArt = GameResources.Load<Sprite>("Mobile/UI/Expedition/FX/DemonBodyAura");
         if (controls) controls.AttackRequested += RequestAttack;
         pixel = Sprite.Create(Texture2D.whiteTexture, new Rect(0, 0, 1, 1), Vector2.one * .5f, 1);
         pkPreference = PlayerPrefs.GetInt(PkPreferenceKey,0) == 1;
@@ -625,7 +625,7 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
         if (!recipient) yield break;
         Vector2 origin = ExpeditionTerrain.Project(new Vector2(damage.x, damage.y)) + Vector2.up * .35f;
         if (views.TryGetValue(damage.beast, out var beast)) origin = (Vector2)beast.root.localPosition + Vector2.up * .35f;
-        if (!coinSprite) coinSprite = Resources.Load<Sprite>("Mobile/UI/Shop/Currency-Copper");
+        if (!coinSprite) coinSprite = GameResources.Load<Sprite>("Mobile/UI/Shop/Currency-Copper");
         // Size the effect in world units so a higher resolution sprite does not enlarge it.
         Vector3 coinSize = coinSprite ? coinSprite.bounds.size : Vector3.one;
         float coinDiameter = Mathf.Max(.001f, Mathf.Max(coinSize.x, coinSize.y));
@@ -732,7 +732,7 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
     private TextMesh CreateRealmLabel(Transform root)
     {
         if (!damageFont)
-            damageFont = Resources.Load<Font>("Shared/Cultivation/Fonts/BeVietnamPro-SemiBold")
+            damageFont = GameResources.Load<Font>("Shared/Cultivation/Fonts/BeVietnamPro-SemiBold")
                 ?? Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
         var text = new GameObject("Cảnh giới", typeof(TextMesh)).GetComponent<TextMesh>();
         text.transform.SetParent(root, false);
@@ -794,7 +794,7 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
         }
         if (!damage.dodged && damage.action == 0) StartCoroutine(ShowBladeContact(damage, point + Vector3.up * (height * .45f)));
         if (!damageFont)
-            damageFont = Resources.Load<Font>("Shared/Cultivation/Fonts/BeVietnamPro-SemiBold")
+            damageFont = GameResources.Load<Font>("Shared/Cultivation/Fonts/BeVietnamPro-SemiBold")
                 ?? Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
         var label = RentFloatingLabel();
         label.font = damageFont;
@@ -845,7 +845,7 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
     {
         if (!bladeContactSprite)
         {
-            var tex = Resources.Load<Texture2D>("Mobile/UI/Expedition/FX/BladeContact");
+            var tex = GameResources.Load<Texture2D>("Mobile/UI/Expedition/FX/BladeContact");
             if (!tex) yield break;
             bladeContactSprite = FxSprite(tex, new Rect(0,0,tex.width,tex.height), 1.45f);
         }
@@ -942,7 +942,7 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
         string gender = peer.gender == 0 ? "Male" : "Female";
         string path = $"Mobile/Characters/{sect}/{sect}-{gender}" + (sect == "LinhKhe" ? "-LuyenKhi" : "");
         if (!sprites.TryGetValue(path, out var art))
-            sprites[path] = art = Resources.Load<Sprite>(path);
+            sprites[path] = art = GameResources.Load<Sprite>(path);
         return art;
     }
 
@@ -1109,7 +1109,7 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
             string style = ExpeditionPlayerVisual.RingStyles[CultivationArtifactSelection.WheelFor(appearance, i)];
             string path = "Mobile/Characters/LawRings/LawRing-" + style;
             if (!sprites.TryGetValue(path, out var ring))
-                sprites[path] = ring = player ? player.Load(path) : Resources.Load<Sprite>(path);
+                sprites[path] = ring = player ? player.Load(path) : GameResources.Load<Sprite>(path);
             view.rings[i] = ExpeditionPlayerVisual.Draw(root, "Vòng " + style, ring,
                 CultivationArtifactSelection.WheelDiameter(i), .88f, 0);
         }
@@ -1117,7 +1117,7 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
         view.name.transform.localPosition = Vector3.up * 2.65f;
         view.name.characterSize = .078f;
         view.name.text = peer.name;
-        var art = Resources.Load<Sprite>("Mobile/UI/Expedition/Player-Nameplate");
+        var art = GameResources.Load<Sprite>("Mobile/UI/Expedition/Player-Nameplate");
         view.plate = ExpeditionPlayerVisual.Draw(root, "Bảng tên", art, 1f, 2.65f, 0);
         if (art)
         {
@@ -1359,7 +1359,7 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
             string[] sounds = blood ? new[] { "DemonBody", "BloodSword", "HuyetThu" }
                 : jade ? new[] { "ThanhDiem", "DanHoa", "ThanhPhong" }
                 : new[] { "Ding", "Elephant", "ThaoMoc" };
-            var clip = Resources.Load<AudioClip>(prefix + "Audio/" + sounds[hit.action - 1] + "SkillSfx");
+            var clip = GameResources.Load<AudioClip>(prefix + "Audio/" + sounds[hit.action - 1] + "SkillSfx");
             if (clip)
             {
                 if (!TryGetComponent<AudioSource>(out var speaker)) speaker = gameObject.AddComponent<AudioSource>();
@@ -1373,7 +1373,7 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
             }
         }
         if (blood && hit.action == 1) yield break;
-        var texture = Resources.Load<Texture2D>(prefix + path[hit.action - 1]);
+        var texture = GameResources.Load<Texture2D>(prefix + path[hit.action - 1]);
         if (!texture) yield break;
         Vector2 at = ExpeditionTerrain.Project(new Vector2(hit.x, hit.y));
         Vector2 from = ExpeditionTerrain.Project(new Vector2(hit.fromX, hit.fromY));
@@ -1446,7 +1446,7 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
 
     private IEnumerator ShowLongTuong(Hit hit, Texture2D elephantArt, Vector2 from, Vector2 at)
     {
-        var waveArt = Resources.Load<Texture2D>("Mobile/UI/Expedition/FX/TidalCrest");
+        var waveArt = GameResources.Load<Texture2D>("Mobile/UI/Expedition/FX/TidalCrest");
         var elephantFrames = SkillFrames(elephantArt, 8, 4, 2.7f);
         var waveFrames = waveArt ? SkillFrames(waveArt, 8, 4, 2.5f) : Array.Empty<Sprite>();
         var elephant = RentEffectSprite(transform, elephantFrames[0], Color.white);
@@ -2015,8 +2015,8 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
     private IEnumerator ShowDanHoa(Hit hit, Texture2D texture, Vector2 at)
     {
         const string prefix = "Mobile/UI/Expedition/FX/";
-        var broken = Resources.Load<Texture2D>(prefix + "DanHoaBrokenCauldron");
-        var parts = Resources.Load<Texture2D>(prefix + "DanHoaFragments");
+        var broken = GameResources.Load<Texture2D>(prefix + "DanHoaBrokenCauldron");
+        var parts = GameResources.Load<Texture2D>(prefix + "DanHoaFragments");
         var intactArt = FxSprite(texture, new Rect(0, 0, texture.width, texture.height), 3.4f);
         var brokenArt = broken ? FxSprite(broken, new Rect(0, 0, broken.width, broken.height), 3.4f) : null;
         var pot = RentEffectSprite(transform, intactArt, Color.white);
@@ -2099,7 +2099,7 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
 
     private MeshRenderer CreateDanHoaFire(SpriteRenderer body)
     {
-        var shader = Resources.Load<Shader>("Mobile/UI/Expedition/FX/HuntDanHoaFire");
+        var shader = GameResources.Load<Shader>("Mobile/UI/Expedition/FX/HuntDanHoaFire");
         if (!shader || !shader.isSupported) return null;
         if (!fireMesh)
         {
@@ -2481,7 +2481,7 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
     private Sprite LoadBeastSprite(string species)
     {
         if (species != null && species.StartsWith("sea-", StringComparison.Ordinal))
-            return Resources.Load<Sprite>("Mobile/Expedition/LongCung/" + species);
+            return GameResources.Load<Sprite>("Mobile/Expedition/LongCung/" + species);
         (string atlas, Rect rect) = species switch
         {
             "doc-giap-hat" => ("ManHoangA", new Rect(25, 584, 451, 370)),
@@ -2501,9 +2501,9 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
             "lac-tran-boss" => ("LacTran", new Rect(531, 69, 472, 418)),
             _ => default,
         };
-        if (atlas == null) return Resources.Load<Sprite>("Mobile/Expedition/Beasts/" + species);
-        var sheet = Resources.Load<Texture2D>("Mobile/Expedition/Map/BeastArt/" + atlas);
-        if (!sheet) return Resources.Load<Sprite>("Mobile/Expedition/Beasts/" + species);
+        if (atlas == null) return GameResources.Load<Sprite>("Mobile/Expedition/Beasts/" + species);
+        var sheet = GameResources.Load<Texture2D>("Mobile/Expedition/Map/BeastArt/" + atlas);
+        if (!sheet) return GameResources.Load<Sprite>("Mobile/Expedition/Beasts/" + species);
         rect = new Rect(rect.x * sheet.width / 1536, rect.y * sheet.height / 1024,
             rect.width * sheet.width / 1536, rect.height * sheet.height / 1024);
         var sprite = Sprite.Create(sheet, rect, new Vector2(.5f,.04f), 100, 0, SpriteMeshType.FullRect);

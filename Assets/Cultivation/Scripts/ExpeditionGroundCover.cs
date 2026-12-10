@@ -23,13 +23,13 @@ public static class ExpeditionGroundCover
 
         {
 
-            var shader=Resources.Load<Shader>(road?"Mobile/Expedition/Map/Shaders/ZooGround":"Mobile/Expedition/Map/Shaders/ZooPaintedSurface");
+            var shader=GameResources.Load<Shader>(road?"Mobile/Expedition/Map/Shaders/ZooGround":"Mobile/Expedition/Map/Shaders/ZooPaintedSurface");
 
             material=new Material(shader);material.name=road?"Zoo Paving Bricks":"Zoo Grass Ground";
 
             if(road)material.SetFloat("_Surface",1);
 
-            else {material.mainTexture=Resources.Load<Texture2D>("Mobile/Expedition/Map/Terrain/ImmortalGrass");material.SetFloat("_GroundUV",1);material.SetFloat("_Tiling",.08f);}
+            else {material.mainTexture=GameResources.Load<Texture2D>("Mobile/Expedition/Map/Terrain/ImmortalGrass");material.SetFloat("_GroundUV",1);material.SetFloat("_Tiling",.08f);}
 
         }
 
@@ -47,11 +47,11 @@ public static class ExpeditionGroundCover
 
             if(plains)return plains;
 
-            var texture=Resources.Load<Texture2D>("Mobile/Expedition/Map/Terrain/ImmortalGrass");
+            var texture=GameResources.Load<Texture2D>("Mobile/Expedition/Map/Terrain/ImmortalGrass");
 
             texture.wrapMode=TextureWrapMode.Repeat;
 
-            plains=new Material(Resources.Load<Shader>("Mobile/Expedition/Map/Shaders/ZooPaintedSurface")){name="Plains Grass",mainTexture=texture};
+            plains=new Material(GameResources.Load<Shader>("Mobile/Expedition/Map/Shaders/ZooPaintedSurface")){name="Plains Grass",mainTexture=texture};
 
             plains.SetFloat("_GroundUV",1);
 
@@ -84,7 +84,7 @@ public static class ExpeditionGroundCover
 
     {
 
-        if(!blades)blades=new Material(Resources.Load<Shader>("Mobile/Expedition/Map/Shaders/ZooGrass")){name="Zoo Wind Grass"};
+        if(!blades)blades=new Material(GameResources.Load<Shader>("Mobile/Expedition/Map/Shaders/ZooGrass")){name="Zoo Wind Grass"};
 
         if(tall&&!plainsBlades)
 

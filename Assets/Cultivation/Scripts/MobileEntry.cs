@@ -89,7 +89,7 @@ public class MobileEntry : MonoBehaviour
 
         if(!safe)return false;
 
-        font=Resources.Load<Font>("Shared/Cultivation/Fonts/BeVietnamPro-SemiBold");
+        font=GameResources.Load<Font>("Shared/Cultivation/Fonts/BeVietnamPro-SemiBold");
 
         PreviewCamera=GetComponentInChildren<Camera>(true);
 
@@ -139,7 +139,7 @@ public class MobileEntry : MonoBehaviour
             if (updateRequired) yield break;
         }
         RestoreSession();
-        var task=Resources.LoadAsync<Texture2D>("Mobile/Entry/Panel-Login");
+        var task=GameResources.LoadAsync<Texture2D>("Mobile/Entry/Panel-Login");
 
         while(!task.isDone){fill.fillAmount=task.progress*.7f;yield return null;}
 

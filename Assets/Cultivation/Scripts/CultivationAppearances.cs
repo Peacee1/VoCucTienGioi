@@ -18,7 +18,7 @@ public static class CultivationAppearances
     public static GameObject OutfitPrefab(int id)
     {
         if (OutfitAsset(id) == null) return null;
-        if (!OutfitPrefabs[id]) OutfitPrefabs[id] = Resources.Load<GameObject>("Mobile/Characters/Outfits/" + OutfitAssets[id]);
+        if (!OutfitPrefabs[id]) OutfitPrefabs[id] = GameResources.Load<GameObject>("Mobile/Characters/Outfits/" + OutfitAssets[id]);
         return OutfitPrefabs[id];
     }
     public static Texture2D OutfitTexture(int id)
@@ -49,7 +49,7 @@ public static class CultivationAppearances
         if (OutfitAsset(id) == null) return null;
         if (!OutfitSprites[id])
         {
-            var texture = OutfitTexture(id) ?? Resources.Load<Texture2D>("Shared/Cultivation/" + OutfitAssets[id]);
+            var texture = OutfitTexture(id) ?? GameResources.Load<Texture2D>("Shared/Cultivation/" + OutfitAssets[id]);
             if (texture) OutfitSprites[id] = Sprite.Create(texture, new Rect(0, 0, texture.width, texture.height), new Vector2(.5f,.5f), 100);
         }
         return OutfitSprites[id];

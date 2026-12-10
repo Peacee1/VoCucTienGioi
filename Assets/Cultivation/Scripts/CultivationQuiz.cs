@@ -153,11 +153,11 @@ public sealed class CultivationQuiz : MonoBehaviour
 
         soundSource.playOnAwake=false;soundSource.spatialBlend=0;soundSource.volume=.35f;
 
-        questionSound=Resources.Load<AudioClip>("Shared/Cultivation/Audio/ArenaReady");
+        questionSound=GameResources.Load<AudioClip>("Shared/Cultivation/Audio/ArenaReady");
 
-        tickSound=Resources.Load<AudioClip>("Shared/Cultivation/Audio/ArenaTick");
+        tickSound=GameResources.Load<AudioClip>("Shared/Cultivation/Audio/ArenaTick");
 
-        revealSound=Resources.Load<AudioClip>("Shared/Cultivation/Audio/ArenaStart");
+        revealSound=GameResources.Load<AudioClip>("Shared/Cultivation/Audio/ArenaStart");
 
         if(!string.IsNullOrEmpty(EntrySect))sect=EntrySect;
 
@@ -173,9 +173,9 @@ public sealed class CultivationQuiz : MonoBehaviour
 
         }
 
-        font=Resources.Load<Font>("Shared/Cultivation/Fonts/BarlowSemiCondensed-SemiBold") ??
+        font=GameResources.Load<Font>("Shared/Cultivation/Fonts/BarlowSemiCondensed-SemiBold") ??
 
-            Resources.Load<Font>("Shared/Cultivation/Fonts/BeVietnamPro-SemiBold");
+            GameResources.Load<Font>("Shared/Cultivation/Fonts/BeVietnamPro-SemiBold");
 
         startsAt=new DateTimeOffset(2026,11,15,21,0,0,TimeSpan.FromHours(7));
 
@@ -779,7 +779,7 @@ public sealed class CultivationQuiz : MonoBehaviour
 
             var image=guest.root.gameObject.AddComponent<Image>();
 
-            image.sprite=CultivationAppearances.Outfit(player) ?? Resources.Load<Sprite>(CultivationAppearances.ResourcePath(player.appearance,player.realm,sect=="huyetkhe"));
+            image.sprite=CultivationAppearances.Outfit(player) ?? GameResources.Load<Sprite>(CultivationAppearances.ResourcePath(player.appearance,player.realm,sect=="huyetkhe"));
 
             image.preserveAspect=true;image.raycastTarget=false;
 
@@ -791,7 +791,7 @@ public sealed class CultivationQuiz : MonoBehaviour
 
             var plate=nameplate.gameObject.AddComponent<RawImage>();
 
-            plate.texture=Resources.Load<Texture2D>("Shared/Cultivation/DiscipleNameplate");
+            plate.texture=GameResources.Load<Texture2D>("Shared/Cultivation/DiscipleNameplate");
 
             plate.raycastTarget=false;
 

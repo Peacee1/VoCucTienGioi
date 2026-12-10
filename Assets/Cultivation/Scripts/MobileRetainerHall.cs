@@ -56,7 +56,7 @@ public sealed class MobileRetainerHall : MonoBehaviour
     void Start()
     {
         if(!Camera.main){var cam=new GameObject("Camera",typeof(Camera)).GetComponent<Camera>();cam.clearFlags=CameraClearFlags.SolidColor;cam.backgroundColor=new Color(.03f,.1f,.12f);cam.cullingMask=0;}
-        font=Resources.Load<Font>("Shared/Cultivation/Fonts/BeVietnamPro-Bold")??Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
+        font=GameResources.Load<Font>("Shared/Cultivation/Fonts/BeVietnamPro-Bold")??Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
         if(!EventSystem.current)new GameObject("EventSystem",typeof(EventSystem),typeof(InputSystemUIInputModule));
         var canvas=new GameObject("Môn Khách",typeof(RectTransform),typeof(Canvas),typeof(CanvasScaler),typeof(GraphicRaycaster));
         canvas.GetComponent<Canvas>().renderMode=RenderMode.ScreenSpaceOverlay;
@@ -64,7 +64,7 @@ public sealed class MobileRetainerHall : MonoBehaviour
         scaler.referenceResolution=new Vector2(480,850);scaler.matchWidthOrHeight=.5f;
         var root=(RectTransform)canvas.transform;
         var bg=Node(root,"Phong cảnh"); Stretch(bg);
-        var image=bg.gameObject.AddComponent<RawImage>();image.texture=Resources.Load<Texture2D>(Summoning?"MonKhach/Sprites/ChieuHienDai/ChieuHienDaiValley":"LinhCan/Sprites/UnifiedBackground");
+        var image=bg.gameObject.AddComponent<RawImage>();image.texture=GameResources.Load<Texture2D>(Summoning?"MonKhach/Sprites/ChieuHienDai/ChieuHienDaiValley":"LinhCan/Sprites/UnifiedBackground");
         image.color=Summoning?new Color(.52f,.64f,.66f):new Color(.48f,.56f,.59f);image.raycastTarget=false;
         if(Summoning)
         {
@@ -328,7 +328,7 @@ public sealed class MobileRetainerHall : MonoBehaviour
         if (art != null) return Resources.Load<Texture2D>("MonKhach/Sprites/" + art);
         if(member.name=="Diệp Tiểu Mãn")
             return Resources.Load<Texture2D>("MonKhach/Sprites/DiepTieuMan/DiepTieuMan");
-        return Resources.Load<Texture2D>(CultivationAppearances.ResourcePath((member.id%2)*2,member.realm));
+        return GameResources.Load<Texture2D>(CultivationAppearances.ResourcePath((member.id%2)*2,member.realm));
     }
 
     void Portals()

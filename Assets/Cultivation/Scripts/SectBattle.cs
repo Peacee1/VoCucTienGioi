@@ -5746,7 +5746,7 @@ public sealed class SectBattle : MonoBehaviour
 
         PlaySkillAudio(ref skillSfxAudio, "ThaoMocSkillSfx");
 
-        Texture2D texture = Resources.Load<Texture2D>("Mobile/UI/Expedition/FX/JadeThorn");
+        Texture2D texture = GameResources.Load<Texture2D>("Mobile/UI/Expedition/FX/JadeThorn");
 
         if (texture == null)
 
@@ -5830,9 +5830,9 @@ public sealed class SectBattle : MonoBehaviour
 
         PlaySkillAudio(ref skillSfxAudio, "ElephantSkillSfx");
 
-        var elephantTexture = Resources.Load<Texture2D>("Mobile/UI/Expedition/FX/TidalElephant");
+        var elephantTexture = GameResources.Load<Texture2D>("Mobile/UI/Expedition/FX/TidalElephant");
 
-        var waveTexture = Resources.Load<Texture2D>("Mobile/UI/Expedition/FX/TidalCrest");
+        var waveTexture = GameResources.Load<Texture2D>("Mobile/UI/Expedition/FX/TidalCrest");
 
         if (elephantTexture == null || waveTexture == null)
 

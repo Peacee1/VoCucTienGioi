@@ -71,7 +71,7 @@ public sealed class MobileChatPreview : MonoBehaviour, IBeginDragHandler, IDragH
         activeChat = this;
         RetainPortraits();
         session = MobileEntry.SessionCookie;
-        font = Resources.Load<Font>("Shared/Cultivation/Fonts/BeVietnamPro-SemiBold")
+        font = GameResources.Load<Font>("Shared/Cultivation/Fonts/BeVietnamPro-SemiBold")
             ?? transform.Find("Messages")?.GetComponent<Text>()?.font
             ?? Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
         var icon = transform.Find("Open")?.GetComponent<RawImage>();
@@ -248,7 +248,7 @@ public sealed class MobileChatPreview : MonoBehaviour, IBeginDragHandler, IDragH
         landscape.color = new Color(.70f,.84f,.89f);
         landscape.raycastTarget = false;
         var title = Label("Header", panel, "Truyền Âm", 30);
-        title.font = Resources.Load<Font>("Shared/Cultivation/Fonts/CombatPower-Palatino") ?? font;
+        title.font = GameResources.Load<Font>("Shared/Cultivation/Fonts/CombatPower-Palatino") ?? font;
         title.fontStyle = FontStyle.Bold;
         title.color = new Color(1,.86f,.59f);
         Place(title.rectTransform, Vector2.up, Vector2.one, new(21,-65), new(-64,-7));
@@ -580,9 +580,9 @@ public sealed class MobileChatPreview : MonoBehaviour, IBeginDragHandler, IDragH
         if (!cache.TryGetValue(key, out var portrait))
         {
             string path = "Mobile/Characters/" + sect + "/" + baseKey + (sect == "LinhKhe" ? "-LuyenKhi" : "");
-            var sprite = CultivationAppearances.OutfitSprite(outfit) ?? Resources.Load<Sprite>(path);
-            var texture = sprite ? sprite.texture : Resources.Load<Texture2D>(path);
-            var source = Resources.Load<Material>("Mobile/UI/Mentorship/MentorshipAvatar");
+            var sprite = CultivationAppearances.OutfitSprite(outfit) ?? GameResources.Load<Sprite>(path);
+            var texture = sprite ? sprite.texture : GameResources.Load<Texture2D>(path);
+            var source = GameResources.Load<Material>("Mobile/UI/Mentorship/MentorshipAvatar");
             Material material = null;
             if (texture && source)
             {
@@ -625,7 +625,7 @@ public sealed class MobileChatPreview : MonoBehaviour, IBeginDragHandler, IDragH
 
     private Sprite LoadArt(string path, Rect uv, float borderRatio = 0)
     {
-        var texture = Resources.Load<Texture2D>("Mobile/UI/" + path);
+        var texture = GameResources.Load<Texture2D>("Mobile/UI/" + path);
         if (!texture) return null;
         var rect = new Rect(uv.x * texture.width, uv.y * texture.height, uv.width * texture.width, uv.height * texture.height);
         float border = Mathf.Min(rect.width, rect.height) * borderRatio;

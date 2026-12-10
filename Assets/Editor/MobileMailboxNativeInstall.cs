@@ -6,7 +6,7 @@ using UnityEngine;using UnityEditor;using UnityEditor.SceneManagement;using Unit
  var scene=UnityEngine.SceneManagement.SceneManager.GetSceneByPath("Assets/Scenes/Mobile/KhuTapDich.unity");if(!scene.IsValid()||!scene.isLoaded)return;Transform home=null;
  foreach(var root in scene.GetRootGameObjects())foreach(var tr in root.GetComponentsInChildren<Transform>(true))if(tr.name=="Mobile Home UI")home=tr;
  if(!home)return;running=true;try{
- const string path="Assets/Resources/Mobile/UI/Mail/MailPanel.prefab";
+ const string path="Assets/Resources/Thu/Prefabs/MailPanel.prefab";
  AssetDatabase.ImportAsset(path,ImportAssetOptions.ForceUpdate|ImportAssetOptions.ForceSynchronousImport);
  if(EditorApplication.isPlayingOrWillChangePlaymode)return;
  var prefab=AssetDatabase.LoadAssetAtPath<GameObject>(path);if(!prefab)return;int count=prefab.GetComponentsInChildren<RawImage>(true).Length;

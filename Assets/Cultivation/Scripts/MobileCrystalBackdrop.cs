@@ -29,8 +29,8 @@ public sealed class MobileCrystalBackdrop : RawImage
         if (artPath != activeArtPath)
         {
             activeArtPath = artPath;
-            texture = Resources.Load<Texture2D>(artPath);
-            if (!texture) texture = Resources.Load<Texture2D>(wide ? portraitPath : tabletPath);
+            texture = GameResources.Load<Texture2D>(artPath);
+            if (!texture) texture = GameResources.Load<Texture2D>(wide ? portraitPath : tabletPath);
             color = texture ? new Color(.79f,.88f,.92f) : new Color(.025f,.072f,.10f);
         }
         if (!texture) return;

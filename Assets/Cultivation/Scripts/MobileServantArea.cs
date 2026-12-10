@@ -177,7 +177,7 @@ public sealed class MobileServantArea : MonoBehaviour
 
     IEnumerator FloatXp(double amount,string sect)
     {
-        if(!xpFont){xpFont=TMP_FontAsset.CreateFontAsset(Resources.Load<Font>("Shared/Cultivation/Fonts/CombatPower-Brush"));owned.Add(xpFont);}
+        if(!xpFont){xpFont=TMP_FontAsset.CreateFontAsset(GameResources.Load<Font>("Shared/Cultivation/Fonts/CombatPower-Brush"));owned.Add(xpFont);}
         if(!xpLabel)
         {
             xpLabel=new GameObject("EXP nhận thực tế",typeof(TextMeshPro)).GetComponent<TextMeshPro>();
@@ -197,8 +197,8 @@ public sealed class MobileServantArea : MonoBehaviour
     }
     Sprite LoadArt(string path)
     {
-        var sprite=Resources.Load<Sprite>(path);if(sprite)return sprite;
-        var texture=Resources.Load<Texture2D>(path);if(!texture)return null;
+        var sprite=GameResources.Load<Sprite>(path);if(sprite)return sprite;
+        var texture=GameResources.Load<Texture2D>(path);if(!texture)return null;
         sprite=Sprite.Create(texture,new Rect(0,0,texture.width,texture.height),Vector2.one*.5f,100);characterOwned.Add(sprite);return sprite;
     }
     SpriteRenderer Part(Transform parent,string name,Sprite sprite,float size,int order,Vector3 position)
@@ -243,10 +243,10 @@ public sealed class MobileServantArea : MonoBehaviour
         string[] shaders={"LinhKheArray","LinhKheSpiritFlow"};
         for(int i=0;i<shaders.Length;i++)
         {
-            var shader=Resources.Load<Shader>("Mobile/Entry/"+shaders[i]);if(!shader)continue;
+            var shader=GameResources.Load<Shader>("Mobile/Entry/"+shaders[i]);if(!shader)continue;
             var mat=new Material(shader);characterOwned.Add(mat);
             mat.SetColor("_Tint",CurrentProfile.sect=="huyetkhe"?new Color(1,.12f,.20f):CurrentProfile.sect=="dankhe"?new Color(.12f,1,.57f):new Color(.12f,.58f,1));
-            if(i==0)mat.mainTexture=Resources.Load<Texture2D>("Mobile/Entry/LinhKheArray-Art");
+            if(i==0)mat.mainTexture=GameResources.Load<Texture2D>("Mobile/Entry/LinhKheArray-Art");
             var fx=GameObject.CreatePrimitive(PrimitiveType.Quad);fx.name=shaders[i];
             Destroy(fx.GetComponent<Collider>());fx.transform.SetParent(player,false);
             fx.transform.localPosition=i==0?new Vector3(0,-.35f,-.02f):new Vector3(0,.65f,-.03f);

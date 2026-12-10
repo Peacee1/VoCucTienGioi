@@ -79,7 +79,7 @@ public sealed class MobileWorldWingRig : MonoBehaviour
         return new Vector4(progress, strength, 0, 0);
     }
 
-    internal static Texture2D LoadMoteTexture() => Resources.Load<Texture2D>(MoteArt);
+    internal static Texture2D LoadMoteTexture() => GameResources.Load<Texture2D>(MoteArt);
 
     internal static Material DustMaterial()
     {

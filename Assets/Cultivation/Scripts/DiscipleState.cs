@@ -324,7 +324,7 @@ public static class PublishedRealms
     static void Initialize()
     {
         if (current != null) return;
-        var bundled = UnityEngine.Resources.Load<UnityEngine.TextAsset>("RealmCatalog");
+        var bundled = GameResources.Load<UnityEngine.TextAsset>("RealmCatalog");
         Install(bundled.text);
         if (UnityEngine.PlayerPrefs.HasKey(CacheKey)) Install(UnityEngine.PlayerPrefs.GetString(CacheKey));
     }

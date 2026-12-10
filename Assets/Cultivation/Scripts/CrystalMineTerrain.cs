@@ -9,7 +9,7 @@ public sealed class CrystalMineTerrain : MonoBehaviour
     [Serializable] sealed class Layout { public Station[] stations; public Production production; }
     static Layout layout;
     static Layout Config => layout ??= JsonUtility.FromJson<Layout>(
-        Resources.Load<TextAsset>("Mobile/Expedition/CrystalMine/Layout").text);
+        GameResources.Load<TextAsset>("Mobile/Expedition/CrystalMine/Layout").text);
     public static Station[] Stations => Config.stations;
     public static Production OreProduction => Config.production;
     Mesh terrain, tracks;

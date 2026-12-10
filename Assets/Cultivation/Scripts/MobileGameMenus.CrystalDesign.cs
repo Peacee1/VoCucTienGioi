@@ -22,7 +22,7 @@ public sealed partial class MobileGameMenus
         backdrop.transform.SetAsFirstSibling();
         backdrop.raycastTarget = false;
         backdrop.Configure(CrystalArt+"ObservatoryPortrait",CrystalArt+"Observatory");
-        var caveMaterial = Resources.Load<Material>(CrystalArt+"Cave Currents");
+        var caveMaterial = GameResources.Load<Material>(CrystalArt+"Cave Currents");
         if (caveMaterial)
         {
             var caveFlow = CrystalImage(page,"Luồng linh khí trong động");
@@ -34,7 +34,7 @@ public sealed partial class MobileGameMenus
         EnsureCrystalStoneArt();
         var title = layout.Find("Title");
         if (title) title.gameObject.SetActive(false);
-        var headingArt = Resources.Load<Texture2D>(CrystalArt+"Huyen Tinh Title");
+        var headingArt = GameResources.Load<Texture2D>(CrystalArt+"Huyen Tinh Title");
         if (headingArt)
         {
             var heading = CrystalImage(layout,"Sprite Huyền Tinh",headingArt);
@@ -66,9 +66,9 @@ public sealed partial class MobileGameMenus
             if (!child.name.StartsWith("Socket ",System.StringComparison.Ordinal))
                 child.gameObject.SetActive(false);
         CrystalPlace(formation,215,-301,374,374);
-        var flow = CrystalImage(formation,"Trận bàn linh quang",Resources.Load<Texture2D>(CrystalArt+"Astrolabe"));
+        var flow = CrystalImage(formation,"Trận bàn linh quang",GameResources.Load<Texture2D>(CrystalArt+"Astrolabe"));
         CrystalStretch(flow.rectTransform);
-        flow.material = Resources.Load<Material>(CrystalArt+"Jade Flow");
+        flow.material = GameResources.Load<Material>(CrystalArt+"Jade Flow");
         flow.enabled = flow.texture && flow.material && flow.material.HasProperty("_Flow");
         flow.transform.SetAsFirstSibling();
 
@@ -164,8 +164,8 @@ public sealed partial class MobileGameMenus
     {
         if (crystalStones[0]) return;
         for (int i = 0; i < crystalStones.Length; i++)
-            crystalStones[i] = Resources.Load<Texture2D>(CrystalArt+"Stone"+(i == 4 ? 5 : i));
-        crystalStoneMaterial = Resources.Load<Material>(CrystalArt+"Socket Cut");
+            crystalStones[i] = GameResources.Load<Texture2D>(CrystalArt+"Stone"+(i == 4 ? 5 : i));
+        crystalStoneMaterial = GameResources.Load<Material>(CrystalArt+"Socket Cut");
     }
 
     private void DrawCrystalStone(RawImage icon,int type,int tier)
@@ -202,7 +202,7 @@ public sealed partial class MobileGameMenus
     private static Text CrystalLabel(Transform parent,string value,int size,Color color)
     {
         var label = CrystalRect(parent,value).gameObject.AddComponent<MobileSharpText>();
-        label.font = Resources.Load<Font>("Shared/Cultivation/Fonts/CombatPower-SerifBold");
+        label.font = GameResources.Load<Font>("Shared/Cultivation/Fonts/CombatPower-SerifBold");
         if (!label.font) label.font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
         label.text = value;
         label.fontSize = size;

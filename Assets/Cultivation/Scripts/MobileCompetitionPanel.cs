@@ -143,13 +143,13 @@ internal sealed class MobileCompetitionPanel : MonoBehaviour
 
     private void Build(RectTransform root)
     {
-        font = Resources.Load<Font>("Shared/Cultivation/Fonts/BeVietnamPro-SemiBold");
+        font = GameResources.Load<Font>("Shared/Cultivation/Fonts/BeVietnamPro-SemiBold");
         if (!font) font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
         panel = Child("Panel", root);
         panel.gameObject.SetActive(false);
         Fit(panel, Vector2.zero, Vector2.one, Vector2.zero, Vector2.zero);
         var image = panel.gameObject.AddComponent<Image>();
-        var frame = Resources.Load<Texture2D>("Mobile/UI/Chat/Chat-Floating-Frame");
+        var frame = GameResources.Load<Texture2D>("Mobile/UI/Chat/Chat-Floating-Frame");
         if (frame)
         {
             frameSprite = Sprite.Create(frame, new Rect(0, 0, frame.width, frame.height), Vector2.one * .5f,
@@ -331,8 +331,8 @@ internal sealed class MobileCompetitionPanel : MonoBehaviour
         Fit(duelBackdrop, Vector2.zero, Vector2.one, Vector2.zero, Vector2.zero);
         battleArt = Child("Nền giao tranh", duelBackdrop).gameObject.AddComponent<RawImage>();
         Fit(battleArt.rectTransform, Vector2.zero, Vector2.one, Vector2.zero, Vector2.zero);
-        phoneArena = Resources.Load<Texture2D>("Mobile/UI/Arena/Battle");
-        tabletArena = Resources.Load<Texture2D>("Mobile/UI/Arena/BattleTablet");
+        phoneArena = GameResources.Load<Texture2D>("Mobile/UI/Arena/Battle");
+        tabletArena = GameResources.Load<Texture2D>("Mobile/UI/Arena/BattleTablet");
         battleAspect = battleArt.gameObject.AddComponent<AspectRatioFitter>();
         battleAspect.aspectMode = AspectRatioFitter.AspectMode.HeightControlsWidth;
         battleArt.raycastTarget = false;
@@ -394,7 +394,7 @@ internal sealed class MobileCompetitionPanel : MonoBehaviour
             else if (sparring) OpenRankings();
             else OpenArena();
         });
-        sparIcon = Resources.Load<Texture2D>("Mobile/UI/Arena/SparSword");
+        sparIcon = GameResources.Load<Texture2D>("Mobile/UI/Arena/SparSword");
         var bannerMask = Child("Khung bảng đại chiêu", duelStage);
         Fit(bannerMask, Vector2.zero, Vector2.one, Vector2.zero, Vector2.zero);
         bannerMask.gameObject.AddComponent<RectMask2D>();
@@ -782,7 +782,7 @@ internal sealed class MobileCompetitionPanel : MonoBehaviour
             if (revision != requestId || session != MobileEntry.SessionCookie) yield break;
             string label = remaining == 0 ? "START" : remaining.ToString(Vietnamese);
             string asset = remaining == 0 ? "CountdownStart" : "Countdown" + remaining;
-            countdownArt.texture = Resources.Load<Texture2D>("Mobile/UI/Arena/" + asset);
+            countdownArt.texture = GameResources.Load<Texture2D>("Mobile/UI/Arena/" + asset);
             countdownArt.enabled = countdownArt.texture != null;
             duelAction.text = countdownArt.enabled ? "" : label;
             yield return new WaitForSecondsRealtime(remaining == 0 ? .65f : .85f);
@@ -961,7 +961,7 @@ internal sealed class MobileCompetitionPanel : MonoBehaviour
             image.rectTransform.localRotation = child.localRotation;
             image.transform.SetSiblingIndex(body.transform.GetSiblingIndex());
             image.texture = glow ? source.texture
-                : Resources.Load<Texture2D>("Mobile/Characters/LawRings/LawRing-" + LawRings[style]);
+                : GameResources.Load<Texture2D>("Mobile/Characters/LawRings/LawRing-" + LawRings[style]);
             image.uvRect = glow ? source.uvRect : new Rect(0,0,1,1);
             image.material = glow ? source.material : null;
             image.enabled = false;
@@ -992,7 +992,7 @@ internal sealed class MobileCompetitionPanel : MonoBehaviour
         string group = sect == "huyetkhe" ? "HuyetKhe" : sect == "dankhe" ? "DanKhe" : "LinhKhe";
         string path = "Mobile/Characters/" + group + "/" + group + (female ? "-Female" : "-Male")
             + (group == "LinhKhe" ? "-LuyenKhi" : "");
-        art.texture = Resources.Load<Texture2D>(path);
+        art.texture = GameResources.Load<Texture2D>(path);
         art.enabled = art.texture != null;
     }
 
@@ -1069,7 +1069,7 @@ internal sealed class MobileCompetitionPanel : MonoBehaviour
         const string waveKey = "TidalCrest";
         if (!skillTextures.TryGetValue(waveKey, out var waveTexture))
         {
-            waveTexture = Resources.Load<Texture2D>("Mobile/UI/Expedition/FX/" + waveKey);
+            waveTexture = GameResources.Load<Texture2D>("Mobile/UI/Expedition/FX/" + waveKey);
             skillTextures[waveKey] = waveTexture;
         }
         if (!waveTexture) { impact(); yield break; }
@@ -1148,7 +1148,7 @@ internal sealed class MobileCompetitionPanel : MonoBehaviour
         if (key == null) { impact(); yield break; }
         if (!skillTextures.TryGetValue(key,out var texture))
         {
-            texture = Resources.Load<Texture2D>("Mobile/UI/Expedition/FX/" + key);
+            texture = GameResources.Load<Texture2D>("Mobile/UI/Expedition/FX/" + key);
             skillTextures[key] = texture;
         }
         if (!texture) { yield return new WaitForSecondsRealtime(.4f); impact(); yield break; }
@@ -1322,7 +1322,7 @@ internal sealed class MobileCompetitionPanel : MonoBehaviour
             art.raycastTarget = false;
         }
         if (!skillTextures.TryGetValue(key, out var texture))
-            skillTextures[key] = texture = Resources.Load<Texture2D>("Mobile/UI/Expedition/FX/" + key);
+            skillTextures[key] = texture = GameResources.Load<Texture2D>("Mobile/UI/Expedition/FX/" + key);
         art.texture = texture;
         art.color = Color.Lerp(tint, Color.white, .35f);
         art.uvRect = side == 1 ? new Rect(0,0,1,1) : new Rect(1,0,-1,1);
@@ -1367,7 +1367,7 @@ internal sealed class MobileCompetitionPanel : MonoBehaviour
         if (!body.texture) return;
         if (!overlay)
         {
-            var shader = Resources.Load<Shader>("Mobile/UI/Expedition/FX/HuntDanHoaFire");
+            var shader = GameResources.Load<Shader>("Mobile/UI/Expedition/FX/HuntDanHoaFire");
             if (!shader || !shader.isSupported) return;
             var material = burnMaterials[side] = new Material(shader);
             material.SetFloat("_RimWidth", .012f);
@@ -1652,7 +1652,7 @@ internal sealed class MobileCompetitionPanel : MonoBehaviour
 
     private static Sprite LoadFrame(string path, Rect uv, float borderRatio)
     {
-        var texture = Resources.Load<Texture2D>(path);
+        var texture = GameResources.Load<Texture2D>(path);
         if (!texture) return null;
         var rect = new Rect(uv.x * texture.width, uv.y * texture.height, uv.width * texture.width, uv.height * texture.height);
         float border = Mathf.Min(rect.width, rect.height) * borderRatio;

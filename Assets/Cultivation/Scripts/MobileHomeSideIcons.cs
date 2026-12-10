@@ -103,8 +103,8 @@ public sealed class MobileHomeSideIcons:MonoBehaviour {
      button.targetGraphic = target;
      button.onClick.AddListener(action);
 
-     AddIconVisuals(rect, Resources.Load<Texture2D>("Mobile/UI/MenuIcons/Icon-" + key),
-         Resources.Load<Texture2D>("Mobile/UI/MenuIcons/Label-" + key), caption);
+     AddIconVisuals(rect, GameResources.Load<Texture2D>("Mobile/UI/MenuIcons/Icon-" + key),
+         GameResources.Load<Texture2D>("Mobile/UI/MenuIcons/Label-" + key), caption);
      root.AddComponent<MobileUIFeedback>();
      return rect;
  }
@@ -143,7 +143,7 @@ public sealed class MobileHomeSideIcons:MonoBehaviour {
      label.rectTransform.anchorMax = Vector2.right;
      label.rectTransform.offsetMin = new Vector2(-8, 0);
      label.rectTransform.offsetMax = new Vector2(8, 21);
-     label.font = Resources.Load<Font>("Shared/Cultivation/Fonts/CombatPower-SerifBold");
+     label.font = GameResources.Load<Font>("Shared/Cultivation/Fonts/CombatPower-SerifBold");
      if (!label.font) label.font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
      label.fontSize = 15;
      label.horizontalOverflow = HorizontalWrapMode.Overflow;

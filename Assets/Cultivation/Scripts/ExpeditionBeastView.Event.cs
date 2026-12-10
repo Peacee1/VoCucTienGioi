@@ -228,7 +228,7 @@ public sealed partial class ExpeditionBeastView
         label.rectTransform.SetParent(parent, false);
         label.rectTransform.anchoredPosition = position;
         label.rectTransform.sizeDelta = size;
-        label.font = Resources.Load<Font>("Shared/Cultivation/Fonts/BeVietnamPro-SemiBold")
+        label.font = GameResources.Load<Font>("Shared/Cultivation/Fonts/BeVietnamPro-SemiBold")
             ?? Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
         label.fontSize = fontSize;
         label.alignment = TextAnchor.MiddleCenter;

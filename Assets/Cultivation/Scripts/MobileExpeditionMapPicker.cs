@@ -37,7 +37,7 @@ internal static class MobileExpeditionMapPicker
 
         var error = Label(panelRect, "", new Vector2(0, -275), new Vector2(360, 22), 14);
         error.color = new Color(1, .62f, .53f);
-        var landscapes = Resources.Load<Texture2D>("Mobile/UI/ExpeditionMapPanoramas");
+        var landscapes = GameResources.Load<Texture2D>("Mobile/UI/ExpeditionMapPanoramas");
         Card("Man Hoang Thảo Nguyên", "Bán Thần – Chúa Tể", 0, () => Load(false));
         Card("Lạc Trần Sơn Mạch", "Trúc Cơ – Nguyên Anh", 1, () => Load(true));
         Card("Huyền Tinh Địa Uyên", "Vĩnh Hằng", 2, () => Load(false, true));
@@ -69,7 +69,7 @@ internal static class MobileExpeditionMapPicker
             var art = new GameObject("Phong cảnh", typeof(RectTransform), typeof(RawImage)).GetComponent<RawImage>();
             art.rectTransform.SetParent(card, false);
             art.rectTransform.sizeDelta = card.sizeDelta - Vector2.one * 2;
-            art.texture = index == 3 ? Resources.Load<Texture2D>("Mobile/Expedition/LongCung/Card") : landscapes;
+            art.texture = index == 3 ? GameResources.Load<Texture2D>("Mobile/Expedition/LongCung/Card") : landscapes;
             art.uvRect = index == 3 ? new Rect(0,0,1,1) : new Rect(0, (2 - index) / 3f + .001f, 1, 1f / 3f - .002f);
             art.color = landscapes ? Color.white : new Color(.09f, .21f, .23f);
             art.raycastTarget = false;
@@ -132,7 +132,7 @@ internal static class MobileExpeditionMapPicker
         label.rectTransform.SetParent(parent, false);
         label.rectTransform.anchoredPosition = position;
         label.rectTransform.sizeDelta = size;
-        label.font = Resources.Load<Font>("Shared/Cultivation/Fonts/BeVietnamPro-Bold")
+        label.font = GameResources.Load<Font>("Shared/Cultivation/Fonts/BeVietnamPro-Bold")
                      ?? Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
         label.color = new Color(1,.87f,.58f);
         label.fontSize = fontSize;

@@ -10,8 +10,8 @@ namespace Cultivation.Expedition
 
         private void BuildSwordgrass()
         {
-            var shader = Resources.Load<Shader>(ResourceRoot + "LacTran/LacTranSwordgrass");
-            var texture = Resources.Load<Texture2D>(ResourceRoot + "LacTran/Swordgrass");
+            var shader = GameResources.Load<Shader>(ResourceRoot + "LacTran/LacTranSwordgrass");
+            var texture = GameResources.Load<Texture2D>(ResourceRoot + "LacTran/Swordgrass");
             if (!shader || !shader.isSupported || !texture) return;
             swordgrassMaterial = new Material(shader) { name = "Lac Tran Swordgrass", mainTexture = texture };
             const int cells = 10;

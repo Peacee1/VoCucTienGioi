@@ -244,7 +244,7 @@ public sealed partial class MobileFishingPond : Graphic, IPointerClickHandler
             body.anchoredPosition = Vector2.zero;
             var profile = MobileServantArea.CurrentProfile;
             string path = ExpeditionPlayerVisual.CharacterBodyPath(profile?.sect, profile?.character?.Gender ?? 0);
-            angler.texture = Resources.Load<Texture2D>(path) ?? MobileDownloadArt.Load<Texture2D>(path);
+            angler.texture = GameResources.Load<Texture2D>(path) ?? MobileDownloadArt.Load<Texture2D>(path);
         }
         angler.enabled = angler.texture;
     }

@@ -39,7 +39,7 @@ namespace Cultivation.Expedition
 
         private void BuildBloodLake()
         {
-            var shader = Resources.Load<Shader>(ResourceRoot + "Shaders/ZooWater");
+            var shader = GameResources.Load<Shader>(ResourceRoot + "Shaders/ZooWater");
             if (!shader || !shader.isSupported) return;
             bloodLakeWater = new Material(shader) { name = "Lac Tran Blood Lake" };
             bloodLakeWater.SetVector("_LakeHighlight", new Vector4(.12f, .018f, .033f, 0));

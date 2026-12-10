@@ -20,7 +20,7 @@ public sealed class MobileEquipmentIconFit : BaseMeshEffect
         if (catalogue == null)
         {
             catalogue = new Dictionary<string, Rect>(StringComparer.Ordinal);
-            var data = Resources.Load<TextAsset>("Mobile/UI/Inventory/EquipmentIconBounds");
+            var data = GameResources.Load<TextAsset>("Mobile/UI/Inventory/EquipmentIconBounds");
             if (data)
                 foreach (var entry in JsonUtility.FromJson<Catalogue>(data.text).entries)
                 {

@@ -84,7 +84,7 @@ public sealed class MobileSpiritFlowPaths : MonoBehaviour
         }
         if(trailMaterial)Destroy(trailMaterial);
         absorption=material.GetFloat("_AbsorptionHeight");
-        var shader=Resources.Load<Shader>("Mobile/Entry/SpiritTrail");
+        var shader=GameResources.Load<Shader>("Mobile/Entry/SpiritTrail");
         if(!shader)return;
         trailMaterial=new Material(shader);trailMaterial.color=material.GetColor("_Tint");
         if(!dotSprite)
@@ -152,7 +152,7 @@ public sealed class MobileSpiritFlowPaths : MonoBehaviour
     }
     void ConfigureRoundHeads()
     {
-        var shader=Resources.Load<Shader>("Mobile/Entry/SpiritHead");
+        var shader=GameResources.Load<Shader>("Mobile/Entry/SpiritHead");
         if(shader&&!headMaterial)headMaterial=new Material(shader);
         for(int k=0;k<8;k++)
         {

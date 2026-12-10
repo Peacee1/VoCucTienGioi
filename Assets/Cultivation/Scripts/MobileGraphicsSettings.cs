@@ -14,7 +14,7 @@ public static class MobileGraphicsSettings
     {
         get
         {
-            if(!config)config=Resources.Load<MobileGraphicsConfig>(ConfigPath);
+            if(!config)config=GameResources.Load<MobileGraphicsConfig>(ConfigPath);
             if(config&&config.Get(Selected)!=null)return config.Get(Selected);
             // A missing config must not break login or disable all effects.
             return Selected switch

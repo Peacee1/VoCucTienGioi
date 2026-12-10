@@ -45,7 +45,7 @@ public sealed partial class MobileGameMenus {
   menu.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal,150);
   menu.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical,164);
   menu.localScale=Vector3.one;
-  if(!actionButtonTexture)actionButtonTexture=Resources.Load<Texture2D>("Mobile/UI/Inventory/ItemActionJade");
+  if(!actionButtonTexture)actionButtonTexture=GameResources.Load<Texture2D>("Mobile/UI/Inventory/ItemActionJade");
   var heading=menu.Find("Item Name") as RectTransform;
   if(!heading)
   {
@@ -58,7 +58,7 @@ public sealed partial class MobileGameMenus {
   heading.anchoredPosition=new Vector2(0,-5);
   heading.sizeDelta=new Vector2(-14,34);
   var title=heading.GetComponent<Text>();
-  title.font=Resources.Load<Font>("Shared/Cultivation/Fonts/BeVietnamPro-Bold");
+  title.font=GameResources.Load<Font>("Shared/Cultivation/Fonts/BeVietnamPro-Bold");
   title.alignment=TextAnchor.MiddleCenter;
   title.resizeTextForBestFit=true;
   title.resizeTextMinSize=9;

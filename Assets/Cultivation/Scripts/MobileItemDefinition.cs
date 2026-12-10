@@ -21,6 +21,6 @@ public sealed class MobileItemDefinition : ScriptableObject
             var shard = Resources.Load<MobileItemDefinition>("LinhThu/Data/Shards/" + id);
             if (shard) return shard;
         }
-        return Resources.Load<MobileItemDefinition>("Mobile/Items/" + id);
+        return GameResources.Load<MobileItemDefinition>("Mobile/Items/" + id);
     }
 }

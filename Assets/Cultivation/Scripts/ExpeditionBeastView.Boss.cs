@@ -78,7 +78,7 @@ public sealed partial class ExpeditionBeastView
         if (bossImpactFrames[row, 0] != null) return;
         for (int i = 0; i < BossImpactFrameCount; i++)
             bossImpactFrames[row, i] =
-                Resources.LoadAsync<Sprite>($"Mobile/UI/Expedition/Boss-Skill-{skill}-Anim-{i + 1:00}");
+                GameResources.LoadAsync<Sprite>($"Mobile/UI/Expedition/Boss-Skill-{skill}-Anim-{i + 1:00}");
     }
 
     private void SetBossSkillSprites(BossCast cast, bool impact)
@@ -90,7 +90,7 @@ public sealed partial class ExpeditionBeastView
         {
             string phaseName = impact ? "Impact" : "Warning";
             art = bossArt[skill - 1, phaseIndex] =
-                Resources.Load<Sprite>($"Mobile/UI/Expedition/Boss-Skill-{skill}-{phaseName}");
+                GameResources.Load<Sprite>($"Mobile/UI/Expedition/Boss-Skill-{skill}-{phaseName}");
         }
         int count = skill == 3 ? Mathf.Min(BossImpactPointLimit, cast.points?.Length ?? 0) : 1;
         Vector2 origin = new Vector2(cast.x, cast.y);

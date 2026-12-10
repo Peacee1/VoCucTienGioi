@@ -8,7 +8,7 @@ public sealed partial class MobileGameMenus
 {
  Material collectionGrayscale;
  void ApplyCollectionOwnership(RectTransform row,bool owned){
-  if(!owned&&!collectionGrayscale)collectionGrayscale=Resources.Load<Material>("Mobile/UI/CollectionGrayscale");
+  if(!owned&&!collectionGrayscale)collectionGrayscale=GameResources.Load<Material>("Mobile/UI/CollectionGrayscale");
   foreach(var graphic in row.GetComponentsInChildren<Graphic>(true))graphic.material=owned?null:collectionGrayscale;
  }
  Material portraitExpMaterial;
@@ -310,7 +310,7 @@ public sealed partial class MobileGameMenus
  {
   const string id="dia-mach-chi-ton";
   if(holder.Find(id))return;
-  var prefab=Resources.Load<GameObject>("Mobile/UI/Titles/"+id);
+  var prefab=GameResources.Load<GameObject>("Mobile/UI/Titles/"+id);
   if(!prefab)return;
   var rect=(RectTransform)Instantiate(prefab,holder,false).transform;
   rect.name=id;rect.localScale=Vector3.one*(holder.rect.width/284f);
@@ -344,7 +344,7 @@ public sealed partial class MobileGameMenus
  void SceneArt(RawImage image,string key)
  {
   key=key??"";key=key.Replace("/portraits/","").Replace(".webp","").Replace(".png","");
-  var texture=string.IsNullOrEmpty(key)?null:CultivationAppearances.OutfitTexture(key)??Resources.Load<Texture2D>(key)??CachedArt(key);image.texture=texture;image.enabled=texture;
+  var texture=string.IsNullOrEmpty(key)?null:CultivationAppearances.OutfitTexture(key)??GameResources.Load<Texture2D>(key)??CachedArt(key);image.texture=texture;image.enabled=texture;
   // The authored RectTransform is retained. Runtime only updates the image content.
  }
  Texture2D equipButtonTexture,equippedButtonTexture;
@@ -352,8 +352,8 @@ public sealed partial class MobileGameMenus
  {
   var art=button.targetGraphic as RawImage;if(!art)return;
   bool equip=label=="Mặc",equipped=label=="Đang mặc";
-  if(equip&&!equipButtonTexture)equipButtonTexture=Resources.Load<Texture2D>("Mobile/UI/Buttons/Button-Equip");
-  if(equipped&&!equippedButtonTexture)equippedButtonTexture=Resources.Load<Texture2D>("Mobile/UI/Buttons/Button-Equipped");
+  if(equip&&!equipButtonTexture)equipButtonTexture=GameResources.Load<Texture2D>("Mobile/UI/Buttons/Button-Equip");
+  if(equipped&&!equippedButtonTexture)equippedButtonTexture=GameResources.Load<Texture2D>("Mobile/UI/Buttons/Button-Equipped");
   art.texture=equip?equipButtonTexture:equipped?equippedButtonTexture:null;art.uvRect=equip?new Rect(0.0174954f,0.1698895f,0.96040516f,0.68093923f):equipped?new Rect(0.01703499f,0.16712707f,0.96639042f,0.68646409f):new Rect(0,0,1,1);
   art.color=(equip||equipped)?(button.interactable?Color.white:new Color(.55f,.55f,.55f,1)):new Color(.08f,.22f,.26f,1);
   var text=button.transform.Find("Label").GetComponent<Text>();text.enabled=!(equip||equipped)||!art.texture;
@@ -368,7 +368,7 @@ public sealed partial class MobileGameMenus
   var selectedRings=new System.Collections.Generic.HashSet<string>();
   int visible=CultivationArtifactSelection.VisibleWheels(p.realm);
   for(int i=0;i<visible;i++)selectedRings.Add(ringStyles[((CultivationArtifactSelection.WheelFor(p,i)%7)+7)%7]);
-  foreach(string ring in ringStyles){var holder=page.Find("Layout/Portrait stage/Law Ring "+ring);if(holder){var image=holder.GetComponent<RawImage>();image.texture=Resources.Load<Texture2D>("Mobile/Characters/LawRings/LawRing-"+ring);image.material=null;image.color=Color.white;MobileUIPanelMotion.SetVisible(holder.gameObject,selectedRings.Contains(ring)&&image.texture);}}
+  foreach(string ring in ringStyles){var holder=page.Find("Layout/Portrait stage/Law Ring "+ring);if(holder){var image=holder.GetComponent<RawImage>();image.texture=GameResources.Load<Texture2D>("Mobile/Characters/LawRings/LawRing-"+ring);image.material=null;image.color=Color.white;MobileUIPanelMotion.SetVisible(holder.gameObject,selectedRings.Contains(ring)&&image.texture);}}
 
   foreach(string ring in ringStyles){var glow=page.Find("Layout/Portrait stage/Ring Glow "+ring);if(glow){MobileUIPanelMotion.SetVisible(glow.gameObject,selectedRings.Contains(ring));glow.GetComponent<RawImage>().color=profile.sect=="huyetkhe"?new Color(1,.3f,.25f,.38f):profile.sect=="dankhe"?new Color(.3f,1,.65f,.38f):new Color(.3f,.7f,1,.38f);}}
   string path=ExpeditionPlayerVisual.CharacterBodyPath(MobileServantArea.CurrentProfile?.sect??profile.sect,p.Gender);
@@ -388,8 +388,8 @@ public sealed partial class MobileGameMenus
 
   string[] gearNames={"Mũ","Áo giáp","Quần giáp","Giày","Găng tay","Vũ khí"};
   for(int i=0;i<6;i++){int slot=i;var item=Array.Find(profile.armor?.items??Array.Empty<ArmorItem>(),a=>a.slot==slot&&a.equipped);SceneArt(Page<RawImage>(page,"Portrait stage/Gear "+i+"/Icon"),item?.image??"");Page<Text>(page,"Portrait stage/Gear "+i+"/Caption").text=item!=null?"":gearNames[i];var gear=page.Find("Layout/Portrait stage/Gear "+i);ApplyItemRarity(gear,item?.tier??0);int level=Mathf.Max(item?.enhancement??0,profile.armor?.enhancements!=null&&i<profile.armor.enhancements.Length?profile.armor.enhancements[i]:0);level=Mathf.Max(level,p.armorEnhancements!=null&&i<p.armorEnhancements.Length?p.armorEnhancements[i]:0);var glow=gear.Find("Enhance Glow");if(glow){var animatedGlow=glow.GetComponent<MobileEquipmentSlotGlow>();if(animatedGlow)animatedGlow.SetEnhancementLevel(level);var glowImage=glow.GetComponent<RawImage>();glowImage.material=null;glowImage.color=new Color(1,.78f,.23f,1);glowImage.enabled=true;MobileUIPanelMotion.SetVisible(glow.gameObject,level>0);glow.SetAsLastSibling();}var upgrade=gear.Find("Enhancement");if(upgrade){MobileUIPanelMotion.SetVisible(upgrade.gameObject,level>0);upgrade.GetComponent<Text>().text="+"+level;}var caption=gear.Find("Caption").GetComponent<Text>();caption.alignment=item!=null&&item.stars>0?TextAnchor.LowerLeft:TextAnchor.LowerCenter;var stars=gear.Find("Stars");if(stars){MobileUIPanelMotion.SetVisible(stars.gameObject,item!=null&&item.stars>0);stars.GetComponent<Text>().text=item!=null&&item.stars>0?EquipmentStars(item.stars):"";}gear.SetAsLastSibling();}
-  var expFrame=Page<RawImage>(page,"EXP");expFrame.texture=Resources.Load<Texture2D>("Mobile/UI/Character/EXP-Frame");expFrame.color=Color.white;expFrame.enabled=expFrame.texture;
-  var xp=Page<RectTransform>(page,"EXP/Fill");float percent=Mathf.Clamp01((profile.experience?.percent??0)/100);var expFill=xp.GetComponent<RawImage>();if(!portraitExpMaterial)portraitExpMaterial=new Material(Resources.Load<Material>("Mobile/UI/Character/EXPFill"));expFill.material=portraitExpMaterial;portraitExpMaterial.SetFloat("_Progress",percent);
+  var expFrame=Page<RawImage>(page,"EXP");expFrame.texture=GameResources.Load<Texture2D>("Mobile/UI/Character/EXP-Frame");expFrame.color=Color.white;expFrame.enabled=expFrame.texture;
+  var xp=Page<RectTransform>(page,"EXP/Fill");float percent=Mathf.Clamp01((profile.experience?.percent??0)/100);var expFill=xp.GetComponent<RawImage>();if(!portraitExpMaterial)portraitExpMaterial=new Material(GameResources.Load<Material>("Mobile/UI/Character/EXPFill"));expFill.material=portraitExpMaterial;portraitExpMaterial.SetFloat("_Progress",percent);
   Page<Text>(page,"EXP/Value").text="EXP tiểu cảnh giới - "+(profile.experience?.percent??0).ToString("0.00")+"%";
   string[] statKeys={"Tài khoản","Tông môn","Cảnh giới","Tỷ lệ bạo kích","Sát thương bạo kích cộng thêm","Giảm sát thương","Tốc độ đánh cộng thêm","Sát thương đại chiêu cộng thêm","ATK","HP tối đa","Lực chiến","Chức vụ"};
   for(int i=0;i<statKeys.Length;i++)
@@ -402,7 +402,7 @@ public sealed partial class MobileGameMenus
  }
  void UpdateSceneSkills(RectTransform page)
  {
-  var data=JsonUtility.FromJson<Skills>(Resources.Load<TextAsset>("Mobile/UI/Skills").text);var skills=profile.sect=="dankhe"?data.dankhe:profile.sect=="huyetkhe"?data.huyetkhe:data.linhkhe;
+  var data=JsonUtility.FromJson<Skills>(GameResources.Load<TextAsset>("Mobile/UI/Skills").text);var skills=profile.sect=="dankhe"?data.dankhe:profile.sect=="huyetkhe"?data.huyetkhe:data.linhkhe;
   for(int i=0;i<3;i++){var skill=skills[i];string path="Viewport/Content/Skill "+i;SceneArt(Page<RawImage>(page,path+"/Icon"),skill.image);Page<Text>(page,path+"/Name").text=skill.name;Page<Text>(page,path+"/Description").text=skill.description;Page<Text>(page,path+"/Effect").text=skill.effect;}
  }
  sealed class SceneRow {public string name,image,detail,stars,primary="Hiển thị";public bool enabled=true;public Action action,secondary;public bool canStar,owned=true;public int catalogOrder,quality;}

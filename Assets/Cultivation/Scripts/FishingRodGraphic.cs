@@ -18,7 +18,7 @@ public sealed class FishingRodGraphic : MaskableGraphic
         if (level != rod)
         {
             level = rod;
-            if (!art[rod-1]) art[rod-1] = Resources.Load<Texture2D>("Mobile/UI/Shop/FishingRod" + rod);
+            if (!art[rod-1]) art[rod-1] = GameResources.Load<Texture2D>("Mobile/UI/Shop/FishingRod" + rod);
             SetMaterialDirty();
         }
         grip = hand;

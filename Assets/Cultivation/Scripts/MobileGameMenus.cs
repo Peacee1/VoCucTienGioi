@@ -75,7 +75,7 @@ public sealed partial class MobileGameMenus : MonoBehaviour
  sealed class ApiReply {public bool ok;public long status;}
  public void Initialize(RectTransform area)
  {
-  safe=area;font=Resources.Load<Font>("Shared/Cultivation/Fonts/BeVietnamPro-SemiBold");
+  safe=area;font=GameResources.Load<Font>("Shared/Cultivation/Fonts/BeVietnamPro-SemiBold");
   MobileUIPanelMotion.BeginSetup();try{BindSceneScreens();BindNativeInventory();BindSettings();BindMailbox();BindShop();BindMentorship();}finally{MobileUIPanelMotion.EndSetup();}
   StartCoroutine(LoadInitialMenus());StartCoroutine(KeepInventoryFresh());BindHomeEventMenu();RestoreSectGarden();
   if(MobileRetainerHall.ReturnToCharacter){MobileRetainerHall.ReturnToCharacter=false;Open("Nhân Vật");}

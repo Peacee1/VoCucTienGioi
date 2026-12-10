@@ -1,0 +1,21 @@
+using UnityEngine;
+
+// Existing saves, server payloads and catalogs use these stable resource keys.
+public static class GameResources
+{
+    public static T Load<T>(string key) where T : UnityEngine.Object => Resources.Load<T>(Resolve<T>(key));
+    public static ResourceRequest LoadAsync<T>(string key) where T : UnityEngine.Object => Resources.LoadAsync<T>(Resolve<T>(key));
+
+    public static string Resolve<T>(string key)
+    {
+        if (string.IsNullOrEmpty(key)) return key;
+        int split = key.LastIndexOf('/');
+        switch (split < 0 ? "" : key.Substring(0, split))
+        {
+            case "Mobile/UI/Mail":
+                if (typeof(T) == typeof(GameObject)) return "Thu/Prefabs/" + key.Substring(split + 1);
+                return "Thu/Sprites/" + key.Substring(split + 1);
+        }
+        return key;
+    }
+}

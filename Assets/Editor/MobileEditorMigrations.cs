@@ -32,7 +32,7 @@ public static class MobileEditorMigrations
         string backup = Path.Combine(Path.GetTempPath(), "VoCucTienGioi-UIMigrations",
             DateTime.UtcNow.ToString("yyyyMMdd-HHmmss-fff"));
         // Copy first; a failed backup aborts maintenance before any changes.
-        foreach (string folder in new[] { "Assets/Scenes/Mobile", "Assets/Resources/Mobile/UI" })
+        foreach (string folder in new[] { "Assets/Scenes/Mobile", "Assets/Resources" })
             if (Directory.Exists(folder))
                 foreach (string file in Directory.GetFiles(folder, "*", SearchOption.AllDirectories))
                     if (file.EndsWith(".unity") || file.EndsWith(".prefab") || file.EndsWith(".meta"))

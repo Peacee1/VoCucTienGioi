@@ -57,7 +57,7 @@ public static class MobileDownloadArt
         const string shardPortrait = "Mobile/UI/Portraits/Shard-";
         if (path != null && path.StartsWith(shardPortrait, StringComparison.Ordinal))
             return Resources.Load<T>("LinhThu/Sprites/Shards/Shard-" + path.Substring(shardPortrait.Length));
-        return Resources.Load<T>(path);
+        return GameResources.Load<T>(path);
     }
 
 #if UNITY_ANDROID && !UNITY_EDITOR
@@ -132,7 +132,7 @@ public static class MobileDownloadArt
             Addressables.Release(init);init=default;
 #if UNITY_ANDROID && !UNITY_EDITOR
             // Fetch the Play pack explicitly so byte progress and consent are visible.
-            var deliveryMode = Resources.Load<TextAsset>("Mobile/Settings/AndroidDeliveryMode");
+            var deliveryMode = GameResources.Load<TextAsset>("Mobile/Settings/AndroidDeliveryMode");
             if (deliveryMode && deliveryMode.text.Trim() == "aab")
                 yield return DownloadAndroidPack(progress);
             if(Error!=null)yield break;

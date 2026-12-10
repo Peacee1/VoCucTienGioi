@@ -39,7 +39,7 @@ public sealed class GhostBoatVisual : MonoBehaviour
 
     private static GhostBoatVisual Spawn(Transform parent)
     {
-        if (!prefab) prefab = Resources.Load<GameObject>("Mobile/Expedition/Mounts/GhostBoat");
+        if (!prefab) prefab = GameResources.Load<GameObject>("Mobile/Expedition/Mounts/GhostBoat");
         return Instantiate(prefab, parent, false).GetComponent<GhostBoatVisual>();
     }
 

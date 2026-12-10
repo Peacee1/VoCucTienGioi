@@ -99,8 +99,8 @@ public sealed class CultivationTransferScene : MonoBehaviour
         {
             var state = waiting.Dequeue();
             int index = seated++;
-            portraits[index].sprite = CultivationAppearances.Outfit(state) ?? Resources.Load<Sprite>(CultivationAppearances.ResourcePath(state.appearance, state.realm, blood))
-                ?? Resources.Load<Sprite>(CultivationAppearances.ResourcePath(state.appearance, 0, blood));
+            portraits[index].sprite = CultivationAppearances.Outfit(state) ?? GameResources.Load<Sprite>(CultivationAppearances.ResourcePath(state.appearance, state.realm, blood))
+                ?? GameResources.Load<Sprite>(CultivationAppearances.ResourcePath(state.appearance, 0, blood));
             portraits[index].enabled = portraits[index].sprite != null;
             names[index].text = state.displayName + "\n" + state.Rank;
         }

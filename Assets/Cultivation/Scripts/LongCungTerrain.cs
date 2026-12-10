@@ -9,7 +9,7 @@ public sealed class LongCungTerrain : MonoBehaviour
     [Serializable] public struct Link { public int a,b; public float w; }
     [Serializable] private class Layout { public Room[] rooms; public Link[] links; }
     private static Layout layout;
-    private static Layout Plan => layout ??= JsonUtility.FromJson<Layout>(Resources.Load<TextAsset>("Mobile/Expedition/LongCung/Layout").text);
+    private static Layout Plan => layout ??= JsonUtility.FromJson<Layout>(GameResources.Load<TextAsset>("Mobile/Expedition/LongCung/Layout").text);
     public static float Clearance(Vector2 p)
     {
         float d = float.MinValue;
