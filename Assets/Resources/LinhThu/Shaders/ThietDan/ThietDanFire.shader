@@ -83,14 +83,22 @@ SubShader {
    half alpha = saturate(max(fire.x,fire.z));
    half3 hot = lerp(half3(1,.30,.075),half3(1,.83,.36),saturate(fire.y*1.9+fire.z));
    hot = lerp(hot,half3(1,.97,.80),smoothstep(.52,.94,fire.y));
-   // A single nested flame sits between the horns. Both silhouettes sway together.
-   float2 crown = (fireUV-float2(.797,.640))/(float2(.034,.098)*scale);
-   if (abs(crown.x)<1.4 && crown.y>-.15 && crown.y<1.25) {
-    float outer = tongue(crown,t,3.2,.20);
-    float core = tongue(float2(crown.x*2.35,(crown.y-.025)*1.98),t,3.2,.20);
-    half3 crimson = lerp(half3(.62,.08,.10),half3(.95,.25,.22),saturate(1-crown.y));
-    hot = lerp(crimson,half3(1,.98,.94),core);
-    alpha = max(outer,core);
+   // Roots follow the back of the neck; long overlapping locks sweep toward the shoulder.
+   if (uv.x>.36 && uv.x<.81 && uv.y>.39 && uv.y<.98) {
+    float2 neck = uv-float2(.60,.48);
+    float h = neck.y;
+    float spread = 1+.08*pulse;
+    float2 q = float2((neck.x+.29*h)/spread,h/spread);
+    float mass = 1-smoothstep(.91,1,length((q-float2(.015,.10))/float2(.102,.157)));
+    float left = tongue((q-float2(-.033,.082))/float2(.094,.305),t,1.1,-.55);
+    float middle = tongue((q-float2(.025,.112))/float2(.108,.303),t,3.7,-.37);
+    float right = tongue((q-float2(.090,.144))/float2(.082,.218),t,5.1,.05);
+    float silhouette = max(mass,max(left,max(middle,right)));
+    float inner = tongue((q-float2(.036,.071))/float2(.078,.236),t,3.7,-.37);
+    float white = tongue((q-float2(.049,.083))/float2(.043,.139),t,3.7,-.37);
+    hot = lerp(half3(.54,.085,.125),half3(.82,.20,.24),saturate(.22+inner+.25*middle));
+    hot = lerp(hot,half3(1,.95,.88),white);
+    alpha = silhouette;
    }
    half combined = alpha + col.a*(1-alpha);
    col.rgb = (hot*alpha + col.rgb*col.a*(1-alpha))/max(combined,.0001);
