@@ -26,8 +26,12 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
         public string player, sect, coinPeer;
     }
     [Serializable] private sealed class Vitals { public double hp, maxHp, shield, demonAt, buffUntil, controlledUntil, reviveAt, slowUntil; }
+    // Retainers advance once per expedition worker tick. Allow one tick plus network jitter for playback.
+    private const double RetainerMovementInterval = .8;
+    private const double RetainerExtraDelay = .65;
     [Serializable] private sealed class Peer
     {
+        public bool retainer;
         public string id, name, sect, equippedTitle;
         public int gender, realm, equippedOutfit;
         public float x, y;
@@ -1023,7 +1027,9 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
             if (crystalTeleportPhase && teleported && view.spawnAt > 0)
                 ShowCrystalTeleport(view.ground, new Vector2(peer.x, peer.y), false);
             view.spawnAt = peer.spawnAt;
-            if (crystalTeleportPhase)
+            if (peer.retainer)
+                view.motion.AddEventPeer(serverTime, destination, teleported, RetainerMovementInterval);
+            else if (crystalTeleportPhase)
                 view.motion.AddEventPeer(serverTime, destination, teleported, .60, 32);
             else if (huntState?.phase == "running")
                 view.motion.AddEventPeer(serverTime, destination, teleported);
@@ -2192,8 +2198,9 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
         {
             Transform root = view.body.transform.parent;
             if (!root.gameObject.activeSelf && !updateOffscreen) continue;
-            Vector3 position = view.motion.At(peerTime);
-            if ((eventRunning || crystalTeleportPhase) && root.gameObject.activeSelf)
+            bool retainer = view.profile.retainer;
+            Vector3 position = view.motion.At(retainer ? movementClock - RetainerExtraDelay : peerTime);
+            if (!retainer && (eventRunning || crystalTeleportPhase) && root.gameObject.activeSelf)
                 position = Vector3.Lerp(root.localPosition, position, peerBlend);
             Vector3 movement = position - root.localPosition;
             root.localPosition = position;
