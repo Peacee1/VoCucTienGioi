@@ -17,6 +17,14 @@ public static class GameResources
             case "Mobile/UI/Chat":
                 if (typeof(T) == typeof(GameObject)) return "TroChuyen/Prefabs/" + key.Substring(split + 1);
                 return "TroChuyen/Sprites/" + key.Substring(split + 1);
+            case "Mobile/UI/Crystals":
+                if (typeof(T) == typeof(Shader)) return "HuyenTinh/Shaders/" + key.Substring(split + 1);
+                if (typeof(T) == typeof(Material)) return "HuyenTinh/Materials/" + key.Substring(split + 1);
+                return "HuyenTinh/Prefabs/" + key.Substring(split + 1);
+            case "Mobile/UI/Crystals/JadeObservatory":
+                if (typeof(T) == typeof(Shader)) return "HuyenTinh/Shaders/JadeObservatory/" + key.Substring(split + 1);
+                if (typeof(T) == typeof(Material)) return "HuyenTinh/Materials/JadeObservatory/" + key.Substring(split + 1);
+                return "HuyenTinh/Sprites/JadeObservatory/" + key.Substring(split + 1);
             case "Mobile/UI/Mail":
                 if (typeof(T) == typeof(GameObject)) return "Thu/Prefabs/" + key.Substring(split + 1);
                 return "Thu/Sprites/" + key.Substring(split + 1);
