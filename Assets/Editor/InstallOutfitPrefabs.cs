@@ -8,7 +8,7 @@ public static class InstallOutfitPrefabs
     [MenuItem("Tools/Cultivation/Install Outfit Prefabs")]
     public static void Install()
     {
-        const string folder = "Assets/Resources/NhanVat/Prefabs/Outfits";
+        const string folder = "Assets/Resources/NgoaiTrang/Prefabs";
         Directory.CreateDirectory(folder);
         int count = 0;
         for (int id = 1; id <= 6; id++)

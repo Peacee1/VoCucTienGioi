@@ -36,7 +36,18 @@ public static class MobileCourtyardGrassBuilder
             throw new InvalidOperationException("Stop Play before baking courtyard grass.");
         if(EditorSceneManager.GetActiveScene().isDirty)
             throw new InvalidOperationException("Save the current scene before baking courtyard grass.");
-        var material=AssetDatabase.LoadAssetAtPath<Material>("Assets/Resources/DongPhu/Materials/CourtyardGrassWind.mat");
+        const string windPath="Assets/Resources/DongPhu/Materials/CourtyardGrassWind.mat";
+        var material=AssetDatabase.LoadAssetAtPath<Material>(windPath);
+        if (!material && !File.Exists(windPath))
+        {
+            var wind=AssetDatabase.LoadAssetAtPath<Shader>("Assets/Resources/DongPhu/Shaders/CourtyardGrassWind.shader");
+            var tuft=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/Resources/DongPhu/Sprites/GrassTuft.png");
+            if (wind && tuft)
+            {
+                material=new Material(wind) { mainTexture=tuft };
+                AssetDatabase.CreateAsset(material,windPath);
+            }
+        }
         var groundMaterial=AssetDatabase.LoadAssetAtPath<Material>("Assets/Resources/DongPhu/Materials/CourtyardGround.mat");
         if(!material||!material.mainTexture||!groundMaterial)
             throw new InvalidOperationException("Courtyard grass assets are not imported yet.");

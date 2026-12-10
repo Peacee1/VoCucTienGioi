@@ -8,7 +8,7 @@ using UnityEngine.UI;
 public static class InstallDaoHoaSkin
 {
     private const string Art = "Assets/Resources/NgoaiTrang/Sprites/Outfit-DaoHoaTienY.png";
-    private const string Prefab = "Assets/Resources/NhanVat/Prefabs/Outfits/Outfit-DaoHoaTienY.prefab";
+    private const string Prefab = "Assets/Resources/NgoaiTrang/Prefabs/Outfit-DaoHoaTienY.prefab";
 
     [MenuItem("Tools/Tu Tien/Install Dao Hoa Outfit Skin")]
     public static void Install()

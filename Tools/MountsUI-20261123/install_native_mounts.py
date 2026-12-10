@@ -81,12 +81,12 @@ for setinfo in sets:
   cell=button('Member '+str(i),card,None,14+(i%2)*193,-78-(i//2)*148,177,140)
   rid=next(c['component']['fileID'] for c in new[go_for[cell]]['GameObject']['m_Component'] if 'm_Texture'in new[c['component']['fileID']].get('MonoBehaviour',{}));new[rid]['MonoBehaviour']['m_Color']={'r':0,'g':0,'b':0,'a':0}
   selected=rect('Selected',cell,8,-136,161,2,False);art(selected,color={'r':1,'g':.8,'b':.35,'a':1})
-  icon=rect('Icon',cell,43,0,90,90);art(icon,'Assets/Resources/Shared/Cultivation/Mounts/'+member['image']+'.png')
+  icon=rect('Icon',cell,43,0,90,90);art(icon,'Assets/MobileDownloadContent/Mounts/'+member['image']+'.png')
   label('Name',cell,member['name'],0,-95,177,23,14,align=4)
   label('Stars',cell,'Chưa sở hữu',0,-119,177,21,12,color=(.55,.6,.59),align=4)
 new[content]['RectTransform']['m_SizeDelta']['y']=2000
 inspector=rect('Inspector',rootid,16,-750,398,398/aratio('Assets/Resources/KyNang/Sprites/Skill-Card.png'));art(inspector,'Assets/Resources/KyNang/Sprites/Skill-Card.png')
-icon=rect('Icon',inspector,16,-20,66,66);art(icon,'Assets/Resources/Shared/Cultivation/Mounts/ThanhLong.png')
+icon=rect('Icon',inspector,16,-20,66,66);art(icon,'Assets/MobileDownloadContent/Mounts/ThanhLong.png')
 label('Name',inspector,'Chọn linh thú để xem chỉ số',96,-12,284,26,17)
 label('Stars',inspector,'',96,-41,284,22,13)
 label('Stats',inspector,'Bấm một linh thú trong từng bộ phía trên.',96,-67,282,73,12,color=(.62,.87,.8))
