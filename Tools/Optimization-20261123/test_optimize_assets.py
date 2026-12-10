@@ -43,7 +43,7 @@ class AssetOptimizationTests(unittest.TestCase):
         with tempfile.TemporaryDirectory(prefix='asset-optimizer-test-') as tmp:
             base=Path(tmp);project=base/'project'
             old=project/'Assets/Resources/Mobile/UI/Portraits/Gear-male-helmet-1.png'
-            keep=project/'Assets/Resources/Shared/Cultivation/Equipment'/old.name
+            keep=project/'Assets/Resources/TrangBi/Sprites'/old.name
             old.parent.mkdir(parents=True);keep.parent.mkdir(parents=True)
             Image.new('RGBA',(768,768),(30,80,120,255)).save(old)
             keep.write_bytes(old.read_bytes());before=optimizer.digest(keep)
@@ -73,7 +73,7 @@ class AssetOptimizationTests(unittest.TestCase):
     def test_subsprite_reference_blocks_unsafe_duplicate_removal(self):
         with tempfile.TemporaryDirectory(prefix='asset-optimizer-test-') as tmp:
             project=Path(tmp);old=project/'Assets/Resources/Mobile/UI/Portraits/Gear-test.png'
-            keep=project/'Assets/Resources/Shared/Cultivation/Equipment/Gear-test.png'
+            keep=project/'Assets/Resources/TrangBi/Sprites/Gear-test.png'
             old.parent.mkdir(parents=True);keep.parent.mkdir(parents=True)
             Image.new('RGBA',(12,12),'green').save(old);keep.write_bytes(old.read_bytes())
             Path(str(old)+'.meta').write_text(fixture_meta('a'*32,2),encoding='utf8')

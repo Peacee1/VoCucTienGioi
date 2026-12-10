@@ -27,6 +27,8 @@ public static class GameResources
                 return "HuyenTinh/Sprites/JadeObservatory/" + key.Substring(split + 1);
             case "Mobile/UI/Enhancement":
                 return "CuongHoa/Sprites/" + key.Substring(split + 1);
+            case "Mobile/UI/Equipment":
+                return "TrangBi/Prefabs/" + key.Substring(split + 1);
             case "Mobile/UI/Mail":
                 if (typeof(T) == typeof(GameObject)) return "Thu/Prefabs/" + key.Substring(split + 1);
                 return "Thu/Sprites/" + key.Substring(split + 1);
@@ -45,6 +47,8 @@ public static class GameResources
             case "Mobile/UI/Shop":
                 if (typeof(T) == typeof(GameObject)) return "CuaHang/Prefabs/" + key.Substring(split + 1);
                 return "CuaHang/Sprites/" + key.Substring(split + 1);
+            case "Shared/Cultivation/Equipment":
+                return "TrangBi/Sprites/" + key.Substring(split + 1);
         }
         return key;
     }

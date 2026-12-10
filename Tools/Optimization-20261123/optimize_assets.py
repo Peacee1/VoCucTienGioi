@@ -101,7 +101,7 @@ def prepare(project):
                     result.append((rel(consumer,project),int(match.group(1))))
         return result
     portraits=assets/'Resources/Mobile/UI/Portraits'
-    equipment=assets/'Resources/Shared/Cultivation/Equipment'
+    equipment=assets/'Resources/TrangBi/Sprites'
     archives=[];remaps={};exclusions=[]
     for old in sorted(portraits.glob('Gear-*.png')):
         keep=equipment/old.name
