@@ -22,7 +22,15 @@ Material:
   m_LockedProperties:
   m_SavedProperties:
     serializedVersion: 3
-    m_TexEnvs: []
+    m_TexEnvs:
+    - _ManeShape:
+        m_Texture: {fileID: 2800000, guid: a4f1b8b037cc441ea8cca530ffb58ce4, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PaintedBeast:
+        m_Texture: {fileID: 2800000, guid: ebb0864d88c0465e9a073045da70d38b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats: []
     m_Colors:
