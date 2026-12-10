@@ -4,7 +4,7 @@
 - Ngoài động tu luyện, nhân vật hiện sprite và pháp trận tu luyện. Trong tab Nhân Vật mới gắn đầy đủ đồ trang trí đang dùng. Lịch Luyện có cách dựng riêng trong `ExpeditionPlayerVisual.cs` và `ExpeditionBeastView.cs`.
 - `DiscipleState` là kiểu dữ liệu Unity. `CultivationArtifactSelection` chọn pháp luân theo `wheelStyle` và số vòng theo cảnh giới. `CultivationAdornment` chạy pháp bảo. `MobileWorldWingRig` là prefab vỗ cánh trong thế giới. Cánh/tọa kỵ được nạp qua `MobileDownloadArt`.
 - Server giữ trạng thái sở hữu và đang mặc. Các thao tác dùng route `/api/equipment/...`. Tọa kỵ chọn linh thú trong bộ trước khi trang bị bộ. Xem thêm `MobileGameMenus.Mounts.cs` và rule chung về bộ tọa kỵ.
-- Khi sửa hình hiển thị, kiểm tra riêng tab, động tu luyện và Lịch Luyện. Vòng mới nằm trong `Resources/Mobile/Characters/LawRings` và được import dạng Texture2D.
+- Khi sửa hình hiển thị, kiểm tra riêng tab, động tu luyện và Lịch Luyện. Vòng mới nằm trong `Resources/NhanVat/Prefabs/LawRings` và được import dạng Texture2D.
 
 - Tab Nhân Vật và Man Hoang dùng cùng cấu hình ngoại hình. Khi đổi thân nhân vật, ngoại trang, pháp luân, cánh, pháp bảo hoặc tọa kỵ, áp dụng cùng asset, thứ tự lớp và tỷ lệ tương đối ở cả hai nơi. Điểm ngồi Thuyền Ma lấy chung từ cấu hình trong ExpeditionPlayerVisual.
 

@@ -41,7 +41,7 @@ public static class MobileDownloadArtInstall
         pad.IncludeInCustomAssetPack = false;
         pad.AssetPackDeliveryType = DeliveryType.OnDemand;
         foreach (var pair in new[] {
-            new[] { "Assets/Resources/Mobile/Characters/Wings", "Assets/MobileDownloadContent/Wings" },
+            new[] { "Assets/Resources/NhanVat/Prefabs/Wings", "Assets/MobileDownloadContent/Wings" },
             new[] { "Assets/Resources/Shared/Cultivation/Mounts", "Assets/MobileDownloadContent/Mounts" } })
         {
             if (AssetDatabase.IsValidFolder(pair[0]) && !AssetDatabase.IsValidFolder(pair[1]))

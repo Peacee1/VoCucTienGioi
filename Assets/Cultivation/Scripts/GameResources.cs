@@ -12,6 +12,20 @@ public static class GameResources
         int split = key.LastIndexOf('/');
         switch (split < 0 ? "" : key.Substring(0, split))
         {
+            case "Mobile/Characters":
+                if (key == "Mobile/Characters/Generation-notes-MultiSect") return "NhanVat/Data/" + key.Substring(split + 1);
+                if (typeof(T) == typeof(GameObject)) return "NhanVat/Prefabs/" + key.Substring(split + 1);
+                break;
+            case "Mobile/Characters/DanKhe":
+                return "NhanVat/Sprites/DanKhe/" + key.Substring(split + 1);
+            case "Mobile/Characters/HuyetKhe":
+                return "NhanVat/Sprites/HuyetKhe/" + key.Substring(split + 1);
+            case "Mobile/Characters/LawRings":
+                if (key == "Mobile/Characters/LawRings/Generation-notes") return "NhanVat/Data/LawRings/" + key.Substring(split + 1);
+                return "NhanVat/Sprites/LawRings/" + key.Substring(split + 1);
+            case "Mobile/Characters/LinhKhe":
+                if (key == "Mobile/Characters/LinhKhe/Generation-notes") return "NhanVat/Data/LinhKhe/" + key.Substring(split + 1);
+                return "NhanVat/Sprites/LinhKhe/" + key.Substring(split + 1);
             case "Mobile/Expedition/Mounts":
                 if (typeof(T) == typeof(Shader)) return "ToaKy/Shaders/LichLuyen/" + key.Substring(split + 1);
                 if (typeof(T) == typeof(Material)) return "ToaKy/Materials/LichLuyen/" + key.Substring(split + 1);
@@ -24,6 +38,10 @@ public static class GameResources
                 break;
             case "Mobile/UI/Arena":
                 return "DauTruong/Sprites/" + key.Substring(split + 1);
+            case "Mobile/UI/Character":
+                if (key == "Mobile/UI/Character/EXP-Frame" || key == "Mobile/UI/Character/Header-NhanVat") return "NhanVat/Sprites/UI/" + key.Substring(split + 1);
+                if (typeof(T) == typeof(Shader)) return "NhanVat/Shaders/UI/" + key.Substring(split + 1);
+                return "NhanVat/Materials/UI/" + key.Substring(split + 1);
             case "Mobile/UI/Chat":
                 if (typeof(T) == typeof(GameObject)) return "TroChuyen/Prefabs/" + key.Substring(split + 1);
                 return "TroChuyen/Sprites/" + key.Substring(split + 1);

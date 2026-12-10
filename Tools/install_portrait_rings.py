@@ -9,7 +9,7 @@ def rt(g):return int(re.search(r'component: \{fileID: (\d+)\}',d[g])[1])
 def field(b,k,v):return re.sub(r'^(\s*'+re.escape(k)+r':)[^\n]*',lambda m:m[1]+' '+str(v),b,flags=re.M)
 stage=go('Portrait stage');stage_rt=rt(stage);body=go('Body');body_rt=rt(body);components=[int(i) for i in re.findall(r'component: \{fileID: (\d+)\}',d[body])];seq=2700000000;new={};rings=[]
 for index,key in enumerate(['ThoiGian','Nhat','Nguyet','Kim','Moc','Thuy','Hoa']):
- path=root/('Assets/Resources/Mobile/Characters/LawRings/LawRing-'+key+'.png');m=Path(str(path)+'.meta')
+ path=root/('Assets/Resources/NhanVat/Sprites/LawRings/LawRing-'+key+'.png');m=Path(str(path)+'.meta')
  if not m.exists():m.write_text('fileFormatVersion: 2\nguid: '+uuid.uuid4().hex+'\nTextureImporter:\n  mipmaps:\n    enableMipMap: 0\n  alphaIsTransparency: 1\n  textureType: 0\n')
  tg=re.search(r'^guid: (\w+)',m.read_text(),re.M)[1];mapping={i:seq+j+1 for j,i in enumerate([body]+components)};seq+=len(mapping)
  for old,i in mapping.items():
