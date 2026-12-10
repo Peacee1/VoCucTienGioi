@@ -1,7 +1,7 @@
 from pathlib import Path
 import re,yaml,copy
 from PIL import Image
-root=Path('.');rawguid='1344c3c82d62a2a41a3576d8abb8e3ea';dotguid=re.search('guid: (\\w+)',Path('Assets/Resources/Mobile/UI/MenuIcons/Notification-Dot.png.meta').read_text())[1];fitguid=re.search('guid: (\\w+)',Path('Assets/Cultivation/Scripts/MobileQuestPanelFit.cs.meta').read_text())[1]
+root=Path('.');rawguid='1344c3c82d62a2a41a3576d8abb8e3ea';dotguid=re.search('guid: (\\w+)',Path('Assets/Resources/GiaoDien/Sprites/MenuIcons/Notification-Dot.png.meta').read_text())[1];fitguid=re.search('guid: (\\w+)',Path('Assets/Cultivation/Scripts/MobileQuestPanelFit.cs.meta').read_text())[1]
 frame=Path('Assets/Resources/TuiDo/Sprites/Rarity/InventorySlot-Do.png');frameguid=re.search('guid: (\\w+)',Path(str(frame)+'.meta').read_text())[1];im=Image.open(frame).convert('RGBA');l,t,r,b=im.getchannel('A').point(lambda a:255 if a>24 else 0).getbbox();uv={'serializedVersion':2,'x':l/im.width,'y':1-b/im.height,'width':(r-l)/im.width,'height':(b-t)/im.height}
 for p in [Path('Assets/Scenes/Mobile/KhuTapDich.unity'),Path('Assets/Resources/Thu/Prefabs/MailPanel.prefab')]:
  blocks=re.split(r'(?=^--- !u!)',p.read_text(encoding='utf-8'),flags=re.M);docs={};ids={};kinds={};changed=set();new={};nid=13000000000

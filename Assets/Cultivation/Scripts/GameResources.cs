@@ -65,9 +65,15 @@ public static class GameResources
             case "Mobile/UI":
                 if (key == "Mobile/UI/Skills") return "KyNang/Data/" + key.Substring(split + 1);
                 if (key == "Mobile/UI/ExpeditionMapPanoramas") return "LichLuyen/Sprites/UI/" + key.Substring(split + 1);
+                if ((key == "Mobile/UI/CollectionGrayscale") && typeof(T) == typeof(Shader)) return "GiaoDien/Shaders/" + key.Substring(split + 1);
+                if ((key == "Mobile/UI/CollectionGrayscale") && typeof(T) == typeof(Material)) return "GiaoDien/Materials/" + key.Substring(split + 1);
                 break;
+            case "Mobile/UI/AppIcon":
+                return "GiaoDien/Sprites/AppIcon/" + key.Substring(split + 1);
             case "Mobile/UI/Arena":
                 return "DauTruong/Sprites/" + key.Substring(split + 1);
+            case "Mobile/UI/Buttons":
+                return "GiaoDien/Sprites/Buttons/" + key.Substring(split + 1);
             case "Mobile/UI/Character":
                 if (key == "Mobile/UI/Character/EXP-Frame" || key == "Mobile/UI/Character/Header-NhanVat") return "NhanVat/Sprites/UI/" + key.Substring(split + 1);
                 if (typeof(T) == typeof(Shader)) return "NhanVat/Shaders/UI/" + key.Substring(split + 1);
@@ -103,6 +109,8 @@ public static class GameResources
                 return "LichLuyen/Sprites/UI/FX/Skills/ThanhDiemHoThe/" + key.Substring(split + 1);
             case "Mobile/UI/Expedition/FX/Skills/ThaoMocGiaiBinh":
                 return "LichLuyen/Sprites/UI/FX/Skills/ThaoMocGiaiBinh/" + key.Substring(split + 1);
+            case "Mobile/UI/Headers":
+                return "GiaoDien/Sprites/Headers/" + key.Substring(split + 1);
             case "Mobile/UI/Inventory":
                 if (typeof(T) == typeof(Shader)) return "TuiDo/Shaders/" + key.Substring(split + 1);
                 if (key == "Mobile/UI/Inventory/EquipmentIconBounds") return "TuiDo/Data/" + key.Substring(split + 1);
@@ -118,6 +126,12 @@ public static class GameResources
                 if (typeof(T) == typeof(Shader)) return "SuDo/Shaders/" + key.Substring(split + 1);
                 if (typeof(T) == typeof(Material)) return "SuDo/Materials/" + key.Substring(split + 1);
                 return "SuDo/Sprites/" + key.Substring(split + 1);
+            case "Mobile/UI/MenuIcons":
+                if (key == "Mobile/UI/MenuIcons/Taskbar-generation-notes") return "GiaoDien/Data/MenuIcons/" + key.Substring(split + 1);
+                if (typeof(T) == typeof(Shader)) return "GiaoDien/Shaders/MenuIcons/" + key.Substring(split + 1);
+                if (typeof(T) == typeof(Material)) return "GiaoDien/Materials/MenuIcons/" + key.Substring(split + 1);
+                if (typeof(T) == typeof(GameObject)) return "GiaoDien/Prefabs/MenuIcons/" + key.Substring(split + 1);
+                return "GiaoDien/Sprites/MenuIcons/" + key.Substring(split + 1);
             case "Mobile/UI/Mounts":
                 if (typeof(T) == typeof(Shader)) return "ToaKy/Shaders/" + key.Substring(split + 1);
                 if (typeof(T) == typeof(GameObject)) return "ToaKy/Prefabs/" + key.Substring(split + 1);
@@ -142,6 +156,10 @@ public static class GameResources
                 return "KyNang/Sprites/" + key.Substring(split + 1);
             case "Mobile/UI/Skills/Banners":
                 return "KyNang/Sprites/Banners/" + key.Substring(split + 1);
+            case "Mobile/UI/Taskbar":
+                if (key == "Mobile/UI/Taskbar/Taskbar-Background") return "GiaoDien/Sprites/Taskbar/" + key.Substring(split + 1);
+                if (typeof(T) == typeof(Shader)) return "GiaoDien/Shaders/Taskbar/" + key.Substring(split + 1);
+                return "GiaoDien/Materials/Taskbar/" + key.Substring(split + 1);
             case "Mobile/UI/Titles":
                 if (key == "Mobile/UI/Titles/KimNguyenBao") return "DanhHieu/Sprites/" + key.Substring(split + 1);
                 return "DanhHieu/Prefabs/" + key.Substring(split + 1);

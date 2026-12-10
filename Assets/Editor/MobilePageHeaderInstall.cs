@@ -21,7 +21,7 @@ static class MobilePageHeaderInstall
     }
     static void Install(string page,string key,Vector2 position,Vector2 size,Rect uv)
     {
-        var texture=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/Resources/Mobile/UI/Headers/Header-"+key+".png");if(!texture)return;
+        var texture=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/Resources/GiaoDien/Sprites/Headers/Header-"+key+".png");if(!texture)return;
         foreach(var root in Resources.FindObjectsOfTypeAll<RectTransform>())
         {
             if(!root||root.name!=page||!root.gameObject.scene.IsValid()||EditorSceneManager.IsPreviewScene(root.gameObject.scene))continue;

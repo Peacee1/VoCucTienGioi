@@ -374,7 +374,7 @@ Assets/
 
 ### Player Settings mobile
 
-- Icon gốc: `Assets/Resources/Mobile/UI/AppIcon/AppIcon.png` (RGB, không alpha). Android và iOS dùng chung ảnh; mọi slot icon được gán qua `MobilePlayerSettingsSetup`. Menu cấu hình: Tools → Mobile → Configure Player Settings and Icons.
+- Icon gốc: `Assets/Resources/GiaoDien/Sprites/AppIcon/AppIcon.png` (RGB, không alpha). Android và iOS dùng chung ảnh; mọi slot icon được gán qua `MobilePlayerSettingsSetup`. Menu cấu hình: Tools → Mobile → Configure Player Settings and Icons.
 - Tên app Vô Cực Tiên Giới; Android và iOS giữ mã `vn.peacee1.vocuctiengioi`; màn hình dọc; IL2CPP, Android ARM64; Android tối thiểu API26; iOS15 trở lên, iPhone và iPad.
 - Giữ companyName hiện tại để không đổi vị trí dữ liệu/phiên đăng nhập đã lưu. Không đổi mã ứng dụng sau khi phát hành.
 - Cấu hình network Android bật Internet, không ép quyền thẻ nhớ. Symbols Android chọn Public để phục vụ báo cáo crash.

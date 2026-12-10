@@ -8,7 +8,7 @@ using UnityEngine;
 public static class MobilePlayerSettingsSetup
 {
     const string SetupKey="VoCuc.PlayerSettings.20261124.v2";
-    public const string IconPath="Assets/Resources/Mobile/UI/AppIcon/AppIcon.png";
+    public const string IconPath="Assets/Resources/GiaoDien/Sprites/AppIcon/AppIcon.png";
     static MobilePlayerSettingsSetup(){EditorApplication.delayCall+=ApplyOnce;}
     static void ApplyOnce()
     {

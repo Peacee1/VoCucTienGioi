@@ -77,7 +77,7 @@ viewport,content=scroll('Viewport',inbox,38,-150,354,550)
 for i in range(10):
  row=button('Row '+str(i),content,mail('Mail-Row-Unread'),0,-i*110,354,100);new[go_for[row]]['GameObject']['m_IsActive']=int(i<3)
  icon=rect('Envelope',row,14,-19,60,60);art(icon,mail('Mail-Envelope-Unread'))
- dot=rect('Unread',row,62,-15,13,13);art(dot,'Assets/Resources/Mobile/UI/MenuIcons/Notification-Dot.png')
+ dot=rect('Unread',row,62,-15,13,13);art(dot,'Assets/Resources/GiaoDien/Sprites/MenuIcons/Notification-Dot.png')
  label('Title',row,'Tiêu đề thư',84,-17,248,40,17)
  label('Attachment',row,'',84,-59,144,22,12,color=(.73,.91,.80))
  label('Time',row,'',220,-71,116,20,12,align=5)
@@ -103,7 +103,7 @@ new[rootid]['RectTransform']['m_Father']={'fileID':home};docs[home]['RectTransfo
 # Pre-authored unread dot on the existing home button.
 mailbutton=next((k for k,d in docs.items() if d.get('RectTransform',{}).get('m_GameObject',{}).get('fileID') in [gid for gid,gd in docs.items() if gd.get('GameObject',{}).get('m_Name')=='Mail Button']),None)
 if mailbutton:
- badge=rect('Unread Badge',0,0,0,20,20,False);new[badge]['RectTransform'].update(m_Father={'fileID':mailbutton},m_AnchorMin={'x':.7,'y':.82},m_AnchorMax={'x':.7,'y':.82},m_Pivot={'x':.5,'y':.5});art(badge,'Assets/Resources/Mobile/UI/MenuIcons/Notification-Dot.png');docs[mailbutton]['RectTransform']['m_Children'].append({'fileID':badge});blocks[indices[mailbutton]]='--- !u!224 &'+str(mailbutton)+'\n'+yaml.safe_dump(docs[mailbutton],sort_keys=False,allow_unicode=True,width=100000)
+ badge=rect('Unread Badge',0,0,0,20,20,False);new[badge]['RectTransform'].update(m_Father={'fileID':mailbutton},m_AnchorMin={'x':.7,'y':.82},m_AnchorMax={'x':.7,'y':.82},m_Pivot={'x':.5,'y':.5});art(badge,'Assets/Resources/GiaoDien/Sprites/MenuIcons/Notification-Dot.png');docs[mailbutton]['RectTransform']['m_Children'].append({'fileID':badge});blocks[indices[mailbutton]]='--- !u!224 &'+str(mailbutton)+'\n'+yaml.safe_dump(docs[mailbutton],sort_keys=False,allow_unicode=True,width=100000)
 scene.write_text(''.join(blocks)+''.join('--- !u!'+str(kind[k])+' &'+str(k)+'\n'+yaml.safe_dump(d,sort_keys=False,allow_unicode=True,width=100000) for k,d in new.items()),encoding='utf-8')
 Path('Tools/MailUI-Props-20261123/art-crops.json').write_text(json.dumps(art_info,indent=2),encoding='utf-8')
 print('Authored native mailbox:',len(new),'objects/components; 10 mail rows and 96 attachment cells; scene and prefab saved')
