@@ -11,6 +11,8 @@ public sealed class GiaoLongSwordPortrait : MonoBehaviour
     public Vector2 BladePivot { get; private set; } = new Vector2(.5f,.5f);
     SpiritSwordAura aura;
 
+    private const float HallSwordScale = 3f;
+    private Vector2 orbitRadii;
     private bool hasFlightPose;
 
     public void Initialize(SpiritSwordAura prefab, float orbitAspect = 0f)
@@ -22,7 +24,7 @@ public sealed class GiaoLongSwordPortrait : MonoBehaviour
         if (!aura || !aura.Blade) return;
         bool orbit = orbitAspect > 0f;
         if (orbit)
-            aura.transform.localScale *= ExpeditionPlayerVisual.SwordHeight / aura.Blade.sprite.bounds.size.y;
+            aura.transform.localScale *= HallSwordScale * ExpeditionPlayerVisual.SwordHeight / aura.Blade.sprite.bounds.size.y;
         else
             aura.ShowPortraitTail();
         var bounds = aura.Blade.bounds;
@@ -37,6 +39,13 @@ public sealed class GiaoLongSwordPortrait : MonoBehaviour
         {
             height = ExpeditionPlayerVisual.SwordHeight / .14f;
             aspect = orbitAspect;
+            Vector2 pivotOffset = bounds.center - aura.transform.position;
+            Vector2 extents = bounds.extents;
+            float clearance = new Vector2(Mathf.Abs(pivotOffset.x) + extents.x,
+                Mathf.Abs(pivotOffset.y) + extents.y).magnitude + height * .01f;
+            Vector2 halfFrame = new Vector2(height * aspect, height) * .5f;
+            orbitRadii = new Vector2(Mathf.Clamp(halfFrame.x - clearance, 0f, halfFrame.x * .78f),
+                Mathf.Clamp(halfFrame.y - clearance, 0f, halfFrame.y * .34f));
         }
         int resolution = orbit ? 512 : 256;
         Frame = new RenderTexture(Mathf.CeilToInt(resolution * aspect), resolution, 24, RenderTextureFormat.ARGB32)
@@ -61,8 +70,8 @@ public sealed class GiaoLongSwordPortrait : MonoBehaviour
 
     public void FlyAround(float phase)
     {
-        float radiusY = capture.orthographicSize * .34f;
-        float radiusX = capture.orthographicSize * capture.aspect * .78f;
+        float radiusY = orbitRadii.y;
+        float radiusX = orbitRadii.x;
         float x = Mathf.Cos(phase), y = Mathf.Sin(phase);
         Vector3 point = stage.transform.position + new Vector3(radiusX * x, radiusY * y, 0f);
         float angle = Mathf.Atan2(radiusY * x, -radiusX * y) * Mathf.Rad2Deg + 90f;
