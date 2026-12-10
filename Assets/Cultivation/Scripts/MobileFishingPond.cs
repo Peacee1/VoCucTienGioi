@@ -33,9 +33,22 @@ public sealed partial class MobileFishingPond : Graphic, IPointerClickHandler
     private const float ReelDuration = .95f;
     private string reelResult, run, rodName = "Cần Gỗ";
     private int rodLevel = 1;
+    private int remainingCasts = -1, dailyLimit, rewardHours;
+    private long quotaReset;
+    private Text rewardLabel;
+    private bool OutOfCasts => remainingCasts == 0 && System.DateTimeOffset.UtcNow.ToUnixTimeSeconds() < quotaReset;
+    private void ReadQuota(PondReply reply)
+    {
+        if (reply == null || reply.dailyLimit <= 0) return;
+        dailyLimit = reply.dailyLimit;
+        remainingCasts = reply.remaining;
+        quotaReset = reply.resetsAt;
+    }
+
+    private string QuotaText => remainingCasts < 0 ? "" : $" · Còn {remainingCasts}/{dailyLimit} lượt";
     private static readonly Color[] RodColors = { new Color(.39f,.22f,.09f), new Color(.34f,.68f,.29f),
         new Color(.44f,.88f,.96f), new Color(.70f,.44f,.98f), new Color(1f,.73f,.21f) };
-    [System.Serializable] private sealed class PondReply { public int tier,hours,rod,unlocked; public float wait; public string rodName; }
+    [System.Serializable] private sealed class PondReply { public int tier,hours,rod,unlocked,dailyLimit,remaining; public long resetsAt; public float wait; public string rodName; }
     [System.Serializable] private sealed class PondCommand { public string action,run; public int rod; }
 
     private static readonly Color[] FishColors = { new Color(.78f,.96f,1), Color.white, new Color(.85f,.68f,1), new Color(1,.9f,.5f) };
@@ -98,6 +111,7 @@ public sealed partial class MobileFishingPond : Graphic, IPointerClickHandler
         if (phase == Phase.Ready)
         {
             recastAt = float.PositiveInfinity;
+            if (OutOfCasts) { status.text = "Đã hết lượt câu hôm nay. Làm mới lúc 0h."; return; }
             landedFish.enabled = false;
             action.interactable = false;
             if (angler)
@@ -147,12 +161,13 @@ public sealed partial class MobileFishingPond : Graphic, IPointerClickHandler
             if (req.result == UnityWebRequest.Result.Success && MobileApiPayload.IsObject(body))
             {
                 var reply = JsonUtility.FromJson<PondReply>(body);
+                ReadQuota(reply);
                 if (collect && reply.tier >= 1 && reply.tier <= Fish.Length)
                 {
                     landedFish.rectTransform.pivot = new Vector2(.92f,.52f);
                     landedFish.color = FishColors[reply.tier-1];
                     landedFish.enabled = true;
-                    BeginReel(Fish[reply.tier-1] + " · +" + reply.hours + " giờ tu vi");
+                    BeginReel(Fish[reply.tier-1] + " · +" + reply.hours + " giờ tu vi" + QuotaText, reply.hours);
                     yield break;
                 }
                 if (!collect && reply.rod >= 1 && reply.rod <= RodColors.Length)
@@ -161,7 +176,7 @@ public sealed partial class MobileFishingPond : Graphic, IPointerClickHandler
                     rodName = reply.rodName;
                     phase = Phase.Waiting;
                     deadline = Time.unscaledTime + reply.wait;
-                    status.text = rodName + " · Đợi cá cắn câu…";
+                    status.text = rodName + " · Đợi cá cắn câu…" + QuotaText;
                     actionLabel.text = "Thu cần";
                     action.interactable = true;
                     yield break;
@@ -169,6 +184,7 @@ public sealed partial class MobileFishingPond : Graphic, IPointerClickHandler
             }
             if (req.responseCode >= 400 && req.responseCode < 500)
             {
+                if (MobileApiPayload.IsObject(body)) ReadQuota(JsonUtility.FromJson<PondReply>(body));
                 error = MobileApiPayload.Error(body,error);
                 break;
             }
@@ -176,15 +192,46 @@ public sealed partial class MobileFishingPond : Graphic, IPointerClickHandler
         Ready(error);
     }
 
-    private void BeginReel(string result)
+    private void BeginReel(string result, int hours = 0)
     {
         phase = Phase.Reeling;
         started = Time.unscaledTime;
         deadline = started + ReelDuration;
         revealUntil = deadline + .7f;
         reelResult = result;
+        rewardHours = hours;
         status.text = landedFish.enabled ? "Đang kéo cá lên…" : "Đang thu cần…";
         action.interactable = false;
+    }
+
+    private IEnumerator FloatCatchReward(int hours)
+    {
+        if (!rewardLabel)
+        {
+            rewardLabel = new GameObject("Tu vi câu cá", typeof(RectTransform), typeof(CanvasRenderer), typeof(Text), typeof(Outline)).GetComponent<Text>();
+            rewardLabel.rectTransform.SetParent(rectTransform, false);
+            rewardLabel.rectTransform.anchorMin = rewardLabel.rectTransform.anchorMax = rectTransform.pivot;
+            rewardLabel.font = status.font;
+            rewardLabel.fontStyle = FontStyle.Bold;
+            rewardLabel.alignment = TextAnchor.MiddleCenter;
+            rewardLabel.raycastTarget = false;
+            rewardLabel.GetComponent<Outline>().effectColor = new Color(.1f,.16f,.17f,.9f);
+        }
+        float unit = rectTransform.rect.height / 900f;
+        rewardLabel.fontSize = Mathf.Max(14, Mathf.RoundToInt(24 * unit));
+        rewardLabel.rectTransform.sizeDelta = new Vector2(240*unit, 45*unit);
+        Vector2 start = HandPosition() + Vector2.up * (32*unit);
+        var bounds = rectTransform.rect;
+        start.x = Mathf.Clamp(start.x,bounds.xMin+120*unit,bounds.xMax-120*unit);
+        rewardLabel.text = "+" + hours + " giờ tu vi";
+        rewardLabel.enabled = true;
+        for (float t = 0; t < 1; t += Time.unscaledDeltaTime / 1.4f)
+        {
+            rewardLabel.rectTransform.anchoredPosition = start + Vector2.up * (56*unit*t);
+            rewardLabel.color = new Color(1f,.86f,.42f,1f-Mathf.InverseLerp(.55f,1f,t));
+            yield return null;
+        }
+        rewardLabel.enabled = false;
     }
 
     private float ReelProgress(float now) => Mathf.Clamp01((now - started) / ReelDuration);
@@ -293,8 +340,9 @@ public sealed partial class MobileFishingPond : Graphic, IPointerClickHandler
                     else BeginReel("Cá đã tuột câu.");
                     break;
                 case Phase.Reeling:
+                    if (rewardHours > 0) StartCoroutine(FloatCatchReward(rewardHours));
                     Ready(reelResult);
-                    if (rodLevel == 5 && landedFish.enabled) recastAt = now + .75f;
+                    if (rodLevel == 5 && landedFish.enabled && !OutOfCasts) recastAt = now + .75f;
                     break;
             }
         }

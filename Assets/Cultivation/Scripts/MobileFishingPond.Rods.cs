@@ -94,9 +94,11 @@ public sealed partial class MobileFishingPond
         }
         var reply=JsonUtility.FromJson<PondReply>(body);
         if(reply.rod<1 || reply.rod>5){rodMenuNote.text="Chưa đọc được cần đang dùng.";yield break;}
+        ReadQuota(reply);
+        if (phase == Phase.Ready && preload && remainingCasts >= 0) status.text = "Chọn điểm thả câu" + QuotaText;
         rodLevel=reply.rod;
         rodName=reply.rodName;
-        rodMenuNote.text="Đang dùng · "+rodName;
+        rodMenuNote.text="Đang dùng · "+rodName+QuotaText;
         for(int i=0;i<rodChoices.Length;i++){
             int n=i+1;
             rodChoices[i].interactable=n<=reply.unlocked && n!=rodLevel;
