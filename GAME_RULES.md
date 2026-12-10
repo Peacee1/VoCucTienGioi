@@ -29,7 +29,7 @@ Khi mở chat mới để sửa game, đọc [mục lục rule module](GameRules
 
 
 
-Ảnh chuẩn: [Cultivation Manhua Style](<C:/Users/Admin/Ghep doi tik tok/Assets/Resources/Shared/StyleReferences/Cultivation-Manhua-Style.png>).
+Ảnh chuẩn: [Cultivation Manhua Style](<C:/Users/Admin/Ghep doi tik tok/Assets/Resources/DungChung/Sprites/StyleReferences/Cultivation-Manhua-Style.png>).
 
 
 

@@ -12,7 +12,7 @@ using System.IO;
  static void Apply(){const string flag="Library/MobileQuestBoard.pending";if(!File.Exists(flag)||EditorApplication.isPlayingOrWillChangePlaymode||EditorApplication.isCompiling||EditorApplication.isUpdating)return;
  foreach(var hud in Resources.FindObjectsOfTypeAll<RectTransform>()){
  if(!hud||hud.name!="Quest HUD"||!hud.gameObject.scene.IsValid()||EditorSceneManager.IsPreviewScene(hud.gameObject.scene))continue;if(hud.GetComponent<MobileQuestBoard>()){File.Delete(flag);return;}
- font=AssetDatabase.LoadAssetAtPath<Font>("Assets/Resources/Shared/Cultivation/Fonts/BeVietnamPro-SemiBold.ttf");
+ font=AssetDatabase.LoadAssetAtPath<Font>("Assets/Resources/DungChung/Fonts/BeVietnamPro-SemiBold.ttf");
  var board=hud.gameObject.AddComponent<MobileQuestBoard>();board.compact=Label("Quest summary",hud,"Đang tải nhiệm vụ…",new Vector2(12,-45),new Vector2(155,55),12);
  // Compact panel follows safe-area proportions; its labels use the same reference canvas units.
  board.compact.rectTransform.anchorMin=new Vector2(.06f,.08f);board.compact.rectTransform.anchorMax=new Vector2(.94f,.65f);board.compact.rectTransform.offsetMin=board.compact.rectTransform.offsetMax=Vector2.zero;

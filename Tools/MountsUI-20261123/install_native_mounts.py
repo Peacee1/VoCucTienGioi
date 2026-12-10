@@ -17,7 +17,7 @@ def component(kind):
 raw_template=component('RawImage');button_template=component('Button');text_template=component('Text');scroll_template=component('ScrollRect');mask_template=component('RectMask2D')
 canvas_template=next(copy.deepcopy(d['Canvas']) for d in docs.values() if 'Canvas' in d)
 ray_template=component('GraphicRaycaster')
-font_guid=re.search(r'guid: (\w+)',Path('Assets/Resources/Shared/Cultivation/Fonts/BeVietnamPro-SemiBold.ttf.meta').read_text())[1]
+font_guid=re.search(r'guid: (\w+)',Path('Assets/Resources/DungChung/Fonts/BeVietnamPro-SemiBold.ttf.meta').read_text())[1]
 layout_guid=re.search(r'guid: (\w+)',Path('Assets/Cultivation/Scripts/MobileUILayout.cs.meta').read_text())[1]
 new={};kind={};go_for={};nid=21000000000
 

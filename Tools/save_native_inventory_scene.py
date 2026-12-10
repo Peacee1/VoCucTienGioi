@@ -22,7 +22,7 @@ def tex(asset):
  assert meta.exists(),meta
  guid=re.search(r'^guid: (\w+)',meta.read_text(),re.M)[1]
  return '{fileID: 2800000, guid: '+guid+', type: 3}'
-fontmeta=root/'Assets/Resources/Shared/Cultivation/Fonts/BeVietnamPro-SemiBold.ttf.meta'
+fontmeta=root/'Assets/Resources/DungChung/Fonts/BeVietnamPro-SemiBold.ttf.meta'
 fontguid=re.search(r'^guid: (\w+)',fontmeta.read_text(),re.M)[1]
 class Node:
  def __init__(self,name,parent=None,x=0,y=0,w=0,h=0,active=1,center=False,stretch=False,scale=1):

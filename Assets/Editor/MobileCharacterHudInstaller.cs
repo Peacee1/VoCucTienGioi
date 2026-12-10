@@ -24,7 +24,7 @@ static class MobileCharacterHudInstaller
 
  static void Label(Transform parent,string name,string value,float x,float y,float w,float h,int size,bool serif=false)
 
- {var r=Rect(parent,name,x,y,w,h);var t=r.gameObject.AddComponent<Text>();t.font=AssetDatabase.LoadAssetAtPath<Font>("Assets/Resources/Shared/Cultivation/Fonts/"+(serif?"CombatPower-Palatino":"BeVietnamPro-SemiBold")+".ttf");t.text=value;t.fontSize=size;t.alignment=TextAnchor.MiddleLeft;t.color=new Color(1,.86f,.55f);t.raycastTarget=false;t.resizeTextForBestFit=true;t.resizeTextMinSize=18;t.resizeTextMaxSize=size;}
+ {var r=Rect(parent,name,x,y,w,h);var t=r.gameObject.AddComponent<Text>();t.font=AssetDatabase.LoadAssetAtPath<Font>("Assets/Resources/DungChung/Fonts/"+(serif?"CombatPower-Palatino":"BeVietnamPro-SemiBold")+".ttf");t.text=value;t.fontSize=size;t.alignment=TextAnchor.MiddleLeft;t.color=new Color(1,.86f,.55f);t.raycastTarget=false;t.resizeTextForBestFit=true;t.resizeTextMinSize=18;t.resizeTextMaxSize=size;}
 
  static void Install()
 
