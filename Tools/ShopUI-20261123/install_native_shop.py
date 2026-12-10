@@ -65,7 +65,7 @@ def scroll(name,parent,x,y,w,h):
  content=rect('Content',rid,0,0,w,h);new[content]['RectTransform'].update(m_AnchorMin={'x':0,'y':1},m_AnchorMax={'x':1,'y':1},m_SizeDelta={'x':0,'y':h})
  v=copy.deepcopy(scroll_template);v.update(m_Content={'fileID':content},m_Horizontal=0,m_Vertical=1,m_MovementType=2,m_Elasticity=.1,m_Inertia=1,m_DecelerationRate=.135,m_ScrollSensitivity=30,m_Viewport={'fileID':rid},m_HorizontalScrollbar={'fileID':0},m_VerticalScrollbar={'fileID':0},m_OnValueChanged={'m_PersistentCalls':{'m_Calls':[]}});comp(rid,114,'MonoBehaviour',v);return rid,content
 
-shop=lambda n:'Assets/Resources/Mobile/UI/Shop/'+n+'.png'
+shop=lambda n:'Assets/Resources/CuaHang/Sprites/'+n+'.png'
 inv=lambda n:'Assets/Resources/Mobile/UI/Inventory/'+n+'.png'
 rootid=rect('Shop Scene UI',0,0,0,0,0,False);stretch(rootid)
 c=copy.deepcopy(canvas_template);c.update(m_Enabled=1,m_RenderMode=0,m_OverrideSorting=1,m_SortingOrder=65,m_Camera={'fileID':0});comp(rootid,223,'Canvas',c);comp(rootid,114,'MonoBehaviour',copy.deepcopy(ray_template));art(rootid,color={'r':0,'g':0,'b':0,'a':.8},ray=True)
@@ -104,7 +104,7 @@ button('Maximum',dialog,shop('Shop-Tab-Normal'),204,-207,124,29,'Tối đa')
 label('Total',dialog,'',24,-250,304,28,17,align=4)
 button('Confirm',dialog,shop('Shop-Tab-Normal'),24,-304,140,33,'Mua')
 button('Cancel',dialog,shop('Shop-Tab-Normal'),188,-304,140,33,'Đóng')
-prefab=Path('Assets/Resources/Mobile/UI/Shop/ShopPanel.prefab');prefab.write_text('%YAML 1.1\n%TAG !u! tag:unity3d.com,2011:\n'+''.join('--- !u!'+str(kind[k])+' &'+str(k)+'\n'+yaml.safe_dump(d,sort_keys=False,allow_unicode=True,width=100000) for k,d in new.items()),encoding='utf-8')
+prefab=Path('Assets/Resources/CuaHang/Prefabs/ShopPanel.prefab');prefab.write_text('%YAML 1.1\n%TAG !u! tag:unity3d.com,2011:\n'+''.join('--- !u!'+str(kind[k])+' &'+str(k)+'\n'+yaml.safe_dump(d,sort_keys=False,allow_unicode=True,width=100000) for k,d in new.items()),encoding='utf-8')
 Path(str(prefab)+'.meta').write_text('fileFormatVersion: 2\nguid: '+uuid.uuid4().hex+'\nPrefabImporter:\n  externalObjects: {}\n',encoding='utf-8')
 home=next(k for k,d in docs.items() if d.get('RectTransform',{}).get('m_GameObject',{}).get('fileID') in [gid for gid,gd in docs.items() if gd.get('GameObject',{}).get('m_Name')=='Mobile Home UI'])
 new[rootid]['RectTransform']['m_Father']={'fileID':home};docs[home]['RectTransform']['m_Children'].append({'fileID':rootid});blocks[indices[home]]='--- !u!224 &'+str(home)+'\n'+yaml.safe_dump(docs[home],sort_keys=False,allow_unicode=True,width=100000)

@@ -26,6 +26,9 @@ public static class GameResources
             case "Mobile/UI/Quests":
                 if (typeof(T) == typeof(GameObject)) return "NhiemVu/Prefabs/" + key.Substring(split + 1);
                 return "NhiemVu/Sprites/" + key.Substring(split + 1);
+            case "Mobile/UI/Shop":
+                if (typeof(T) == typeof(GameObject)) return "CuaHang/Prefabs/" + key.Substring(split + 1);
+                return "CuaHang/Sprites/" + key.Substring(split + 1);
         }
         return key;
     }
