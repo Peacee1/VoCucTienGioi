@@ -45,48 +45,53 @@ public sealed class MobileSpiritBeastHall : MonoBehaviour
     private ThanhLoanFlightGraphic thanhLoan;
     private bool shaking;
     private SpiritSwordAura orbitPrefab;
-    private RawImage orbitImage;
-    private GiaoLongSwordPortrait orbitPreview;
+    private readonly RawImage[] orbitImages = new RawImage[4];
+    private readonly GiaoLongSwordPortrait[] orbitPreviews = new GiaoLongSwordPortrait[4];
 
     private void SelectOrbitSword(SpiritSwordAura prefab)
     {
         if (orbitPrefab == prefab) return;
-        if (orbitImage)
-        {
-            orbitImage.gameObject.SetActive(false);
-            Destroy(orbitImage.gameObject);
-        }
-        orbitImage = null;
         orbitPrefab = prefab;
-        if (!prefab) return;
-
-        var host = new GameObject("Phi kiếm linh thú", typeof(RectTransform), typeof(RawImage));
-        host.transform.SetParent(hero.transform.parent, false);
-        orbitImage = host.GetComponent<RawImage>();
-        orbitImage.raycastTarget = false;
-        orbitPreview = host.AddComponent<GiaoLongSwordPortrait>();
         Rect area = hero.rectTransform.rect;
-        orbitPreview.Initialize(prefab, area.width / Mathf.Max(1f, area.height));
-        orbitImage.texture = orbitPreview.Frame;
-        orbitImage.enabled = orbitPreview.Frame != null;
-        orbitImage.rectTransform.pivot = new Vector2(.5f, .5f);
-        AnimateOrbitSword();
+        for (int i=0; i<orbitImages.Length; i++)
+        {
+            if (orbitImages[i])
+            {
+                orbitImages[i].gameObject.SetActive(false);
+                Destroy(orbitImages[i].gameObject);
+            }
+            orbitImages[i] = null;
+            orbitPreviews[i] = null;
+            if (!prefab) continue;
+            var host = new GameObject("Phi kiếm linh thú " + (i+1),typeof(RectTransform),typeof(RawImage));
+            host.transform.SetParent(hero.transform.parent,false);
+            host.transform.SetSiblingIndex(hero.transform.GetSiblingIndex());
+            var image = orbitImages[i] = host.GetComponent<RawImage>();
+            var preview = orbitPreviews[i] = host.AddComponent<GiaoLongSwordPortrait>();
+            preview.Initialize(prefab,area.width/Mathf.Max(1f,area.height),i+1);
+            image.raycastTarget = false;
+            image.texture = preview.Frame;
+            image.enabled = preview.Frame != null;
+        }
     }
 
     private void AnimateOrbitSword()
     {
-        if (!orbitImage || !orbitImage.enabled) return;
         RectTransform stage = hero.rectTransform;
         Rect bounds = stage.rect;
-        float t = Time.unscaledTime * (2f * Mathf.PI / 4.5f);
-        orbitPreview.FlyAround(t);
-        var blade = orbitImage.rectTransform;
-        blade.position = stage.TransformPoint(bounds.center);
-        blade.sizeDelta = bounds.size;
-        int stageIndex = stage.GetSiblingIndex();
-        bool behind = Mathf.Sin(t) > 0f;
-        if ((blade.GetSiblingIndex() < stageIndex) != behind)
-            blade.SetSiblingIndex(stageIndex);
+        for (int i=0; i<orbitImages.Length; i++)
+        {
+            var image = orbitImages[i];
+            if (!image || !image.enabled) continue;
+            var preview = orbitPreviews[i];
+            preview.FlyAround(Time.unscaledDeltaTime);
+            var blade = image.rectTransform;
+            blade.position = stage.TransformPoint(bounds.center);
+            blade.sizeDelta = bounds.size * GiaoLongSwordPortrait.HallFrameScale;
+            int stageIndex = stage.GetSiblingIndex();
+            if ((blade.GetSiblingIndex()<stageIndex) != preview.BehindBeast)
+                blade.SetSiblingIndex(stageIndex);
+        }
     }
 
     void LateUpdate()
