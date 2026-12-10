@@ -30,6 +30,8 @@ public static class GameResources
                 return "NhiemVu/Sprites/" + key.Substring(split + 1);
             case "Mobile/UI/Rankings":
                 return "BangXepHang/Sprites/" + key.Substring(split + 1);
+            case "Mobile/UI/Sect":
+                return "TongMon/Sprites/" + key.Substring(split + 1);
             case "Mobile/UI/Shop":
                 if (typeof(T) == typeof(GameObject)) return "CuaHang/Prefabs/" + key.Substring(split + 1);
                 return "CuaHang/Sprites/" + key.Substring(split + 1);
