@@ -72,16 +72,16 @@ SubShader {
    half glow = saturate(max(tuft,cuffs) * (.16 + .12 * wave + pulse * .2));
    col.rgb = lerp(col.rgb, half3(1,.75,.36),glow);
    float scale = 1.0+.16*pulse;
-   float3 fire = blaze(fireUV,float2(.164,.740),float2(.115,.218)*scale,.8,t);
-   fire = max(fire,blaze(fireUV,float2(.217,.105),float2(.051,.160)*scale,2.2,t));
-   fire = max(fire,blaze(fireUV,float2(.391,.100),float2(.045,.114)*scale,4.8,t));
-   fire = max(fire,blaze(fireUV,float2(.572,.104),float2(.057,.151)*scale,1.5,t));
-   fire = max(fire,blaze(fireUV,float2(.765,.103),float2(.060,.146)*scale,3.6,t));
+   float3 fire = blaze(fireUV,float2(.168,.715),float2(.115,.218)*scale,.8,t);
+   fire = max(fire,blaze(fireUV,float2(.217,.105),float2(.064,.160)*scale,2.2,t));
+   fire = max(fire,blaze(fireUV,float2(.391,.100),float2(.059,.114)*scale,4.8,t));
+   fire = max(fire,blaze(fireUV,float2(.572,.104),float2(.071,.151)*scale,1.5,t));
+   fire = max(fire,blaze(fireUV,float2(.765,.103),float2(.073,.146)*scale,3.6,t));
    half alpha = saturate(max(fire.x,fire.z));
    half3 hot = lerp(half3(1,.30,.075),half3(1,.83,.36),saturate(fire.y*1.9+fire.z));
    hot = lerp(hot,half3(1,.97,.80),smoothstep(.52,.94,fire.y));
    half combined = alpha + col.a*(1-alpha);
-   col.rgb = (hot*alpha + col.rgb*col.a*(1-alpha))/max(combined,.0001);
+   col.rgb = (col.rgb*col.a + hot*alpha*(1-col.a))/max(combined,.0001);
    col.a = combined;
   }
   col *= i.color;
