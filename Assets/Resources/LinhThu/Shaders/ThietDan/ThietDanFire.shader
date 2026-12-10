@@ -74,6 +74,14 @@ SubShader {
    float alpha = coverage+col.a*(1-coverage);
    col.rgb = (flame*coverage+col.rgb*col.a*(1-coverage))/max(.0001,alpha);
    col.a = alpha;
+   if (mane) {
+    // Recover missing coverage at the cut lines from the registered intact portrait.
+    half4 intact = tex2D(_PaintedBeast,uv);
+    float missing = max(0.0,intact.a-alpha);
+    float repaired = alpha+missing;
+    col.rgb = (col.rgb*alpha + intact.rgb*missing)/max(.0001,repaired);
+    col.a = repaired;
+   }
   }
   col *= i.color;
   #ifdef UNITY_UI_CLIP_RECT
