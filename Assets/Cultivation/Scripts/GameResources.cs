@@ -28,6 +28,13 @@ public static class GameResources
                 return "NhanVat/Sprites/LinhKhe/" + key.Substring(split + 1);
             case "Mobile/Characters/Outfits":
                 return "NgoaiTrang/Prefabs/" + key.Substring(split + 1);
+            case "Mobile/Courtyard":
+                if (key == "Mobile/Courtyard/CultivationCave-Manhua-iPad-Skylight" || key == "Mobile/Courtyard/GrassTuft" || key == "Mobile/Courtyard/HudCircleMask") return "DongPhu/Sprites/" + key.Substring(split + 1);
+                if (key == "Mobile/Courtyard/CourtyardGrassStone-Painted-prompt" || key == "Mobile/Courtyard/CourtyardGround-notes" || key == "Mobile/Courtyard/CultivationCave-Manhua-Background-prompt" || key == "Mobile/Courtyard/Grass-assets-notes") return "DongPhu/Data/" + key.Substring(split + 1);
+                if (typeof(T) == typeof(Material)) return "DongPhu/Materials/" + key.Substring(split + 1);
+                return "DongPhu/Shaders/" + key.Substring(split + 1);
+            case "Mobile/Courtyard/GrassMeshes":
+                return "DongPhu/Meshes/GrassMeshes/" + key.Substring(split + 1);
             case "Mobile/Expedition/Beasts":
                 return "LichLuyen/Sprites/Beasts/" + key.Substring(split + 1);
             case "Mobile/Expedition/CrystalMine":

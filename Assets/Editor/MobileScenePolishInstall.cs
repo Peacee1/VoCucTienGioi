@@ -6,7 +6,7 @@ using UnityEngine;using UnityEditor;using UnityEditor.SceneManagement;
  var scenes=new System.Collections.Generic.HashSet<UnityEngine.SceneManagement.Scene>();bool furnace=false,skills=false;
  foreach(var root in Resources.FindObjectsOfTypeAll<Transform>()){if(!root||!root.gameObject.scene.IsValid()||EditorSceneManager.IsPreviewScene(root.gameObject.scene))continue;
  if(root.name=="Cave Background"){
- var material=AssetDatabase.LoadAssetAtPath<Material>("Assets/Resources/Mobile/Courtyard/FurnaceEmbers.mat");if(!material)return;
+ var material=AssetDatabase.LoadAssetAtPath<Material>("Assets/Resources/DongPhu/Materials/FurnaceEmbers.mat");if(!material)return;
  var ember=root.Find("Furnace Embers");if(!ember){ember=GameObject.CreatePrimitive(PrimitiveType.Quad).transform;ember.name="Furnace Embers";ember.SetParent(root,false);var collider=ember.GetComponent<Collider>();if(collider)Object.DestroyImmediate(collider);}
  ember.localPosition=new Vector3(-.218f,-.14f,-.2f);ember.localRotation=Quaternion.identity;ember.localScale=new Vector3(.12f,.12f,1);var renderer=ember.GetComponent<MeshRenderer>();renderer.sharedMaterial=material;renderer.sortingOrder=-930;
  var tap=root.Find("Furnace Tap Region");if(!tap){tap=new GameObject("Furnace Tap Region",typeof(BoxCollider)).transform;tap.SetParent(root,false);}tap.localPosition=new Vector3(-.235f,-.17f,-.22f);tap.localRotation=Quaternion.identity;tap.localScale=new Vector3(.15f,.1f,1);var box=tap.GetComponent<BoxCollider>();box.size=new Vector3(1,1,.02f);box.isTrigger=true;scenes.Add(root.gameObject.scene);furnace=true;}

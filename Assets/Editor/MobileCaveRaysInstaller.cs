@@ -13,9 +13,9 @@ static class MobileCaveRaysInstaller
   if(EditorApplication.isUpdating||EditorApplication.isCompiling){MobileEditorMigrations.Register(Install);return;}
   var scene=EditorSceneManager.OpenScene("Assets/Scenes/Mobile/KhuTapDich.unity");
   var bg=Camera.main.transform.Find("Cave Background");if(!bg)return;
-  string path="Assets/Resources/Mobile/Courtyard/CaveSkylightRays.mat";
+  string path="Assets/Resources/DongPhu/Materials/CaveSkylightRays.mat";
   var mat=AssetDatabase.LoadAssetAtPath<Material>(path);
-  if(!mat){mat=new Material(AssetDatabase.LoadAssetAtPath<Shader>("Assets/Resources/Mobile/Courtyard/CaveSkylightRays.shader"));AssetDatabase.CreateAsset(mat,path);}
+  if(!mat){mat=new Material(AssetDatabase.LoadAssetAtPath<Shader>("Assets/Resources/DongPhu/Shaders/CaveSkylightRays.shader"));AssetDatabase.CreateAsset(mat,path);}
   mat.SetColor("_Color",new Color(.81f,.94f,.86f,.26f));mat.SetFloat("_Speed",.35f);
   var saved=bg.Find("Animated Skylight Rays");var go=saved?saved.gameObject:GameObject.CreatePrimitive(PrimitiveType.Quad);
   go.name="Animated Skylight Rays";go.transform.SetParent(bg,false);go.transform.localPosition=new Vector3(0,0,-.15f);go.transform.localRotation=Quaternion.identity;go.transform.localScale=Vector3.one;

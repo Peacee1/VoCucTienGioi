@@ -13,9 +13,9 @@ static class MobileCaveMistInstaller
   if(EditorApplication.isUpdating||EditorApplication.isCompiling){MobileEditorMigrations.Register(Install);return;}
   var scene=EditorSceneManager.OpenScene("Assets/Scenes/Mobile/KhuTapDich.unity");
   var bg=Camera.main.transform.Find("Cave Background");if(!bg)return;
-  string path="Assets/Resources/Mobile/Courtyard/CaveCornerMist.mat";
+  string path="Assets/Resources/DongPhu/Materials/CaveCornerMist.mat";
   var mat=AssetDatabase.LoadAssetAtPath<Material>(path);
-  if(!mat){mat=new Material(AssetDatabase.LoadAssetAtPath<Shader>("Assets/Resources/Mobile/Courtyard/CaveCornerMist.shader"));AssetDatabase.CreateAsset(mat,path);}
+  if(!mat){mat=new Material(AssetDatabase.LoadAssetAtPath<Shader>("Assets/Resources/DongPhu/Shaders/CaveCornerMist.shader"));AssetDatabase.CreateAsset(mat,path);}
   mat.SetColor("_Color",new Color(.28f,.49f,.50f,.85f));mat.SetFloat("_Density",.95f);mat.SetFloat("_Speed",.24f);
   var saved=bg.Find("Animated Corner Mist");var go=saved?saved.gameObject:GameObject.CreatePrimitive(PrimitiveType.Quad);
   go.name="Animated Corner Mist";go.transform.SetParent(bg,false);go.transform.localPosition=new Vector3(0,0,-.1f);go.transform.localRotation=Quaternion.identity;go.transform.localScale=Vector3.one;

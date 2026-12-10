@@ -11,7 +11,7 @@ using UnityEngine.Rendering;
 public static class MobileCourtyardGrassBuilder
 {
     const string ScenePath="Assets/Scenes/Mobile/KhuTapDich.unity";
-    const string Art="Assets/Resources/Mobile/Courtyard/";
+    const string Art="Assets/Resources/DongPhu/Meshes/";
     const string Pending="Library/MobileCourtyardGrass.pending";
     const string RootName="Co manhua - Gio lay";
 
@@ -36,8 +36,8 @@ public static class MobileCourtyardGrassBuilder
             throw new InvalidOperationException("Stop Play before baking courtyard grass.");
         if(EditorSceneManager.GetActiveScene().isDirty)
             throw new InvalidOperationException("Save the current scene before baking courtyard grass.");
-        var material=AssetDatabase.LoadAssetAtPath<Material>(Art+"CourtyardGrassWind.mat");
-        var groundMaterial=AssetDatabase.LoadAssetAtPath<Material>(Art+"CourtyardGround.mat");
+        var material=AssetDatabase.LoadAssetAtPath<Material>("Assets/Resources/DongPhu/Materials/CourtyardGrassWind.mat");
+        var groundMaterial=AssetDatabase.LoadAssetAtPath<Material>("Assets/Resources/DongPhu/Materials/CourtyardGround.mat");
         if(!material||!material.mainTexture||!groundMaterial)
             throw new InvalidOperationException("Courtyard grass assets are not imported yet.");
         var scene=EditorSceneManager.OpenScene(ScenePath,OpenSceneMode.Single);

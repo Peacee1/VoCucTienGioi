@@ -48,7 +48,7 @@ static class MobileCharacterHudInstaller
 
   var tex=new Texture2D(128,128,TextureFormat.RGBA32,false);var pixels=new Color[128*128];for(int y=0;y<128;y++)for(int x=0;x<128;x++){float a=Mathf.Clamp01((63-Vector2.Distance(new Vector2(x,y),new Vector2(63.5f,63.5f)))*2);pixels[y*128+x]=new Color(1,1,1,a);}tex.SetPixels(pixels);tex.Apply();
 
-  string maskPath="Assets/Resources/Mobile/Courtyard/HudCircleMask.png";File.WriteAllBytes(maskPath,tex.EncodeToPNG());AssetDatabase.ImportAsset(maskPath);var importer=(TextureImporter)AssetImporter.GetAtPath(maskPath);importer.textureType=TextureImporterType.Sprite;importer.alphaIsTransparency=true;importer.SaveAndReimport();mask.sprite=AssetDatabase.LoadAssetAtPath<Sprite>(maskPath);portrait.gameObject.AddComponent<Mask>().showMaskGraphic=false;
+  string maskPath="Assets/Resources/DongPhu/Sprites/HudCircleMask.png";File.WriteAllBytes(maskPath,tex.EncodeToPNG());AssetDatabase.ImportAsset(maskPath);var importer=(TextureImporter)AssetImporter.GetAtPath(maskPath);importer.textureType=TextureImporterType.Sprite;importer.alphaIsTransparency=true;importer.SaveAndReimport();mask.sprite=AssetDatabase.LoadAssetAtPath<Sprite>(maskPath);portrait.gameObject.AddComponent<Mask>().showMaskGraphic=false;
 
   var face=Rect(portrait,"HUD Avatar",0,0,232,232);face.gameObject.AddComponent<RawImage>().raycastTarget=false;
 

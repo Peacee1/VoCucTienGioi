@@ -60,7 +60,7 @@ public static class MobileIOSCloudBuild
     public static void ConfigureTextureOverrides()
     {
         string[] paths = {
-            "Assets/Resources/Mobile/Courtyard/GrassTuft.png",
+            "Assets/Resources/DongPhu/Sprites/GrassTuft.png",
             "Assets/Resources/Mobile/Entry/Servant/SectStonePath.png",
             "Assets/Resources/GiaoDien/Sprites/Taskbar/Taskbar-Background.png",
             "Assets/Resources/LichLuyen/Sprites/UI/FX/Skills/ThaoMocGiaiBinh/SauDayLeoQuat-Selected.png"

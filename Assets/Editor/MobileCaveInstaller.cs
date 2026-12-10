@@ -15,9 +15,9 @@ static class MobileCaveInstaller
         var camera=Camera.main;
         foreach(var root in scene.GetRootGameObjects())
             if(root.name.StartsWith("Mat san")||root.name.StartsWith("Co manhua")||root.name.StartsWith("Bau troi"))root.SetActive(false);
-        var shader=AssetDatabase.LoadAssetAtPath<Shader>("Assets/Resources/Mobile/Courtyard/CourtyardGround.shader");
-        var texture=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/Resources/Mobile/Courtyard/CultivationCave-Manhua-iPad-Skylight.png");
-        string path="Assets/Resources/Mobile/Courtyard/CultivationCaveBackground.mat";
+        var shader=AssetDatabase.LoadAssetAtPath<Shader>("Assets/Resources/DongPhu/Shaders/CourtyardGround.shader");
+        var texture=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/Resources/DongPhu/Sprites/CultivationCave-Manhua-iPad-Skylight.png");
+        string path="Assets/Resources/DongPhu/Materials/CultivationCaveBackground.mat";
         var mat=AssetDatabase.LoadAssetAtPath<Material>(path);
         if(!mat){mat=new Material(shader);AssetDatabase.CreateAsset(mat,path);}
         mat.mainTexture=texture;mat.mainTextureScale=Vector2.one;mat.mainTextureOffset=Vector2.zero;
