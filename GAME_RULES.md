@@ -279,7 +279,7 @@ Assets/
 
 - Bộ trang bị manhua mới ngày 23/11/2026 gồm 110 mẫu nam/nữ và vũ khí 10 bậc, 3 hòm trang bị và đá cường hóa. Nguồn duy nhất tại Shared/Cultivation/Equipment; các icon dùng chung nguồn này, không nhân bản vào Mobile/UI/Portraits. Giữ .meta/GUID của nguồn chuẩn để bảo toàn liên kết scene. Style: viền mảnh sạch, cel shading, mảng màu rõ, nền trong suốt, không chất liệu ảnh chụp. Manifest và ảnh tổng hợp: Tools/Equipment-Manhua-20261123. Bản cũ sao lưu ngoài Assets tại Documents/VoCucTienGioi-ArtBackup.
 
-- Chín thẻ tên kỹ năng của ba tông nằm tại Resources/Mobile/UI/Skills/Banners; Mobile/UI/Skills.json tham chiếu động bằng trường image. Khi dọn asset phải rà cả Resources.Load và tên image trong JSON, không chỉ GUID trong scene.
+- Chín thẻ tên kỹ năng của ba tông nằm tại Resources/KyNang/Sprites/Banners; Mobile/UI/Skills.json tham chiếu động bằng trường image. Khi dọn asset phải rà cả Resources.Load và tên image trong JSON, không chỉ GUID trong scene.
 
 - Tiêu đề Danh Hiệu/Cánh/Pháp Bảo/Tọa Kỵ dùng sprite Header-DanhHieu/Canh/PhapBao/ToaKy trong Mobile/UI/Headers, lưu trực tiếp tại Layout/Title của từng trang. Căn theo vùng tiêu đề Túi Càn Khôn: x=108,y=-22,w=284,h=69 trên layout 430; fit vùng ảnh có alpha theo đúng tỷ lệ, không bóp hình.
 

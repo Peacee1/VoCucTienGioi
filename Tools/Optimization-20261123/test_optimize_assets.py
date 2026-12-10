@@ -51,7 +51,7 @@ class AssetOptimizationTests(unittest.TestCase):
             Path(str(keep)+'.meta').write_text(fixture_meta('b'*32),encoding='utf8')
             scene=project/'Assets/example.unity'
             scene.write_text('m_Texture: {fileID: 2800000, guid: '+('a'*32)+', type: 3}\n',encoding='utf8')
-            invalid=project/'Assets/Resources/Mobile/UI/Skills/Banners/example.png'
+            invalid=project/'Assets/Resources/KyNang/Sprites/Banners/example.png'
             invalid.parent.mkdir(parents=True);Image.new('RGBA',(128,128),'red').save(invalid)
             Path(str(invalid)+'.meta').write_text(fixture_meta('c'*32,2,True),encoding='utf8')
             repair=project/'Assets/Editor/RepairSettingsVisuals.cs';repair.parent.mkdir()

@@ -85,7 +85,7 @@ for setinfo in sets:
   label('Name',cell,member['name'],0,-95,177,23,14,align=4)
   label('Stars',cell,'Chưa sở hữu',0,-119,177,21,12,color=(.55,.6,.59),align=4)
 new[content]['RectTransform']['m_SizeDelta']['y']=2000
-inspector=rect('Inspector',rootid,16,-750,398,398/aratio('Assets/Resources/Mobile/UI/Skills/Skill-Card.png'));art(inspector,'Assets/Resources/Mobile/UI/Skills/Skill-Card.png')
+inspector=rect('Inspector',rootid,16,-750,398,398/aratio('Assets/Resources/KyNang/Sprites/Skill-Card.png'));art(inspector,'Assets/Resources/KyNang/Sprites/Skill-Card.png')
 icon=rect('Icon',inspector,16,-20,66,66);art(icon,'Assets/Resources/Shared/Cultivation/Mounts/ThanhLong.png')
 label('Name',inspector,'Chọn linh thú để xem chỉ số',96,-12,284,26,17)
 label('Stars',inspector,'',96,-41,284,22,13)
