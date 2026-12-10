@@ -44,9 +44,56 @@ public sealed class MobileSpiritBeastHall : MonoBehaviour
     private ThietDanFireGraphic thietDan;
     private ThanhLoanFlightGraphic thanhLoan;
     private bool shaking;
+    private SpiritSwordAura orbitPrefab;
+    private RawImage orbitImage;
+    private GiaoLongSwordPortrait orbitPreview;
+
+    private void SelectOrbitSword(SpiritSwordAura prefab)
+    {
+        if (orbitPrefab == prefab) return;
+        if (orbitImage)
+        {
+            orbitImage.gameObject.SetActive(false);
+            Destroy(orbitImage.gameObject);
+        }
+        orbitImage = null;
+        orbitPrefab = prefab;
+        if (!prefab) return;
+
+        var host = new GameObject("Phi kiếm linh thú", typeof(RectTransform), typeof(RawImage));
+        host.transform.SetParent(hero.transform.parent, false);
+        orbitImage = host.GetComponent<RawImage>();
+        orbitImage.raycastTarget = false;
+        orbitPreview = host.AddComponent<GiaoLongSwordPortrait>();
+        orbitPreview.Initialize(prefab);
+        orbitImage.texture = orbitPreview.Frame;
+        orbitImage.enabled = orbitPreview.Frame != null;
+        orbitImage.rectTransform.pivot = orbitPreview.BladePivot;
+        AnimateOrbitSword();
+    }
+
+    private void AnimateOrbitSword()
+    {
+        if (!orbitImage || !orbitImage.enabled) return;
+        RectTransform stage = hero.rectTransform;
+        Rect bounds = stage.rect;
+        float t = Time.unscaledTime * (2f * Mathf.PI / 4.5f);
+        float x = Mathf.Cos(t), y = Mathf.Sin(t);
+        float rx = bounds.width * .39f, ry = bounds.height * .17f;
+        var blade = orbitImage.rectTransform;
+        blade.position = stage.TransformPoint(bounds.center + new Vector2(rx * x, ry * y));
+        float height = bounds.height * .14f * orbitPreview.HeightScale * (1f - .12f * y);
+        blade.sizeDelta = new Vector2(height * orbitImage.texture.width / orbitImage.texture.height, height);
+        blade.localRotation = Quaternion.Euler(0f, 0f, Mathf.Atan2(ry * x, -rx * y) * Mathf.Rad2Deg - 90f);
+        int stageIndex = stage.GetSiblingIndex();
+        bool behind = y > 0f;
+        if ((blade.GetSiblingIndex() < stageIndex) != behind)
+            blade.SetSiblingIndex(stageIndex);
+    }
 
     void LateUpdate()
     {
+        AnimateOrbitSword();
         Vector2 offset = dragon ? dragon.Shake : Vector2.zero;
         if (!shaking && offset == Vector2.zero) return;
         shaking = offset != Vector2.zero;
@@ -182,6 +229,7 @@ public sealed class MobileSpiritBeastHall : MonoBehaviour
     {
         selected = index;
         Species entry = species[index];
+        SelectOrbitSword(entry.swordAuraPrefab);
         title.text = entry.beastName;
         hero.sprite = entry.portrait;
         bool showRig = entry.shardKey == "shardGiaoLong" && giaoLongPrefab;
