@@ -71,7 +71,7 @@ rootid=rect('Mail Scene UI',0,0,0,0,0,False);stretch(rootid);c=copy.deepcopy(can
 layout=rect('Layout',rootid,0,0,430,932);new[layout]['RectTransform'].update(m_AnchorMin={'x':.5,'y':.5},m_AnchorMax={'x':.5,'y':.5},m_Pivot={'x':.5,'y':.5});v={'m_ObjectHideFlags':0,'m_CorrespondingSourceObject':{'fileID':0},'m_PrefabInstance':{'fileID':0},'m_PrefabAsset':{'fileID':0},'m_Enabled':1,'m_EditorHideFlags':0,'m_Script':{'fileID':11500000,'guid':layout_guid,'type':3},'m_Name':'','m_EditorClassIdentifier':'Assembly-CSharp::MobileUILayout'};comp(layout,114,'MonoBehaviour',v)
 panel=rect('Background',layout,16,-70,398,792);art(panel,mail('Mail-Panel'))
 title=rect('Title',layout,54,-56.76,322,48.48);art(title,mail('Mail-Title'))
-button('Close',layout,'Assets/Resources/Mobile/UI/Settings/Settings-Close.png',375,-68,34,34)
+button('Close',layout,'Assets/Resources/CaiDat/Sprites/Settings-Close.png',375,-68,34,34)
 inbox=rect('Inbox',layout,0,0,0,0);stretch(inbox);label('Count',inbox,'Hộp thư của bạn',40,-118,350,23,14,color=(.66,.87,.84))
 viewport,content=scroll('Viewport',inbox,38,-150,354,550)
 for i in range(10):

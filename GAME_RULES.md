@@ -348,10 +348,10 @@ Assets/
 
 ## Đồ họa mobile và màu cảnh — 23/11/2026
 
-- Ba lựa chọn Thấp/Trung/Cao dùng `Resources/Mobile/Settings/MobileGraphicsConfig.asset`, không ánh xạ theo công thức sang sáu mức Unity cũ. Chọn đúng một mức; lưu `Mobile.Quality` và áp dụng ngay khi vào scene mobile, kể cả vào thẳng KhuTapDich. Không ghi lại asset pipeline/material khi chạy.
+- Ba lựa chọn Thấp/Trung/Cao dùng `Resources/CaiDat/Data/MobileGraphicsConfig.asset`, không ánh xạ theo công thức sang sáu mức Unity cũ. Chọn đúng một mức; lưu `Mobile.Quality` và áp dụng ngay khi vào scene mobile, kể cả vào thẳng KhuTapDich. Không ghi lại asset pipeline/material khi chạy.
 - Pipeline có sẵn tại `Assets/Settings/Mobile/Mobile-Low.asset`, `Mobile-Medium.asset`, `Mobile-High.asset`. Mặc định Render Scale 0,70/0,85/1,00; mục tiêu FPS 30/60/60; linh khí 4/6/8 luồng. UI và texture giữ nguyên độ nét; giảm số luồng ở Thấp/Trung, giữ hình dạng, bề rộng, đuôi tròn và chuyển động. FPS là mục tiêu, không phải số đo hay bảo đảm trên mọi máy.
 - Shader trần hang: Thấp 5 tia/10 hạt, Trung 8 tia/18 hạt, Cao 16 tia/40 hạt. Các tia/hạt bổ sung ở Cao mềm và mảnh, không tăng chói toàn cảnh. Khói dùng 1/2/3 lớp nhiễu theo mức. `_MobileGraphicsQuality` do bộ cấu hình quản lý; `_MobileGraphicsConfigured=0` cho preview Edit mode dùng Cao.
-- `KhuTapDich/Mobile Color Grading` là Volume thật trong scene, profile tại `Resources/Mobile/Settings/MobileColorGrade.asset`. Color Adjustments mặc định Saturation +12, Contrast +3, Exposure 0; đổi trong Inspector. Camera có UniversalAdditionalCameraData bật Post Processing. Không dùng Bloom/đổi hue để thay thế chỉnh độ tươi màu. UI Screen Space Overlay giữ màu của sprite gốc.
+- `KhuTapDich/Mobile Color Grading` là Volume thật trong scene, profile tại `Resources/CaiDat/Data/MobileColorGrade.asset`. Color Adjustments mặc định Saturation +12, Contrast +3, Exposure 0; đổi trong Inspector. Camera có UniversalAdditionalCameraData bật Post Processing. Không dùng Bloom/đổi hue để thay thế chỉnh độ tươi màu. UI Screen Space Overlay giữ màu của sprite gốc.
 - Các Toggle Thấp/Trung/Cao có ToggleGroup sẵn trong scene và prefab SettingsPanel. Không tạo UI mới khi Play, không thay đổi anchor/size/UV của UI khi cấu hình chất lượng. Các mức và màu cảnh phải được kiểm tra lại trên thiết bị sau build.
 
 

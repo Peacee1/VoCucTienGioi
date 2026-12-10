@@ -120,7 +120,7 @@ public sealed class MobileAndroidPackaging : BuildPlayerProcessor
         if (context.BuildPlayerOptions.target != BuildTarget.Android) return;
         bool aab = EditorUserBuildSettings.buildAppBundle;
         PlayerSettings.Android.splitApplicationBinary = aab;
-        const string folder = "Assets/Resources/Mobile/Settings";
+        const string folder = "Assets/Resources/CaiDat/Data";
         System.IO.Directory.CreateDirectory(folder);
         string path = folder + "/AndroidDeliveryMode.txt";
         string mode = aab ? "aab" : "apk";

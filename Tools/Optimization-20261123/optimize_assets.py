@@ -18,7 +18,7 @@ GUID_PATTERN = re.compile(r'guid: ([0-9a-f]{32})')
 ROOT = Path(__file__).resolve().parent
 SETTINGS_CPU_TEXTURES={'Settings-Checkbox-Unchecked','Settings-Knob','Settings-Logout','Settings-Redeem'}
 SETTINGS_UV_METHOD=' static Rect UV(Texture2D t){if(!t)return new Rect(0,0,1,1);var path=AssetDatabase.GetAssetPath(t);if(string.IsNullOrEmpty(path)||!File.Exists(path))return new Rect(0,0,1,1);var source=new Texture2D(2,2,TextureFormat.RGBA32,false);try{if(!source.LoadImage(File.ReadAllBytes(path)))return new Rect(0,0,1,1);var p=source.GetPixels32();int l=source.width,r=0,b=source.height,top=0;for(int y=0;y<source.height;y++)for(int x=0;x<source.width;x++)if(p[y*source.width+x].a>24){l=Mathf.Min(l,x);r=Mathf.Max(r,x);b=Mathf.Min(b,y);top=Mathf.Max(top,y);}return r>=l&&top>=b?new Rect(l/(float)source.width,b/(float)source.height,(r-l+1f)/source.width,(top-b+1f)/source.height):new Rect(0,0,1,1);}finally{Object.DestroyImmediate(source);}}'
-SETTINGS_TEX_METHOD=' static Texture2D Tex(string n){return AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/Resources/Mobile/UI/Settings/"+n+".png");}'
+SETTINGS_TEX_METHOD=' static Texture2D Tex(string n){return AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/Resources/CaiDat/Sprites/"+n+".png");}'
 
 def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()

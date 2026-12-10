@@ -33,6 +33,8 @@ public static class GameResources
                 return "ToaKy/Sprites/LichLuyen/" + key.Substring(split + 1);
             case "Mobile/Items":
                 return "VatPham/Data/" + key.Substring(split + 1);
+            case "Mobile/Settings":
+                return "CaiDat/Data/" + key.Substring(split + 1);
             case "Mobile/UI":
                 if (key == "Mobile/UI/Skills") return "KyNang/Data/" + key.Substring(split + 1);
                 break;
@@ -86,6 +88,9 @@ public static class GameResources
                 return "BangXepHang/Sprites/" + key.Substring(split + 1);
             case "Mobile/UI/Sect":
                 return "TongMon/Sprites/" + key.Substring(split + 1);
+            case "Mobile/UI/Settings":
+                if (typeof(T) == typeof(GameObject)) return "CaiDat/Prefabs/" + key.Substring(split + 1);
+                return "CaiDat/Sprites/" + key.Substring(split + 1);
             case "Mobile/UI/Shop":
                 if (typeof(T) == typeof(GameObject)) return "CuaHang/Prefabs/" + key.Substring(split + 1);
                 return "CuaHang/Sprites/" + key.Substring(split + 1);
