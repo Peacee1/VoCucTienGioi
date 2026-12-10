@@ -100,7 +100,7 @@ def prepare(project):
                 if int(match.group(1)) not in (0,2800000):
                     result.append((rel(consumer,project),int(match.group(1))))
         return result
-    portraits=assets/'Resources/Mobile/UI/Portraits'
+    portraits=assets/'Resources/VatPham/Sprites/Icons'
     equipment=assets/'Resources/TrangBi/Sprites'
     archives=[];remaps={};exclusions=[]
     for old in sorted(portraits.glob('Gear-*.png')):

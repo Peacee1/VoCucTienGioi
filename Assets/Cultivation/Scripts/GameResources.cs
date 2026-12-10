@@ -12,6 +12,8 @@ public static class GameResources
         int split = key.LastIndexOf('/');
         switch (split < 0 ? "" : key.Substring(0, split))
         {
+            case "Mobile/Items":
+                return "VatPham/Data/" + key.Substring(split + 1);
             case "Mobile/UI/Arena":
                 return "DauTruong/Sprites/" + key.Substring(split + 1);
             case "Mobile/UI/Chat":
@@ -44,6 +46,8 @@ public static class GameResources
                 if (typeof(T) == typeof(Shader)) return "SuDo/Shaders/" + key.Substring(split + 1);
                 if (typeof(T) == typeof(Material)) return "SuDo/Materials/" + key.Substring(split + 1);
                 return "SuDo/Sprites/" + key.Substring(split + 1);
+            case "Mobile/UI/Portraits":
+                return "VatPham/Sprites/Icons/" + key.Substring(split + 1);
             case "Mobile/UI/Quests":
                 if (typeof(T) == typeof(GameObject)) return "NhiemVu/Prefabs/" + key.Substring(split + 1);
                 return "NhiemVu/Sprites/" + key.Substring(split + 1);
