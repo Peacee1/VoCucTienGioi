@@ -65,7 +65,7 @@ def scroll(name,parent,x,y,w,h):
  content=rect('Content',rid,0,0,w,h);new[content]['RectTransform'].update(m_AnchorMin={'x':0,'y':1},m_AnchorMax={'x':1,'y':1},m_SizeDelta={'x':0,'y':h})
  v=copy.deepcopy(scroll_template);v.update(m_Content={'fileID':content},m_Horizontal=0,m_Vertical=1,m_MovementType=2,m_Elasticity=.1,m_Inertia=1,m_DecelerationRate=.135,m_ScrollSensitivity=30,m_Viewport={'fileID':rid},m_HorizontalScrollbar={'fileID':0},m_VerticalScrollbar={'fileID':0},m_OnValueChanged={'m_PersistentCalls':{'m_Calls':[]}});comp(rid,114,'MonoBehaviour',v);return rid,content
 
-mentor=lambda n:'Assets/Resources/Mobile/UI/Mentorship/Mentorship-'+n+'.png'
+mentor=lambda n:'Assets/Resources/SuDo/Sprites/Mentorship-'+n+'.png'
 inv=lambda n:'Assets/Resources/Mobile/UI/Inventory/'+n+'.png'
 def ratio(path):
  im=Image.open(path).convert('RGBA');l,t,r,b=im.getchannel('A').point(lambda a:255 if a>24 else 0).getbbox();return (r-l)/(b-t)
@@ -80,7 +80,7 @@ fitart('Artwork',b,inv('Button-Back'),0,-22.1,84)
 fitart('Title',layout,mentor('Header'),112,-24,292)
 label('Motto',layout,'Đồng hành tu luyện · Sư đồ đồng tâm',28,-134,374,25,13,align=4)
 vp,content=scroll('Viewport',layout,16,-168,398,678)
-matguid=re.search(r'guid: (\w+)',Path('Assets/Resources/Mobile/UI/Mentorship/MentorshipAvatar.mat.meta').read_text())[1]
+matguid=re.search(r'guid: (\w+)',Path('Assets/Resources/SuDo/Materials/MentorshipAvatar.mat.meta').read_text())[1]
 for key,title,y in [('Master','Sư phụ',0),('Disciple','Đệ tử',-151)]:
  card=fitart(key,content,mentor('Card'),0,y,398)
  label('Role',card,title,10,-105,100,24,14,align=4)
@@ -115,7 +115,7 @@ label('Feedback',layout,'',24,-904,382,25,12,align=4)
 confirm=rect('Confirmation',layout,0,0,430,932,False);art(confirm,color={'r':0,'g':0,'b':0,'a':.88},ray=True)
 label('Message',confirm,'',40,-330,350,90,19,align=4)
 button('Confirm',confirm,inv('Filter-Normal'),46,-455,150,150/ratio(inv('Filter-Normal')),'Đồng ý');button('Cancel',confirm,inv('Filter-Normal'),234,-455,150,150/ratio(inv('Filter-Normal')),'Hủy')
-prefab=Path('Assets/Resources/Mobile/UI/Mentorship/MentorshipPanel.prefab');prefab.write_text('%YAML 1.1\n%TAG !u! tag:unity3d.com,2011:\n'+''.join('--- !u!'+str(kind[k])+' &'+str(k)+'\n'+yaml.safe_dump(d,sort_keys=False,allow_unicode=True) for k,d in new.items()),encoding='utf-8');Path(str(prefab)+'.meta').write_text('fileFormatVersion: 2\nguid: '+uuid.uuid4().hex+'\nPrefabImporter:\n  externalObjects: {}\n')
+prefab=Path('Assets/Resources/SuDo/Prefabs/MentorshipPanel.prefab');prefab.write_text('%YAML 1.1\n%TAG !u! tag:unity3d.com,2011:\n'+''.join('--- !u!'+str(kind[k])+' &'+str(k)+'\n'+yaml.safe_dump(d,sort_keys=False,allow_unicode=True) for k,d in new.items()),encoding='utf-8');Path(str(prefab)+'.meta').write_text('fileFormatVersion: 2\nguid: '+uuid.uuid4().hex+'\nPrefabImporter:\n  externalObjects: {}\n')
 home=next(k for k,d in docs.items() if d.get('RectTransform',{}).get('m_GameObject',{}).get('fileID') in [gid for gid,gd in docs.items() if gd.get('GameObject',{}).get('m_Name')=='Mobile Home UI'])
 new[rootid]['RectTransform']['m_Father']={'fileID':home};docs[home]['RectTransform']['m_Children'].append({'fileID':rootid});blocks[indices[home]]='--- !u!224 &'+str(home)+'\n'+yaml.safe_dump(docs[home],sort_keys=False,allow_unicode=True)
 gid=next(k for k,d in docs.items() if d.get('GameObject',{}).get('m_Name')=='Mentorship Icon');graphic=next(c['component']['fileID'] for c in docs[gid]['GameObject']['m_Component'] if 'm_Texture' in docs[c['component']['fileID']].get('MonoBehaviour',{}));docs[graphic]['MonoBehaviour']['m_RaycastTarget']=1;blocks[indices[graphic]]='--- !u!114 &'+str(graphic)+'\n'+yaml.safe_dump(docs[graphic],sort_keys=False,allow_unicode=True)

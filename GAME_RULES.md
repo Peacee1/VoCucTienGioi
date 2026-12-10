@@ -304,7 +304,7 @@ Assets/
 
 ## Scene Sư Đồ mobile — 23/11/2026
 
-- Giao diện tác giả sẵn tại Mobile Home UI/Mentorship Scene UI và Resources/Mobile/UI/Mentorship/MentorshipPanel.prefab. Mở bằng icon Sư Đồ bên phải, trên chat. Editor menu Tu Tien Online/Mobile/Mở Sư Đồ trong Scene để chỉnh tay; không tạo UI trong Play.
+- Giao diện tác giả sẵn tại Mobile Home UI/Mentorship Scene UI và Resources/SuDo/Prefabs/MentorshipPanel.prefab. Mở bằng icon Sư Đồ bên phải, trên chat. Editor menu Tu Tien Online/Mobile/Mở Sư Đồ trong Scene để chỉnh tay; không tạo UI trong Play.
 - Art riêng: Mentorship-Header.png, Mentorship-Card.png, Mentorship-Buff.png. Dùng chung nền InventoryBackground và nút Filter-Normal, Quay lại theo mẫu Túi Đồ. Tất cả RawImage giữ UV crop serializedVersion 2 và tỉ lệ ảnh gốc; không kéo méo chữ.
 - Runtime MobileGameMenus.Mentorship.cs dùng GET /api/mentorship; POST action=request/invite/accept/reject/cancel/leave/release. Hiển thị tên thật, tông màu xanh biển/đỏ/xanh ngọc, cảnh giới và bonusPercent của server. Không ghi quan hệ hay trao buff tại client.
 - Thao tác rời sư môn/giải trừ cần hộp xác nhận trong UI. Lỗi mạng không tự lặp POST. Sau thay đổi tải lại quan hệ/kho nhân vật; lời mời chỉ tạo quan hệ khi được phía nhận chấp nhận. Lời mời đến có Chấp nhận/Từ chối, lời mời đi có Hủy; danh sách 3 lời mỗi trang.
