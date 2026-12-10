@@ -26,6 +26,8 @@ public static class GameResources
             case "Mobile/Characters/LinhKhe":
                 if (key == "Mobile/Characters/LinhKhe/Generation-notes") return "NhanVat/Data/LinhKhe/" + key.Substring(split + 1);
                 return "NhanVat/Sprites/LinhKhe/" + key.Substring(split + 1);
+            case "Mobile/Characters/Outfits":
+                return "NgoaiTrang/Prefabs/" + key.Substring(split + 1);
             case "Mobile/Expedition/Beasts":
                 return "LichLuyen/Sprites/Beasts/" + key.Substring(split + 1);
             case "Mobile/Expedition/CrystalMine":
@@ -164,6 +166,7 @@ public static class GameResources
                 if (key == "Mobile/UI/Titles/KimNguyenBao") return "DanhHieu/Sprites/" + key.Substring(split + 1);
                 return "DanhHieu/Prefabs/" + key.Substring(split + 1);
             case "Shared/Cultivation":
+                if (key == "Shared/Cultivation/Outfit-BachHacY" || key == "Shared/Cultivation/Outfit-DaoChich" || key == "Shared/Cultivation/Outfit-DaoHoaTienY" || key == "Shared/Cultivation/Outfit-SatThu" || key == "Shared/Cultivation/Outfit-ThiemThuDaiTien" || key == "Shared/Cultivation/Outfit-XichLienBao") return "NgoaiTrang/Sprites/" + key.Substring(split + 1);
                 if (key == "Shared/Cultivation/SectMasterTitle" || key == "Shared/Cultivation/Title-Beast-Mist" || key == "Shared/Cultivation/Title-Beast-Shockwave" || key == "Shared/Cultivation/Title-DiaMachChiTon" || key == "Shared/Cultivation/Title-KimDuyenChiTon" || key == "Shared/Cultivation/Title-LoiDaiVoSong" || key == "Shared/Cultivation/Title-ThienDuyenHoiTu" || key == "Shared/Cultivation/Title-VanThuChiTon" || key == "Shared/Cultivation/Title-Violet-Lightning" || key == "Shared/Cultivation/TitleLightning1" || key == "Shared/Cultivation/TitleLightning2" || key == "Shared/Cultivation/TitleLightning3") return "DanhHieu/Sprites/" + key.Substring(split + 1);
                 break;
             case "Shared/Cultivation/Equipment":

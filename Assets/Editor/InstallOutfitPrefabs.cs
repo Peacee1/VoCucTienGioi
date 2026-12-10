@@ -14,7 +14,7 @@ public static class InstallOutfitPrefabs
         for (int id = 1; id <= 6; id++)
         {
             string name = CultivationAppearances.OutfitAsset(id);
-            var texture = AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/Resources/Shared/Cultivation/" + name + ".png");
+            var texture = AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/Resources/NgoaiTrang/Sprites/" + name + ".png");
             if (!texture) throw new System.InvalidOperationException("Missing outfit art: " + name);
             var root = new GameObject(name, typeof(RectTransform), typeof(CanvasRenderer), typeof(RawImage));
             var rect = root.GetComponent<RectTransform>();
