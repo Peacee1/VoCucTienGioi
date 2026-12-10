@@ -44,67 +44,62 @@ public sealed class MobileSpiritBeastHall : MonoBehaviour
     private ThietDanFireGraphic thietDan;
     private ThanhLoanFlightGraphic thanhLoan;
     private bool shaking;
-    private SpiritSwordAura orbitPrefab;
-    private readonly RawImage[] orbitImages = new RawImage[4];
-    private readonly GiaoLongSwordPortrait[] orbitPreviews = new GiaoLongSwordPortrait[4];
+    private SpiritSwordAura swordPrefab;
+    private GiaoLongSwordPortrait swordPreview;
+    private RectTransform swordLayer;
+    private readonly RawImage[] swords = new RawImage[4];
 
-
-    private void SelectOrbitSword(SpiritSwordAura prefab, bool dragonFormation)
+    private void SelectSwordFormation(SpiritSwordAura prefab)
     {
-        if (orbitPrefab == prefab) return;
-        orbitPrefab = prefab;
-        Rect area = hero.rectTransform.rect;
-        for (int i=0; i<orbitImages.Length; i++)
+        if (swordPrefab == prefab) return;
+        swordPrefab = prefab;
+        if (swordLayer)
         {
-            if (orbitImages[i])
-            {
-                orbitImages[i].gameObject.SetActive(false);
-                Destroy(orbitImages[i].gameObject);
-            }
-            orbitImages[i] = null;
-            orbitPreviews[i] = null;
-            if (!prefab) continue;
-            var host = new GameObject("Phi kiếm linh thú " + (i+1),typeof(RectTransform),typeof(RawImage));
-            host.transform.SetParent(hero.transform.parent,false);
-            host.transform.SetSiblingIndex(hero.transform.GetSiblingIndex());
-            var image = orbitImages[i] = host.GetComponent<RawImage>();
-            var preview = orbitPreviews[i] = host.AddComponent<GiaoLongSwordPortrait>();
-            preview.Initialize(prefab,area.width/Mathf.Max(1f,area.height),i+1,dragonFormation);
-            image.raycastTarget = false;
-            image.texture = preview.Frame;
-            image.enabled = preview.Frame != null;
+            swordLayer.gameObject.SetActive(false);
+            Destroy(swordLayer.gameObject);
         }
-    }
-
-    private void LaunchDragonSwords()
-    {
-        double now = Time.unscaledTimeAsDouble;
-        foreach (var preview in orbitPreviews)
-            if (preview) preview.LaunchDragonSword(now);
-    }
-
-    private void AnimateOrbitSword()
-    {
-        RectTransform stage = hero.rectTransform;
-        Rect bounds = stage.rect;
-        for (int i=0; i<orbitImages.Length; i++)
+        swordPreview = null;
+        if (!prefab) return;
+        swordLayer = (RectTransform)new GameObject("Phi kiếm sau linh thú", typeof(RectTransform)).transform;
+        swordLayer.SetParent(hero.transform.parent, false);
+        swordLayer.SetSiblingIndex(hero.transform.GetSiblingIndex());
+        swordPreview = swordLayer.gameObject.AddComponent<GiaoLongSwordPortrait>();
+        swordPreview.Initialize(prefab);
+        if (!swordPreview.Frame) return;
+        for (int i = 0; i < swords.Length; i++)
         {
-            var image = orbitImages[i];
-            if (!image || !image.enabled) continue;
-            var preview = orbitPreviews[i];
-            preview.FlyAround(Time.unscaledDeltaTime);
-            var blade = image.rectTransform;
-            blade.position = stage.TransformPoint(bounds.center);
-            blade.sizeDelta = bounds.size * GiaoLongSwordPortrait.HallFrameScale;
-            int stageIndex = stage.GetSiblingIndex();
-            if ((blade.GetSiblingIndex()<stageIndex) != preview.BehindBeast)
-                blade.SetSiblingIndex(stageIndex);
+            var image = new GameObject("Phi kiếm " + (i+1), typeof(RectTransform), typeof(RawImage)).GetComponent<RawImage>();
+            image.rectTransform.SetParent(swordLayer,false);
+            image.rectTransform.pivot = swordPreview.BladePivot;
+            image.texture = swordPreview.Frame;
+            image.raycastTarget = false;
+            swords[i] = image;
+        }
+        PoseSwordFormation();
+    }
+
+    private void PoseSwordFormation()
+    {
+        if (!swordPreview || !swordPreview.Frame) return;
+        RectTransform stage = hero.rectTransform;
+        swordLayer.position = stage.TransformPoint(stage.rect.center);
+        float bladeHeight = stage.rect.height * .42f;
+        float units = bladeHeight / ExpeditionPlayerVisual.SwordHeight;
+        float height = bladeHeight * swordPreview.HeightScale;
+        var size = new Vector2(height * swordPreview.Frame.width / swordPreview.Frame.height, height);
+        float clock = Time.unscaledTime * 2.2f;
+        for (int i = 0; i < swords.Length; i++)
+        {
+            var blade = swords[i].rectTransform;
+            blade.anchoredPosition = units * ExpeditionPlayerVisual.IdleSwordPose(i,clock,out float angle);
+            blade.localRotation = Quaternion.Euler(0,0,angle);
+            blade.sizeDelta = size;
         }
     }
 
     void LateUpdate()
     {
-        AnimateOrbitSword();
+        PoseSwordFormation();
         Vector2 offset = dragon ? dragon.Shake : Vector2.zero;
         if (!shaking && offset == Vector2.zero) return;
         shaking = offset != Vector2.zero;
@@ -240,8 +235,7 @@ public sealed class MobileSpiritBeastHall : MonoBehaviour
     {
         selected = index;
         Species entry = species[index];
-        bool dragonSelected = entry.shardKey == "shardGiaoLong";
-        SelectOrbitSword(entry.swordAuraPrefab, dragonSelected);
+        SelectSwordFormation(entry.swordAuraPrefab);
         title.text = entry.beastName;
         hero.sprite = entry.portrait;
         bool showRig = entry.shardKey == "shardGiaoLong" && giaoLongPrefab;
@@ -250,7 +244,6 @@ public sealed class MobileSpiritBeastHall : MonoBehaviour
             giaoLongRig = Instantiate(giaoLongPrefab, hero.rectTransform, false);
             dragon = giaoLongRig.GetComponent<GiaoLongPortraitRig>();
             dragonWater = GiaoLongWaterGraphic.Attach(giaoLongRig, false);
-            dragonWater.Pressed += LaunchDragonSwords;
         }
         if (giaoLongRig) giaoLongRig.gameObject.SetActive(showRig);
         bool showBird = entry.shardKey == "shardCuuTieuThanhLoan" && thanhLoanPrefab;

@@ -68,13 +68,10 @@ public sealed class GiaoLongWaterGraphic : MaskableGraphic, IPointerClickHandler
         base.OnDisable();
     }
 
-    public event System.Action Pressed;
-
     public void OnPointerClick(PointerEventData e)
     {
         if (e.button != PointerEventData.InputButton.Left || thumbnail) return;
         PlayDisplay();
-        Pressed?.Invoke();
     }
 
     void Update()
