@@ -281,7 +281,8 @@ public sealed class MobileExpeditionControls : MonoBehaviour
     private Vector2 ManualMovement => joystick && joystick.Value.sqrMagnitude >= .0025f
         ? joystick.Value : keyboardMovement;
     internal bool HasManualMovement => ManualMovement.sqrMagnitude >= .0025f;
-    public Vector2 Movement => IsControlled ? Vector2.zero : HasManualMovement ? ManualMovement
+    internal bool WaitingForEntryPosition { get; set; }
+    public Vector2 Movement => WaitingForEntryPosition || IsControlled ? Vector2.zero : HasManualMovement ? ManualMovement
         : AutoEnabled && !EventPreparing ? AutoMovement : Vector2.zero;
     internal void SetControlTime(double remaining)
     {

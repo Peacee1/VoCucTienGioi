@@ -211,7 +211,11 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
         expeditionCamera = Camera.main;
         playerSect = MobileServantArea.CurrentProfile?.sect;
         demonArt = GameResources.Load<Sprite>("Mobile/UI/Expedition/FX/DemonBodyAura");
-        if (controls) controls.AttackRequested += RequestAttack;
+        if (controls)
+        {
+            controls.WaitingForEntryPosition = !string.IsNullOrEmpty(MobileEntry.SessionCookie);
+            controls.AttackRequested += RequestAttack;
+        }
         pixel = Sprite.Create(Texture2D.whiteTexture, new Rect(0, 0, 1, 1), Vector2.one * .5f, 1);
         pkPreference = PlayerPrefs.GetInt(PkPreferenceKey,0) == 1;
         mapQuery = MobileExpeditionMapPicker.MapQuery(gameObject.scene);
@@ -332,8 +336,7 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
             {
                 int ack = state.inputAck;
                 Vector2 confirmed = new(state.selfX, state.selfY);
-                if (!realtime) player.Reconcile(confirmed - current, true);
-                else if (!ControlApplies(state) && ack > lastInputAck && ack <= inputSequence && inputSequence - ack < predictedPositions.Length)
+                if (realtime && !ControlApplies(state) && ack > lastInputAck && ack <= inputSequence && inputSequence - ack < predictedPositions.Length)
                 {
                     int slot = ack % predictedPositions.Length;
                     bool moving = controls && controls.Movement.sqrMagnitude >= ExpeditionPlayerVisual.MovingThresholdSquared;
@@ -452,8 +455,16 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
         double controlledUntil = snapshot.vitals?.controlledUntil ?? 0;
         if (spawned) lastInputAck = inputSequence;
         bool justDied = autoDowned && !wasDowned && !string.IsNullOrEmpty(snapshot.selfId);
-        if ((spawned || justDied || (applyControlPosition && !autoDowned)) && player && player.TryGetGround(out var point))
-            player.Reconcile(new Vector2(snapshot.selfX, snapshot.selfY) - point, spawned || justDied);
+        bool entering = controls && controls.WaitingForEntryPosition && snapshot.spawnAt > 0 && !string.IsNullOrEmpty(snapshot.selfId);
+        if ((entering || spawned || justDied || (applyControlPosition && !autoDowned)) && player && player.TryGetGround(out var point))
+        {
+            player.Reconcile(landing - point, entering || spawned || justDied);
+            if (entering)
+            {
+                lastInputAck = inputSequence;
+                controls.WaitingForEntryPosition = false;
+            }
+        }
         lastControlEnd = controlledUntil;
         if (controls)
         {
