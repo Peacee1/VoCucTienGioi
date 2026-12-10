@@ -193,6 +193,7 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
     private readonly CancellationTokenSource realtimeLifetime = new();
     private readonly Dictionary<int, Beast> realtimeBeasts = new();
     private readonly Vector2[] predictedPositions = new Vector2[64];
+    private readonly int[] predictedPhases = new int[64];
     private bool realtime;
     private int pendingAction = -1, inputSequence, lastInputAck;
     private double nextRealtimeAttempt, nextMinimap;
@@ -289,8 +290,13 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
         {
             Vector2 input = controls ? controls.Movement : Vector2.zero;
             int sequence = ++inputSequence;
+            int slot = sequence % predictedPositions.Length;
+            predictedPhases[slot] = -1;
             if (player && player.TryGetGround(out var point))
-                predictedPositions[sequence % predictedPositions.Length] = point;
+            {
+                predictedPhases[slot] = player.ObserveMovement(input.sqrMagnitude >= ExpeditionPlayerVisual.MovingThresholdSquared);
+                predictedPositions[slot] = point;
+            }
             var message = new RealtimeInput { dx = input.x, dy = input.y, seq = sequence, pkMode = pkPreference, action = pendingAction };
             pendingAction = -1;
             var bytes = Encoding.UTF8.GetBytes(JsonUtility.ToJson(message));
@@ -328,7 +334,15 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
                 Vector2 confirmed = new(state.selfX, state.selfY);
                 if (!realtime) player.Reconcile(confirmed - current, true);
                 else if (!ControlApplies(state) && ack > lastInputAck && ack <= inputSequence && inputSequence - ack < predictedPositions.Length)
-                    player.Reconcile(confirmed - predictedPositions[ack % predictedPositions.Length], false);
+                {
+                    int slot = ack % predictedPositions.Length;
+                    bool moving = controls && controls.Movement.sqrMagnitude >= ExpeditionPlayerVisual.MovingThresholdSquared;
+                    if (predictedPhases[slot] == player.ObserveMovement(moving))
+                    {
+                        Vector2 reference = moving ? predictedPositions[slot] : current;
+                        player.Reconcile(confirmed - reference, false, prediction: true);
+                    }
+                }
                 lastInputAck = Math.Max(lastInputAck, ack);
             }
             realtime = true;

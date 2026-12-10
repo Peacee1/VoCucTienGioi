@@ -20,8 +20,26 @@ public sealed class ExpeditionPlayerVisual : MonoBehaviour
     private Vector2 ground;
     private Vector2 correction;
     private bool downed;
-    internal void Reconcile(Vector2 error, bool snap)
+    internal const float MovingThresholdSquared = .0025f;
+    private bool predictionMoving, predictedCorrection;
+    private int movementPhase;
+    private Vector2 renderOffset;
+
+    internal int ObserveMovement(bool moving)
     {
+        if (moving != predictionMoving)
+        {
+            predictionMoving = moving;
+            movementPhase++;
+            if (predictedCorrection) correction = Vector2.zero;
+        }
+        return movementPhase;
+    }
+
+    internal void Reconcile(Vector2 error, bool snap, bool prediction = false)
+    {
+        predictedCorrection = prediction;
+        if (!prediction) renderOffset = Vector2.zero;
         if (snap)
         {
             ground += error;
@@ -297,11 +315,13 @@ public sealed class ExpeditionPlayerVisual : MonoBehaviour
     {
         if (!actor || !controls || downed) return;
         Vector2 input = controls.Movement;
+        bool moving = input.sqrMagnitude >= MovingThresholdSquared;
+        ObserveMovement(moving);
         Vector2 adjustment = correction * (1f - Mathf.Exp(-12f * Time.deltaTime));
         correction -= adjustment;
         Vector2 beforeMove = ground;
         ground += adjustment;
-        if (input.sqrMagnitude >= .0025f)
+        if (moving)
             ground += ExpeditionTerrain.Unproject(input).normalized * (Mathf.Min(1f, input.magnitude) * moveSpeed * (ridingRay ? 1.45f : ridingGhostBoat ? 1.4f : 1f)
                 * (Time.realtimeSinceStartupAsDouble < DemonSpeedUntil ? 1.3f : 1f)
                 * (Time.realtimeSinceStartupAsDouble < SlowUntil ? .8f : 1f) * Time.deltaTime);
@@ -317,7 +337,12 @@ public sealed class ExpeditionPlayerVisual : MonoBehaviour
         if (controls.EventPreparing && !controls.EventInputLocked)
             ground = controls.PreparationCenter + Vector2.ClampMagnitude(ground - controls.PreparationCenter,
                 MobileExpeditionControls.PreparationRadius);
-        actor.localPosition = ExpeditionTerrain.Project(ground);
+        // Let the simulation settle at the confirmed stop without a visible sub-tick step.
+        if (!moving && predictedCorrection)
+            renderOffset = Vector2.ClampMagnitude(renderOffset - (ground - beforeMove), .42f);
+        else
+            renderOffset *= Mathf.Exp(-8f * Time.deltaTime);
+        actor.localPosition = ExpeditionTerrain.Project(ground + renderOffset);
 
         if (Mathf.Abs(input.x) > .05f) body.flipX = input.x < 0;
         if (ridingGhostBoat) PositionGhostBoatRider(ghostBoat, body, true);
