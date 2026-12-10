@@ -63,7 +63,7 @@ public static class MobileIOSCloudBuild
             "Assets/Resources/Mobile/Courtyard/GrassTuft.png",
             "Assets/Resources/Mobile/Entry/Servant/SectStonePath.png",
             "Assets/Resources/Mobile/UI/Taskbar/Taskbar-Background.png",
-            "Assets/Resources/Mobile/UI/Expedition/FX/Skills/ThaoMocGiaiBinh/SauDayLeoQuat-Selected.png"
+            "Assets/Resources/LichLuyen/Sprites/UI/FX/Skills/ThaoMocGiaiBinh/SauDayLeoQuat-Selected.png"
         };
         foreach (string path in paths)
         {

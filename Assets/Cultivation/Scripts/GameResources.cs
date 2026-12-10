@@ -26,6 +26,33 @@ public static class GameResources
             case "Mobile/Characters/LinhKhe":
                 if (key == "Mobile/Characters/LinhKhe/Generation-notes") return "NhanVat/Data/LinhKhe/" + key.Substring(split + 1);
                 return "NhanVat/Sprites/LinhKhe/" + key.Substring(split + 1);
+            case "Mobile/Expedition/Beasts":
+                return "LichLuyen/Sprites/Beasts/" + key.Substring(split + 1);
+            case "Mobile/Expedition/CrystalMine":
+                return "LichLuyen/Data/CrystalMine/" + key.Substring(split + 1);
+            case "Mobile/Expedition/LongCung":
+                if (key == "Mobile/Expedition/LongCung/Layout") return "LichLuyen/Data/LongCung/" + key.Substring(split + 1);
+                if (typeof(T) == typeof(Shader)) return "LichLuyen/Shaders/LongCung/" + key.Substring(split + 1);
+                if (typeof(T) == typeof(Material)) return "LichLuyen/Materials/LongCung/" + key.Substring(split + 1);
+                return "LichLuyen/Sprites/LongCung/" + key.Substring(split + 1);
+            case "Mobile/Expedition/LongCung/JadeBridge":
+                if (typeof(T) == typeof(GameObject)) return "LichLuyen/Prefabs/LongCung/JadeBridge/" + key.Substring(split + 1);
+                if (typeof(T) == typeof(Shader)) return "LichLuyen/Shaders/LongCung/JadeBridge/" + key.Substring(split + 1);
+                if (typeof(T) == typeof(Material)) return "LichLuyen/Materials/LongCung/JadeBridge/" + key.Substring(split + 1);
+                return "LichLuyen/Sprites/LongCung/JadeBridge/" + key.Substring(split + 1);
+            case "Mobile/Expedition/Map/BeastArt":
+                return "LichLuyen/Sprites/Map/BeastArt/" + key.Substring(split + 1);
+            case "Mobile/Expedition/Map/LacTran":
+                if (typeof(T) == typeof(Shader)) return "LichLuyen/Shaders/Map/LacTran/" + key.Substring(split + 1);
+                return "LichLuyen/Sprites/Map/LacTran/" + key.Substring(split + 1);
+            case "Mobile/Expedition/Map/Props":
+                return "LichLuyen/Sprites/Map/Props/" + key.Substring(split + 1);
+            case "Mobile/Expedition/Map/Shaders":
+                return "LichLuyen/Shaders/Map/" + key.Substring(split + 1);
+            case "Mobile/Expedition/Map/Terrain":
+                return "LichLuyen/Sprites/Map/Terrain/" + key.Substring(split + 1);
+            case "Mobile/Expedition/Map/Textures":
+                return "LichLuyen/Sprites/Map/Textures/" + key.Substring(split + 1);
             case "Mobile/Expedition/Mounts":
                 if (typeof(T) == typeof(Shader)) return "ToaKy/Shaders/LichLuyen/" + key.Substring(split + 1);
                 if (typeof(T) == typeof(Material)) return "ToaKy/Materials/LichLuyen/" + key.Substring(split + 1);
@@ -37,6 +64,7 @@ public static class GameResources
                 return "CaiDat/Data/" + key.Substring(split + 1);
             case "Mobile/UI":
                 if (key == "Mobile/UI/Skills") return "KyNang/Data/" + key.Substring(split + 1);
+                if (key == "Mobile/UI/ExpeditionMapPanoramas") return "LichLuyen/Sprites/UI/" + key.Substring(split + 1);
                 break;
             case "Mobile/UI/Arena":
                 return "DauTruong/Sprites/" + key.Substring(split + 1);
@@ -59,6 +87,22 @@ public static class GameResources
                 return "CuongHoa/Sprites/" + key.Substring(split + 1);
             case "Mobile/UI/Equipment":
                 return "TrangBi/Prefabs/" + key.Substring(split + 1);
+            case "Mobile/UI/Expedition":
+                return "LichLuyen/Sprites/UI/" + key.Substring(split + 1);
+            case "Mobile/UI/Expedition/FX":
+                if (typeof(T) == typeof(Shader)) return "LichLuyen/Shaders/UI/FX/" + key.Substring(split + 1);
+                if (typeof(T) == typeof(GameObject)) return "LichLuyen/Prefabs/UI/FX/" + key.Substring(split + 1);
+                return "LichLuyen/Sprites/UI/FX/" + key.Substring(split + 1);
+            case "Mobile/UI/Expedition/FX/Audio":
+                return "LichLuyen/Audio/UI/FX/" + key.Substring(split + 1);
+            case "Mobile/UI/Expedition/FX/DanKhe":
+                return "LichLuyen/Sprites/UI/FX/DanKhe/" + key.Substring(split + 1);
+            case "Mobile/UI/Expedition/FX/Skills/HuyetThuTranAp":
+                return "LichLuyen/Sprites/UI/FX/Skills/HuyetThuTranAp/" + key.Substring(split + 1);
+            case "Mobile/UI/Expedition/FX/Skills/ThanhDiemHoThe":
+                return "LichLuyen/Sprites/UI/FX/Skills/ThanhDiemHoThe/" + key.Substring(split + 1);
+            case "Mobile/UI/Expedition/FX/Skills/ThaoMocGiaiBinh":
+                return "LichLuyen/Sprites/UI/FX/Skills/ThaoMocGiaiBinh/" + key.Substring(split + 1);
             case "Mobile/UI/Inventory":
                 if (typeof(T) == typeof(Shader)) return "TuiDo/Shaders/" + key.Substring(split + 1);
                 if (key == "Mobile/UI/Inventory/EquipmentIconBounds") return "TuiDo/Data/" + key.Substring(split + 1);

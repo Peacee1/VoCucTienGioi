@@ -8,7 +8,7 @@ const string path="Assets/Scenes/Mobile/TramChauLongCung.unity";
 var scene=EditorSceneManager.OpenScene(path,OpenSceneMode.Additive);
 try{
 var terrain=scene.GetRootGameObjects().Select(o=>o.GetComponent<LongCungTerrain>()).Single(t=>t);
-var coral=AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Resources/Mobile/Expedition/LongCung/Coral.png");
+var coral=AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Resources/LichLuyen/Sprites/LongCung/Coral.png");
 var reefs=terrain.GetComponentsInChildren<SpriteRenderer>().Where(r=>r.sprite==coral).ToArray();
 if(!coral||reefs.Length==0)throw new System.Exception("Coral missing");
 var deck=terrain.GetComponentsInChildren<Transform>().Single(t=>PrefabUtility.IsAnyPrefabInstanceRoot(t.gameObject)&&t.name=="JadeBridge");
