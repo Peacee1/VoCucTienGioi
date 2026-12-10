@@ -52,7 +52,7 @@ static class MobileCharacterHudInstaller
 
   var face=Rect(portrait,"HUD Avatar",0,0,232,232);face.gameObject.AddComponent<RawImage>().raycastTarget=false;
 
-  var frame=Rect(panel,"HUD Frame",0,0,1000,343);frame.gameObject.AddComponent<RawImage>().texture=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/Resources/Mobile/Entry/CharacterHUD-Frame.png");
+  var frame=Rect(panel,"HUD Frame",0,0,1000,343);frame.gameObject.AddComponent<RawImage>().texture=AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/Resources/DangNhap/Sprites/CharacterHUD-Frame.png");
 
   Label(panel,"Combat Power Value","0",330,48,550,65,54,true);
 

@@ -35,6 +35,11 @@ public static class GameResources
                 return "DongPhu/Shaders/" + key.Substring(split + 1);
             case "Mobile/Courtyard/GrassMeshes":
                 return "DongPhu/Meshes/GrassMeshes/" + key.Substring(split + 1);
+            case "Mobile/Entry":
+                if (typeof(T) == typeof(Shader)) return "DangNhap/Shaders/" + key.Substring(split + 1);
+                return "DangNhap/Sprites/" + key.Substring(split + 1);
+            case "Mobile/Entry/Servant":
+                return "DangNhap/Sprites/Servant/" + key.Substring(split + 1);
             case "Mobile/Expedition/Beasts":
                 return "LichLuyen/Sprites/Beasts/" + key.Substring(split + 1);
             case "Mobile/Expedition/CrystalMine":

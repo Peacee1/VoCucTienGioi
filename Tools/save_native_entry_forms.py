@@ -40,7 +40,7 @@ text(rd,reg[24954114],'Đã có tài khoản? Đăng nhập');text(rd,reg[108652
 rename(rd,reg[1522006312],'Button-Register')
 # Swap existing native Image references to the registered panel/button sprites.
 for old,new in [('Panel-Login','Panel-Register'),('Button-Login','Button-Register')]:
- meta=(root/('Assets/Resources/Mobile/Entry/'+new+'.png.meta')).read_text();guid=re.search(r'^guid: (\w+)',meta,re.M)[1];spriteid=re.search(r'      internalID: (-?\d+)',meta)[1]
+ meta=(root/('Assets/Resources/DangNhap/Sprites/'+new+'.png.meta')).read_text();guid=re.search(r'^guid: (\w+)',meta,re.M)[1];spriteid=re.search(r'      internalID: (-?\d+)',meta)[1]
  oldgo=1103656366 if old=='Panel-Login' else 1522006312
  for cid in [int(i) for i in re.findall(r'component: \{fileID: (\d+)\}',rd[reg[oldgo]])]:
   if 'UnityEngine.UI.Image' in rd[cid]:rd[cid]=field(rd[cid],'m_Sprite',f'{{fileID: {spriteid}, guid: {guid}, type: 3}}')

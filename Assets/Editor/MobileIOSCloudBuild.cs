@@ -61,7 +61,7 @@ public static class MobileIOSCloudBuild
     {
         string[] paths = {
             "Assets/Resources/DongPhu/Sprites/GrassTuft.png",
-            "Assets/Resources/Mobile/Entry/Servant/SectStonePath.png",
+            "Assets/Resources/DangNhap/Sprites/Servant/SectStonePath.png",
             "Assets/Resources/GiaoDien/Sprites/Taskbar/Taskbar-Background.png",
             "Assets/Resources/LichLuyen/Sprites/UI/FX/Skills/ThaoMocGiaiBinh/SauDayLeoQuat-Selected.png"
         };

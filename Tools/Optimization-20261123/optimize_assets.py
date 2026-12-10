@@ -118,7 +118,7 @@ def prepare(project):
                          'referenceFiles':[rel(p,project) for p in refmap.get(oldg,[])]})
 
     # Known obsolete video has no code/string consumer nor serialized reference.
-    video=assets/'Resources/Mobile/Entry/Background-PingPong-4K.mp4'
+    video=assets/'Resources/DangNhap/Sprites/Background-PingPong-4K.mp4'
     if video.is_file():
         key=video.stem;vg=guid(video)
         stringrefs=[p for p,t in sources.items() if p.suffix!='.meta' and key in t]
