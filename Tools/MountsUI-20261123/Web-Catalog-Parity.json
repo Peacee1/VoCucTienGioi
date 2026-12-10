@@ -1,0 +1,136 @@
+[
+  {
+    "id": 0,
+    "name": "Tứ Đại Thần Thú",
+    "members": [
+      {
+        "image": "ThanhLong",
+        "name": "Thanh Long",
+        "description": "Mỗi sao tăng 5% ATK gốc.",
+        "baseStat": "ATK"
+      },
+      {
+        "image": "BachHo",
+        "name": "Bạch Hổ",
+        "description": "Mỗi sao tăng 5% HP gốc.",
+        "baseStat": "HP"
+      },
+      {
+        "image": "ChuTuoc",
+        "name": "Chu Tước",
+        "description": "Mỗi sao tăng 5% ATK gốc.",
+        "baseStat": "ATK"
+      },
+      {
+        "image": "HuyenVu",
+        "name": "Huyền Vũ",
+        "description": "Mỗi sao tăng 5% HP gốc.",
+        "baseStat": "HP"
+      }
+    ]
+  },
+  {
+    "id": 1,
+    "name": "Linh Thú Dị Giới",
+    "members": [
+      {
+        "image": "NgocKyLan",
+        "name": "Ngọc Kỳ Lân",
+        "description": "+3% ATK gốc và +3% HP gốc mỗi sao"
+      },
+      {
+        "image": "CuuViHo",
+        "name": "Cửu Vĩ Hồ",
+        "description": "+3% HP gốc và +2% kháng sát thương mỗi sao"
+      },
+      {
+        "image": "LoiUng",
+        "name": "Lôi Ưng",
+        "description": "+2% ATK gốc và +2% tốc độ đánh mỗi sao"
+      },
+      {
+        "image": "HuyetGiao-v4",
+        "name": "Huyết Giao",
+        "description": "+3% ATK gốc và +3% sát thương đại chiêu mỗi sao"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Tứ Linh Hư Không",
+    "members": [
+      {
+        "image": "HuKhongKinh",
+        "name": "Hư Không Kình",
+        "description": "+4% HP gốc và +2% lá chắn đầu trận mỗi sao"
+      },
+      {
+        "image": "HuyenGiapHat",
+        "name": "Huyền Giáp Hạt",
+        "description": "+2% ATK gốc và giảm 2% sát thương nhận từ đại chiêu mỗi sao"
+      },
+      {
+        "image": "BachNguyetLoc",
+        "name": "Bạch Nguyệt Lộc",
+        "description": "+3% HP gốc và hồi 1% HP tối đa mỗi 10 giây trong Đại Chiến mỗi sao"
+      },
+      {
+        "image": "LuuSaSu",
+        "name": "Lưu Sa Sư",
+        "description": "+3% ATK gốc và +2% sát thương đánh thường mỗi sao"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Tứ Linh Cổ Mộc",
+    "members": [
+      {
+        "image": "ThanhNhamTuong",
+        "name": "Thanh Nham Tượng",
+        "description": "Mỗi sao tăng 4% HP gốc. Khi dưới 30% HP, nhận lá chắn bằng 2% HP tối đa mỗi sao, một lần mỗi trận."
+      },
+      {
+        "image": "HuyenQuangDiep",
+        "name": "Huyễn Quang Điệp",
+        "description": "Mỗi sao tăng 2% tốc độ đánh và 2% sát thương lan của đại chiêu."
+      },
+      {
+        "image": "XichNhaTru",
+        "name": "Xích Nha Trư",
+        "description": "Mỗi sao tăng 3% ATK gốc và 2% sát thương đánh thường lên mục tiêu còn trên 50% HP."
+      },
+      {
+        "image": "LamDamThiem",
+        "name": "Lam Đàm Thiềm",
+        "description": "Mỗi sao tăng 3% HP gốc và hồi 1% HP tối đa sau khi tung đại chiêu trong Đại Chiến."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Tứ Linh Tinh Hải",
+    "members": [
+      {
+        "image": "NguyetGiacLoc",
+        "name": "Nguyệt Giác Lộc",
+        "description": "Mỗi sao tăng 3% HP gốc và 2% hiệu quả hồi máu."
+      },
+      {
+        "image": "TinhViHo",
+        "name": "Tinh Vĩ Hồ",
+        "description": "Mỗi sao tăng 3% ATK gốc và 1% tốc độ đánh."
+      },
+      {
+        "image": "ThienHaDieu",
+        "name": "Thiên Hà Diêu",
+        "description": "Mỗi sao tăng 2% HP gốc và 2% sát thương lan của đại chiêu."
+      },
+      {
+        "image": "ThucNhatLang",
+        "name": "Thực Nhật Lang",
+        "description": "Mỗi sao tăng 3% ATK gốc và 2% sát thương đánh thường lên mục tiêu còn dưới 30% máu."
+      }
+    ]
+  }
+]

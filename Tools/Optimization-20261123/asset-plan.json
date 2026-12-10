@@ -1,0 +1,3685 @@
+{
+  "schemaVersion": 1,
+  "project": "C:\\Users\\Admin\\Ghep doi tik tok",
+  "archives": [
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-boots-1.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-1.png",
+      "oldGuid": "41f80b6bdc7ab384c9af915e754abcda",
+      "canonicalGuid": "28619e8e384b49bfbf8d9d9e0e6d1118",
+      "sha256": "37b8477d1b36150e9f5935856b57e72a90bad7a3f1e85395d1c17c94d7d92463",
+      "bytes": 854140,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-boots-10.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-10.png",
+      "oldGuid": "f386bafef21061d4f85b907acd65a115",
+      "canonicalGuid": "321da7e78ace42278935a3e79e00acff",
+      "sha256": "f3ccc5a0da8e4ae1a45f841b0991f261236ce36ccf49f7ad272434f4cc478d7d",
+      "bytes": 1152071,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-boots-2.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-2.png",
+      "oldGuid": "c38823804b4234c41af5876489e74a6a",
+      "canonicalGuid": "42bd4e3f879f4a258a1271a7b8dc550f",
+      "sha256": "ba4b87994760d5613ddcd0579d7d18846da40caf52ffad10fd906d547a82c36b",
+      "bytes": 808378,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-boots-3.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-3.png",
+      "oldGuid": "c627a1fc488d15c47a3522ab359df9ac",
+      "canonicalGuid": "8343e4f6993f4471b6ce83398cd17d83",
+      "sha256": "e408dc1195c7c983f8c64418699c6cbd9a368813739c4956b9fd16eefde48081",
+      "bytes": 1124959,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-boots-4.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-4.png",
+      "oldGuid": "4d6e2b0344850d04cbb7e02fc7e36de5",
+      "canonicalGuid": "670f22983f2c4a2b8646bd7864aaa15f",
+      "sha256": "61c975e800d5cb11638b18b7146f321ee5ce8bbd5879b714b8cea808044968f3",
+      "bytes": 992295,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-boots-5.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-5.png",
+      "oldGuid": "16d4dcccad414ec439440650ed47611b",
+      "canonicalGuid": "0ec3c2696a9e43e4a42e84c08bca510f",
+      "sha256": "b04c0d4fcb166355dc97da4f7b0fb314a6cd7fbd060fec993963608475281da9",
+      "bytes": 984915,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-boots-6.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-6.png",
+      "oldGuid": "5ae77af9d6fbc584f89bdc98a151f7fe",
+      "canonicalGuid": "74273879e55640249cb0ff85299343a2",
+      "sha256": "f3f71adc0356f7973806d800e77fb81f8e3ec0d3b14cf01d4a7cf27356759286",
+      "bytes": 1275671,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-boots-7.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-7.png",
+      "oldGuid": "a0bbd4725314a564498d3ba211e13d5e",
+      "canonicalGuid": "beeb97271d2143c79d88214c77bdec42",
+      "sha256": "a4d5a431ef84b4c050dc995bf9f86418943ab612a8cfce8f71dce64384bfc55b",
+      "bytes": 1223520,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-boots-8.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-8.png",
+      "oldGuid": "e9becd58e2a1f2b42be6a9e56394aadf",
+      "canonicalGuid": "636ce51929394e228933881fdc4aaed1",
+      "sha256": "236a0b6638d42a7850615462a5ceb8e61027ce9ace0c593e55dc892d2008da64",
+      "bytes": 1326086,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-boots-9.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-9.png",
+      "oldGuid": "59b8760e28202344483240e35c6e5e85",
+      "canonicalGuid": "ab4fcaa779df4f8f810ebd8b970024cb",
+      "sha256": "59e8421149223d59ba913cf59bed9fdad06c4a9fc487770c4935f1847247573d",
+      "bytes": 1208880,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-chest-1.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-1.png",
+      "oldGuid": "d80da0926317cb24aa42abe5f4763b73",
+      "canonicalGuid": "72c46716f3a743bb859599341f218ab3",
+      "sha256": "64a493d3133acf4ea85f3f72b6d477e8240e3224778411a1105b012227e4bdf6",
+      "bytes": 996843,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-chest-10.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-10.png",
+      "oldGuid": "6fa2993ab12f09d438af74a647f5350e",
+      "canonicalGuid": "048b082b55a943c48636ecd49de160f7",
+      "sha256": "ff45da471c31e6bf0c4517e9e258be8a96cda258db52dd51c20c6bd1dbf3e699",
+      "bytes": 1191384,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-chest-2.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-2.png",
+      "oldGuid": "9f2a6455b5acc7c429243944dcc31bb8",
+      "canonicalGuid": "eea9f3152b6d426599a637c4c93412fb",
+      "sha256": "8755057c18e5320e92ffc2fa69871000066ad696bd14bffa42794d03e62f77d2",
+      "bytes": 872150,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-chest-3.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-3.png",
+      "oldGuid": "458efab9bbfce5e4e9def3d6edbdc415",
+      "canonicalGuid": "d51c890a539142c1be87d2a9243ef32d",
+      "sha256": "aa111e4c14aea5875288c2223ad8c8954e0bd80cb62c26a4a67b864e65534811",
+      "bytes": 1298741,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-chest-4.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-4.png",
+      "oldGuid": "845eacbdd71147942a2e4b94d67b19e8",
+      "canonicalGuid": "c05f3fc181a44559b3fb1c251feb90b6",
+      "sha256": "5fb7b0802b8eada70c2d92cdf147d559ce4d10a004debe139304dbded04968cc",
+      "bytes": 1077025,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-chest-5.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-5.png",
+      "oldGuid": "aa09cfc073ca96746935705fe540189e",
+      "canonicalGuid": "451ccb1534f34eaeb8fad649ec35382f",
+      "sha256": "fe26e03a9a65f849fa519351db772376cbfd4974410c06d925130abec4accc33",
+      "bytes": 1172978,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-chest-6.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-6.png",
+      "oldGuid": "176457173f4c4534886c2b308dac24c8",
+      "canonicalGuid": "8c985c2b5b37466eaa90fd0d865277b0",
+      "sha256": "7f9d27866f80b21c9a48c124310982e2564b7627f6f04188ed2fdcbea4978e31",
+      "bytes": 1058091,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-chest-7.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-7.png",
+      "oldGuid": "b28d62673351d3a49bb7865fe5c24f0c",
+      "canonicalGuid": "c1b8b23724e44a2eb23c33dccefea6dc",
+      "sha256": "069b46dc806345af02a4d72ad5a4e25a06f8d21265054986be4140a2d2a6ef2c",
+      "bytes": 940164,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-chest-8.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-8.png",
+      "oldGuid": "8f556e3c4a491b043b441ea9e532b9f1",
+      "canonicalGuid": "39f0420906c340d18a6537cdeb1155bf",
+      "sha256": "68282c18fb650ceed7df96aa49be20e77ccd074abd2ff04b888193d458cd04f2",
+      "bytes": 1466606,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-chest-9.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-9.png",
+      "oldGuid": "cb1c42fdea526c948be4ae24cce17276",
+      "canonicalGuid": "f5d8ff7f473c45a78590b9efdb578514",
+      "sha256": "a8f92e9ba1611c8d02f442800b201e9086034e39d9b6d23a040293922dd2befc",
+      "bytes": 1173856,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-gloves-1.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-1.png",
+      "oldGuid": "9cdf42dae0095204984ca936cc684675",
+      "canonicalGuid": "7fbbaaa84a6844ee976ba35f9496d7c9",
+      "sha256": "7c1a30b8a41d4c8563d1caa9bb5e3668a6d8273390663d4e1b5b90c5414278de",
+      "bytes": 1024740,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-gloves-10.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-10.png",
+      "oldGuid": "97fc8b1a9ddb3e947ac145ff617cb1a4",
+      "canonicalGuid": "3303d0c286cb418b9aac8f0b2037c6c9",
+      "sha256": "c033d9bea70e5951f461bedffde9983f8377e87720c5d2e235dbb29c51af1e47",
+      "bytes": 1318648,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-gloves-2.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-2.png",
+      "oldGuid": "0917b4e678ad3e24ca5c61257d64ede7",
+      "canonicalGuid": "2d7c8a2fefe04340b3fce6d48f9dfe9b",
+      "sha256": "c36d833f08f69423f46ad9af146e48595640724f8128f1ed7c0189b4a07a83bc",
+      "bytes": 1015955,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-gloves-3.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-3.png",
+      "oldGuid": "1328a4599e297f8498d7ff1c9f1bc8f1",
+      "canonicalGuid": "e3cec1e37f62489b9f8f39a6f0ad6402",
+      "sha256": "7e9650da56b8392716ab2f99d1024d5fef62982d287877b8109dc9fd8a44bbe8",
+      "bytes": 1212436,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-gloves-4.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-4.png",
+      "oldGuid": "60039a073bcef9b49828679fa9b2b5d2",
+      "canonicalGuid": "15c40b177320431b808599198768e62a",
+      "sha256": "d0bdcec922d32be69431089b3a8fe8a2e934f3eccd349249b20109fc5cf6a56e",
+      "bytes": 1340217,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-gloves-5.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-5.png",
+      "oldGuid": "c2c382538b7470d4fa368d96dae363d4",
+      "canonicalGuid": "9ed4fc1af5544360ae52e2d45f6beec7",
+      "sha256": "d0af7c389659a7d95277a1605742ce330354d9cca7ebd001a81930a44fd8afba",
+      "bytes": 1170899,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-gloves-6.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-6.png",
+      "oldGuid": "7726a53da3160de4385565311efc60bb",
+      "canonicalGuid": "081b1836c1e147918511f890e0a6ef2d",
+      "sha256": "ac909f021fec5357d3aba1685521c603a71e16f74d04cc358ea0a87971fdd207",
+      "bytes": 1379002,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-gloves-7.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-7.png",
+      "oldGuid": "a31aa7f173d9d9e488565970750821e7",
+      "canonicalGuid": "63de00e0de1c4ee291563f7afb3447c3",
+      "sha256": "82daea88384cb371d2117ac9e23d47351de81b652774f0070bf7c4e243723d8f",
+      "bytes": 1275128,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-gloves-8.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-8.png",
+      "oldGuid": "d104683f5c4d78f4d9c02699c1fdd910",
+      "canonicalGuid": "2b68fe60890f4a938cc07ef02bcc3b8d",
+      "sha256": "3c18d7da99e62431c5ee21b865ece585d90cbffe441c91f50026a4ddc4b3f1f9",
+      "bytes": 1272165,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-gloves-9.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-9.png",
+      "oldGuid": "bb390fb46b8804f479ece6143e34989a",
+      "canonicalGuid": "25cb32bec16f43e3938f477660e50afa",
+      "sha256": "3686c8233f4c3f26ed389ef9dabcf9bb366e4d874ab0dc41bd35b7f7126fc8ff",
+      "bytes": 1584395,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-helmet-1.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-1.png",
+      "oldGuid": "c617be083d45923449b4df8ac5e86b67",
+      "canonicalGuid": "805926d5a702407a95742b1c87c85db7",
+      "sha256": "dfadf032cd3a3358b58847a16995e3b345e2e5ecd1be74468511f12c611b4273",
+      "bytes": 793680,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-helmet-10.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-10.png",
+      "oldGuid": "74b048d27251dce4ca4d076e961943a9",
+      "canonicalGuid": "7591a10c99eb4454a757b74c5e9e12ee",
+      "sha256": "26855e6d0c7d16152ca0498ae171ea734b9812aef9bc7309be8fa61eadde330e",
+      "bytes": 1025488,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-helmet-2.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-2.png",
+      "oldGuid": "547a797cb00b9194eb758dc2536b23ae",
+      "canonicalGuid": "0aa94a0f5af04c0da3716781d03dac2d",
+      "sha256": "f874a85247aaa0cc5ebdb6d896f475742ab96eb65cd088e898852dbeb1ff2b9d",
+      "bytes": 754760,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-helmet-3.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-3.png",
+      "oldGuid": "a22f1dcbeff12184984660f5494194bf",
+      "canonicalGuid": "abdd4254005d46e9a4d2980bc49bb45a",
+      "sha256": "f237b6b3dbe7d44f73a6202944409a5a9f685d1f44bedb0023d12b05cf971186",
+      "bytes": 948521,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-helmet-4.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-4.png",
+      "oldGuid": "6d35d93b3d4c24c4b84f17d60d68d857",
+      "canonicalGuid": "966ea1528d7043eeb8d9cdbc59886209",
+      "sha256": "76d9cfd0907069e32f08dbf75587998207aef15670e6b25c62f7b4bd350fdb8f",
+      "bytes": 1071900,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-helmet-5.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-5.png",
+      "oldGuid": "54c5d3fb51865494dac4380be630ffa0",
+      "canonicalGuid": "74bcf1c53426412f9b7e97d99558b245",
+      "sha256": "c5a2cc12662deb0b2af2c8d617406bcf706fdf2963b6622ba7a71629bd4285c7",
+      "bytes": 885822,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-helmet-6.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-6.png",
+      "oldGuid": "eccc3862071b55849bb1d0de4934311a",
+      "canonicalGuid": "4900f1c9f37b443f8a59ebd6c590dc1d",
+      "sha256": "a3b635603385381025aff23480e7d9edb0952bbaf6360a518235c1bc362755c0",
+      "bytes": 994018,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-helmet-7.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-7.png",
+      "oldGuid": "47d4d3c1f6dcd5a43acc34a81465075d",
+      "canonicalGuid": "b4a81aad52b74c07aaba06c6e46db609",
+      "sha256": "9f0f4ec53e4a520e2610b8e146981e902cf4d5f5b1edbc085e27781d45ada8d9",
+      "bytes": 1041125,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-helmet-8.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-8.png",
+      "oldGuid": "cbd444414043be54b8c4fb593cb78a07",
+      "canonicalGuid": "169b1e4ec55f4470a3348ff7f0e697fe",
+      "sha256": "57b6b2b08b612db9c11e1088768308be9ebd02297b7d1e5771e28707e7baa373",
+      "bytes": 1100696,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-helmet-9.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-9.png",
+      "oldGuid": "40a8aad91f83b8447846fef147bb6480",
+      "canonicalGuid": "ab3c0e01b5404483a0e09332452f14d7",
+      "sha256": "529dcdc9e51efb46340017dea9768ba169f5d8c3a523a8e620a3f3236a8b819b",
+      "bytes": 1232081,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-legs-1.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-1.png",
+      "oldGuid": "e91e54183262ba6459d3a813edae334b",
+      "canonicalGuid": "04e1d99557b74ee589ea3911b45b45af",
+      "sha256": "8fd06ad99772a16cf8dc1e109802e41c9ec324443078ec70ebf4410a829536c7",
+      "bytes": 762475,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-legs-10.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-10.png",
+      "oldGuid": "5c8f70870b5ddb749910b9097ca34e5e",
+      "canonicalGuid": "fb9b0e50a2224e1bbd10271fe22a1b32",
+      "sha256": "01b5bb6a695f08976dddc15614d0c614df35addb4da2492c7503f9a2e41efd97",
+      "bytes": 1055901,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-legs-2.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-2.png",
+      "oldGuid": "732d4969728539d4cb12f0dfbf412e01",
+      "canonicalGuid": "e2ba3ca11e4d436c8c954f2f423d14b3",
+      "sha256": "75f23a1e0a8f8ff1bafacaee529ba7970d02e6036b928743ef0b40ff788d92bb",
+      "bytes": 803896,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-legs-3.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-3.png",
+      "oldGuid": "a7710ff441048ed48bd5aeeba0f405a8",
+      "canonicalGuid": "394c9ba71fee499fa291bcd40d5664fd",
+      "sha256": "cf34203967f5d8000b5a83df5ec4423bdf7e3b056e45dd5fc416354c13a14415",
+      "bytes": 829993,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-legs-4.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-4.png",
+      "oldGuid": "61eba92373c566046a18049f9e0a8d47",
+      "canonicalGuid": "36f771222c8942e2ac09cf18998cf028",
+      "sha256": "cc2bb2e2ea10914a2a790c51f152c8d44f38cf2d09ef1b2bfdc60397eca766d9",
+      "bytes": 1039344,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-legs-5.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-5.png",
+      "oldGuid": "81bff2af5844dac4eae0e1b786d38054",
+      "canonicalGuid": "6aff8d5f15ac422eb9a0132405756006",
+      "sha256": "4cd86f41f1c287c6234d6f7483fc5e05faa0560614afdf3f891790a712b3295d",
+      "bytes": 952877,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-legs-6.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-6.png",
+      "oldGuid": "254f5103c846f2f4dbf2f850021eb7de",
+      "canonicalGuid": "3e4d513ef1bb4c6a854d8c846fa0ea0e",
+      "sha256": "b1a08469899922cb9850ab87a5392e136166b747f614a27e155adf9687940b53",
+      "bytes": 1009050,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-legs-7.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-7.png",
+      "oldGuid": "c40c066a17086d04281176f1f338d294",
+      "canonicalGuid": "e56543bdd51541cfb2015d3497fcf279",
+      "sha256": "90765d4356e6acc14d43293d4d5ddd57a09e31125875cf902dfe8ed4220f4c40",
+      "bytes": 891123,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-legs-8.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-8.png",
+      "oldGuid": "fd24f6c046ec8c1419be0fb7901756c6",
+      "canonicalGuid": "03cba6c1cf2e475d8941697506993259",
+      "sha256": "aabee1a6b063e16021b8f24a9f128473a9b65547c2006ad7753e4329095d2af9",
+      "bytes": 970784,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-female-legs-9.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-9.png",
+      "oldGuid": "4ee35b5785bb4cb4d989799f516f49ab",
+      "canonicalGuid": "54d8ea133e6e4b829c7fcdbd5547fe5a",
+      "sha256": "7c405e85d064405b842221ae088992bb669ce0c44f2704c606938d81103c2954",
+      "bytes": 1152026,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-boots-1.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-1.png",
+      "oldGuid": "c0cdeda4c9e02f7439755cbca36233f2",
+      "canonicalGuid": "aedb845226964aa7a6ead72e9a09caaf",
+      "sha256": "abd8ebaf8d3d72e1c2aef2cfa73da2d3b5e7f042068be54bc62da75df110bb08",
+      "bytes": 987680,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-boots-10.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-10.png",
+      "oldGuid": "8e9392357ca096a49a74d401e23f2f5d",
+      "canonicalGuid": "b99c93cd314d433f8e29f6aa19381177",
+      "sha256": "66c6cd294f2d84ef21ddb4947ccbd893afd5e830725a744cc6ef815827b1b346",
+      "bytes": 1251206,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-boots-2.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-2.png",
+      "oldGuid": "82f8f9be61f30b74386510c20322ddef",
+      "canonicalGuid": "989dd99e105840cd90a3e9ea894dae93",
+      "sha256": "54c81486c6cf559bab7a99639a299d88da74eeb8864d2727c5d6af66d0a4bd40",
+      "bytes": 875475,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-boots-3.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-3.png",
+      "oldGuid": "a01aa20575268e94d979d94c25c08ab5",
+      "canonicalGuid": "1c1b2e32229c407984b20c68ce0b27c9",
+      "sha256": "285677300887c71cdfa8c98c7fe5f8fecb8989fd7c64d02466e308188e879a3a",
+      "bytes": 1176008,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-boots-4.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-4.png",
+      "oldGuid": "9d060a1c7e13d994c89b4e3fafdf48db",
+      "canonicalGuid": "410b70f13a234ed1a9cd6e8840743b52",
+      "sha256": "a95e807b8390eb10a152ef3ff825b8214464548744f0834ee70712cf7261ae39",
+      "bytes": 1027200,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-boots-5.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-5.png",
+      "oldGuid": "258f8143758aa4c409cea93fd400510a",
+      "canonicalGuid": "ba5710c52ba24ff792d766a60a5e7c32",
+      "sha256": "4a05ca67e7457bb3db252a7eb23c08802416d06df118969abce1fcf55dbaa193",
+      "bytes": 1228391,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-boots-6.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-6.png",
+      "oldGuid": "dc326ecf8ab2cfb47bfaeb451d1c2d15",
+      "canonicalGuid": "e21cce0f64874b7bbd74ed75c0cd6a8e",
+      "sha256": "2bd6e1530ebc8d8b28124f869de87c60e5f95f1386d8a0210daffa5f58c5527c",
+      "bytes": 1332532,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-boots-7.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-7.png",
+      "oldGuid": "27e0b061b6bb4754392c7440e0df513c",
+      "canonicalGuid": "2fc66ce28f2948459d20d99aefb940d5",
+      "sha256": "6b2475b252e3bb40c1889895ecc53a2f80cac020ceef5d44636b84fa706b9c6d",
+      "bytes": 1243529,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-boots-8.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-8.png",
+      "oldGuid": "e2a7f27640ae8d64e889ad246b9604cc",
+      "canonicalGuid": "f46b057363fe493bbb129098a8b70ee5",
+      "sha256": "351b5edf676f11fffd64395588ee5a73bd62c939d7cb8e15d9a6ade1371f8da8",
+      "bytes": 1219668,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-boots-9.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-9.png",
+      "oldGuid": "2e04eecad1330224dab2f7b645d120f8",
+      "canonicalGuid": "2f9e560da3494b1f822c890fb10cd1c7",
+      "sha256": "91d2c8da947e507cdc7aab9d6328113465bf4c98c6c8edcb3a7f06ec23f9c394",
+      "bytes": 1299791,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-chest-1.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-1.png",
+      "oldGuid": "6a687c749d788f842beb5865096e3687",
+      "canonicalGuid": "1e7fcebdfe314cb69f92bf466783856b",
+      "sha256": "cc750299d7bc2bdd2dac2475bd750acc75eb80a44b28e0b31e78506f5d7c7ec6",
+      "bytes": 1034982,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-chest-10.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-10.png",
+      "oldGuid": "d111b0ba929fe784eaaa0106baa9d9b8",
+      "canonicalGuid": "c32e989d7d09440bac5bee9defbfcc31",
+      "sha256": "54323b61184acb2a25f7ca5b960c78c32ba36859a6eeb6f9c400310ed7312f15",
+      "bytes": 1289262,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-chest-2.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-2.png",
+      "oldGuid": "e85a18fc076d8e342a50e8978c00b963",
+      "canonicalGuid": "2dea8d2a16364646966f5817dbf03505",
+      "sha256": "a2281da731075e89cea1b9be1481500a84b41b45ae60ae6fb109629655ce4a77",
+      "bytes": 1015079,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-chest-3.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-3.png",
+      "oldGuid": "7e78e98dd89964749ac3e05505ba2317",
+      "canonicalGuid": "ee9bc2baa64643c78c1cf9775d5892cc",
+      "sha256": "a8b5f7cbddfc13979e3145d900debf224c94b9456cfc6542257615a52a9aea8f",
+      "bytes": 1092410,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-chest-4.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-4.png",
+      "oldGuid": "d4f10c159c911d349858033ef277d8d3",
+      "canonicalGuid": "1fb41ecaa79244f5a0e3dd37ca71eedf",
+      "sha256": "f8f21dae35a2b09177327ddbad99c68cb9bab3772816df1a60d935f3f3bb639d",
+      "bytes": 1151477,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-chest-5.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-5.png",
+      "oldGuid": "a4ecc74ee0efcc945bc4ace088ae0e7b",
+      "canonicalGuid": "08543e301688431b8044657a84080904",
+      "sha256": "449b49983f3d0c09e9e7f0c51ec3f5302ab92d8ec4da1b9295e2c3f0d93fe6c9",
+      "bytes": 1215983,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-chest-6.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-6.png",
+      "oldGuid": "cd926644878e2f84494411b02e03407e",
+      "canonicalGuid": "3cf4ebfe3f8f4aea95ea9d255ed65318",
+      "sha256": "9bf08397877ae7b8f4a3b67374db92dfe411515dea7c749719f0491581104d2d",
+      "bytes": 1149570,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-chest-7.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-7.png",
+      "oldGuid": "67ab859858a2c604c9a5188403863c69",
+      "canonicalGuid": "0f4d4ce706f942acb769755976ca2a29",
+      "sha256": "98d27891eb39c4379badf3642ddfcab9200ed5be7ce771a49fd3cd003c83a0d8",
+      "bytes": 1162580,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-chest-8.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-8.png",
+      "oldGuid": "0415137b5cdfb554fbb181b3ad7ed85f",
+      "canonicalGuid": "8cfb90655277462f8b67a28c7024dafd",
+      "sha256": "c8f84d96ec5427e15d9074e67ef7f90ebd28afe7e496515279a567b6c08f080f",
+      "bytes": 1318164,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-chest-9.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-9.png",
+      "oldGuid": "ce3cdb03bff0ed24dbcf670dc7657575",
+      "canonicalGuid": "d84c8aad80164434a54d085f25ef6507",
+      "sha256": "1428fa78c793cc22ccbc59e8bee9a8a2e215badf8a43ed10dea2b1081885fb9a",
+      "bytes": 1349550,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-gloves-1.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-1.png",
+      "oldGuid": "916e2624c7637bc4dbc22a1949d6ea35",
+      "canonicalGuid": "5b1ac90af08c4f18994796104fa8cc8d",
+      "sha256": "ed2bcc687d68c3ad9f8e3e21f604ab09aeea68059da197871374fc4b05b7a617",
+      "bytes": 1138228,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-gloves-10.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-10.png",
+      "oldGuid": "22cb2677e9cf88f429cc0a938bd63186",
+      "canonicalGuid": "25349218686c4462a4b0b09011975f33",
+      "sha256": "4c4762a5a94e9819dd998b007e4ee2bb3a4fd40ee96c3cfdffc8c2ffe163ed36",
+      "bytes": 1563167,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-gloves-2.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-2.png",
+      "oldGuid": "0fb9475f97eddab4794a6a2e8b1d1456",
+      "canonicalGuid": "9f1d4e7dd5a64744b088cff7df0165d4",
+      "sha256": "d658aae70b08eafd78326a3f9e957aa6f6693dac18ce9ebf58ebaa90186bb733",
+      "bytes": 1140747,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-gloves-3.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-3.png",
+      "oldGuid": "5f9f4459cf7027847b3a13df228dd4de",
+      "canonicalGuid": "c1f39e6c39b1422fad9ff0fac175b72c",
+      "sha256": "b0a7e3daf249f98646d8e35803f476c74c1c59bf4555612f4cbd0c0a5be03c97",
+      "bytes": 1315503,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-gloves-4.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-4.png",
+      "oldGuid": "2efa5c8a4c0da8e4daf5d11365f50002",
+      "canonicalGuid": "cb4101d167f34a998517816f5a3a522b",
+      "sha256": "79de25de8d92ec3a5100287607fb677d8ebb9595c9e9660ec6a6e5ef718946a0",
+      "bytes": 1297810,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-gloves-5.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-5.png",
+      "oldGuid": "525bee2c84c277e43aa7b6c68b4c3190",
+      "canonicalGuid": "5c0b3d280caa44668355d672cf45f6a1",
+      "sha256": "c1e924d2f595075f6916efdecd7c02061efba25b9faf69141b8f8936242519ce",
+      "bytes": 1142961,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-gloves-6.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-6.png",
+      "oldGuid": "7980ea7c14b9d4f4d88f1d54464c5536",
+      "canonicalGuid": "50ed334204744b26bda690ad9e821454",
+      "sha256": "b588f785ce22e6901501d4d53c1d3ff42ffc3fd5374ffedac4bd47f1946fd56d",
+      "bytes": 1551382,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-gloves-7.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-7.png",
+      "oldGuid": "790ac31447df6b4439e9a5754ac3c2d3",
+      "canonicalGuid": "42048fb6b5394820b619e6a092a9f656",
+      "sha256": "8649786fe632632eea581caf127d54ea26066fe665205303e2a47347f1df7cd1",
+      "bytes": 1270781,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-gloves-8.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-8.png",
+      "oldGuid": "b1782dcad20018942aed3b3724fca072",
+      "canonicalGuid": "2a8963348c0146ccb1d819e035ff0abb",
+      "sha256": "cd0b5c6ebc30b611ff4bb5f2aa79ca90ca5b175d9b8f12ec310f6ca09d138150",
+      "bytes": 1260093,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-gloves-9.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-9.png",
+      "oldGuid": "ea3fbb368b966b44ea0ceb285bb0e4e5",
+      "canonicalGuid": "d61021985a0346979a91d04e2e37fc51",
+      "sha256": "fa459e84bfb8b2d6f007a1a7e0f4e281173b857e77adc9198bf4d015638ae287",
+      "bytes": 2095085,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-helmet-1.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-1.png",
+      "oldGuid": "29b94f0a9ef62b74ababb475f4cb8d06",
+      "canonicalGuid": "b33c5684e3474bf38a1239f89fc6fe0b",
+      "sha256": "1bf4eb9e89a5b4621de5ad5210fc4e46bcd083e1b248a2453ddd3456a018679e",
+      "bytes": 787467,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-helmet-10.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-10.png",
+      "oldGuid": "8669f03d200cb064aa911dbd8965bd71",
+      "canonicalGuid": "8bc2c6ef60fc43689aceb51f562db669",
+      "sha256": "4722b66647a2682eafef3412517bb6f4f1fd75d02f3aabc58667646cf262814d",
+      "bytes": 1191514,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-helmet-2.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-2.png",
+      "oldGuid": "b7a852a00597b20478f6be0bdc71f029",
+      "canonicalGuid": "eee93c3844484162814d647a1ecc9224",
+      "sha256": "ccf0e6d91ec3b2b1ffc0f09695163eaa181b5506c7b4e1bdf60ed1a62d3d24eb",
+      "bytes": 968340,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-helmet-3.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-3.png",
+      "oldGuid": "e633a928386668b418b0d8b5a0f93386",
+      "canonicalGuid": "eee41be710134ed588aba533ed246565",
+      "sha256": "ea1c526674117f4fb7d0b49ff37918844589a6cd378820cc0ffeca3cdbdaa8d1",
+      "bytes": 853072,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-helmet-4.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-4.png",
+      "oldGuid": "cfec60d1036df154a9e0f210603fe757",
+      "canonicalGuid": "d5cb581d9e8b49e19be94af819b0bfaa",
+      "sha256": "da0e6a032f730c2f8706d4d004fdcd6a697b63352fe983e816a7aa5d7a455fa1",
+      "bytes": 1164179,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-helmet-5.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-5.png",
+      "oldGuid": "b57548a7cf77ff04986776237dd99f7c",
+      "canonicalGuid": "0f5a5c935320410cb114b5f5e3df2555",
+      "sha256": "976785ffd69bc2dcc107b8efe615fc4dccfa586b06d0d531284ad079d14dfe6f",
+      "bytes": 957597,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-helmet-6.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-6.png",
+      "oldGuid": "32dc9f0c5c00fcb48b0b378e8c5bd2db",
+      "canonicalGuid": "739703feb3094fc89202584a418599e7",
+      "sha256": "bee791d12fe39842fc41f82a1ecd699e107160701fa23db03f227f8a4548a849",
+      "bytes": 1218059,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-helmet-7.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-7.png",
+      "oldGuid": "1cc9aed26b7081c44b1aa0ee3a35fafb",
+      "canonicalGuid": "6c7b58990128438baee78e867a1fb0c2",
+      "sha256": "0073bd12e43f62ec9d9eff9d5b60e1d75fae13808e6f7b99302e43512b105f18",
+      "bytes": 1143538,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-helmet-8.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-8.png",
+      "oldGuid": "1b7e462bde1bf05499ef13e95534976a",
+      "canonicalGuid": "017376b909884947bfa01961a9f37915",
+      "sha256": "6a060434bf30306b738e42b1d5d547f088930072cd815fb57b2c0e32d6ac1407",
+      "bytes": 1213445,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-helmet-9.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-9.png",
+      "oldGuid": "0627a21cd448d314cbb6e8b7cb53fea4",
+      "canonicalGuid": "aea0e17d3fa749d8b66fdfa2c1001d27",
+      "sha256": "5805cac6817a67cbdeebcfc3a5e921b48c01bb975ade79861ff1056144b10945",
+      "bytes": 1270716,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-legs-1.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-1.png",
+      "oldGuid": "0b8724cb6b07c62449b96f42db61e378",
+      "canonicalGuid": "ff7e558491ce4f93961e9e361d018914",
+      "sha256": "eb7875a5329267c80667b6f968da55da781befb4da6db7e7ba89171e1822d6fe",
+      "bytes": 951684,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-legs-10.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-10.png",
+      "oldGuid": "ac7087dc09e7b0a42bf9e41db8b6612f",
+      "canonicalGuid": "a9260f82e04e4a9b85c7f5ca3a037c3b",
+      "sha256": "ffe2e794c9484f8735d4f72cd35d7be03d9c3a4ce9b7d7b82a85471db5624933",
+      "bytes": 1098726,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-legs-2.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-2.png",
+      "oldGuid": "161c9603069ad4a47912a987e297d5f6",
+      "canonicalGuid": "004a7390904f42ad975db0711a216b6b",
+      "sha256": "bf1bc32d54c8644882c7539ebdb022e24f798baf2e86fe6210cb59a963f209b8",
+      "bytes": 983276,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-legs-3.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-3.png",
+      "oldGuid": "5d047011410bca043a419bdfe42c6adb",
+      "canonicalGuid": "9501193f122546a2bd625936b967a823",
+      "sha256": "66473761e2bafd621f4a2e2f3984d912185d7089c80657d2e319cb3e0633fae4",
+      "bytes": 973197,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-legs-4.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-4.png",
+      "oldGuid": "89299411cf7f3ac44b5b895d15dca64f",
+      "canonicalGuid": "c00c2dbe985b4347bb9b8ac3bf3e4e52",
+      "sha256": "5e84a06b8f5af5e2c6168fcd0db0eb5c559ff8f162e30f097f08bc82656b0c9d",
+      "bytes": 1212343,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-legs-5.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-5.png",
+      "oldGuid": "ef1dd817d6d73fe4d865b414a9bb9fe4",
+      "canonicalGuid": "2493eeb7cb1247d2b41922da1a91fa17",
+      "sha256": "77a4a7c752be38bb655c47cb545299d335343cd209d9ba959613c9fe77fda9b7",
+      "bytes": 966052,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-legs-6.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-6.png",
+      "oldGuid": "bbd8452b2107a054f81ebd471f9e763b",
+      "canonicalGuid": "4ce52d7af8904a979e1d3ad094ab21cc",
+      "sha256": "83576b383090619efeede89bf5d010223a759a8b525fad144b0c5dfa4a75d824",
+      "bytes": 1225242,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-legs-7.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-7.png",
+      "oldGuid": "ebd7fb21110ddd8499a30c8e3d5f4d5b",
+      "canonicalGuid": "d2d0279108044c87bc735e1095a714a6",
+      "sha256": "db6c16ae91749b407e580e59294e744c7f0ab999b31fdaeacb8cc1cd98c5366a",
+      "bytes": 1034196,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-legs-8.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-8.png",
+      "oldGuid": "660e6bb27dd8ec6429e32bef7017d3d7",
+      "canonicalGuid": "6c93c0f1197c44cabba8aa0ee1435a06",
+      "sha256": "c5c4894aa0ccb7fc989df633449229aa152d3d24621e2b84b0e373cfb6e35ed5",
+      "bytes": 1036159,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-male-legs-9.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-9.png",
+      "oldGuid": "bd6e4ac71f658f04aba5f5cf9c28c0a7",
+      "canonicalGuid": "fb31cc95568e44bd89bfd1bc30d34c7b",
+      "sha256": "4c5d4ef56bec3e60375c059416b5fef8bc9dc963461f111a40d6700809f24f51",
+      "bytes": 1062264,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-shared-weapon-1.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-1.png",
+      "oldGuid": "2480c0713eafaab49b0144c4bfc7ed42",
+      "canonicalGuid": "c44f7931b18e40c5bb7d8699e0528655",
+      "sha256": "d77a03824414adcc02a5f4bee794f648c448cf7bf370bacee3449046910afbca",
+      "bytes": 315832,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-shared-weapon-10.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-10.png",
+      "oldGuid": "cb670462f4106bd488bca9bdbc6c5f32",
+      "canonicalGuid": "28c73655035a47d08fe33204777a4736",
+      "sha256": "d34e9d1ed97d4998259c8f207789a0f52083f3d9038751fd90921962a8c21014",
+      "bytes": 480301,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-shared-weapon-2.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-2.png",
+      "oldGuid": "7d82549d7718ebd4e9b1a8d59a652171",
+      "canonicalGuid": "9cfd5d418d6548a5b8a3c53b07e2c280",
+      "sha256": "19bdfad650e23d4e42238d620c88cd80e6272d41088d591c2fe54cd49aaedf4a",
+      "bytes": 308040,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-shared-weapon-3.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-3.png",
+      "oldGuid": "7a0b91ca633154b42aa633cac5cf151b",
+      "canonicalGuid": "7c40d0b7939640efae4c4ce3551f64a7",
+      "sha256": "728733fb96bf7f0d030943a7302363e9e6aac43d8d853719ca548a2d7ff4e5bf",
+      "bytes": 428394,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-shared-weapon-4.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-4.png",
+      "oldGuid": "4291b94feaad9904cb3101108fdf00ae",
+      "canonicalGuid": "1e3852c212014113b2d7d280bc68425b",
+      "sha256": "908ad15f82590ed2410c2b965cec9fda66fef077036369c6a8c840634bd226b7",
+      "bytes": 381891,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-shared-weapon-5.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-5.png",
+      "oldGuid": "cf3ca88d81fc8a8488a37452bc70829b",
+      "canonicalGuid": "ecb62f79698c436da07c15e70dbdc3c3",
+      "sha256": "90870eb106f1dfa3d61f67324f6de3dbde983f2021a01b090d12d9dff83ed436",
+      "bytes": 414820,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-shared-weapon-6.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-6.png",
+      "oldGuid": "d072bc9942920834fbbd1e08324c954e",
+      "canonicalGuid": "f16c49c48a714f82ae4e03ae90838070",
+      "sha256": "a3bddbc697a39ef83217918760309f90655ec45930702fb3a5f73eeb33b16129",
+      "bytes": 467020,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-shared-weapon-7.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-7.png",
+      "oldGuid": "8c05b76812f239942a3be4d301742a55",
+      "canonicalGuid": "2b28671602ad4e6e95e3b77b5fbf3c3b",
+      "sha256": "77d741ded9266e08ae02da00688d0edaacb817b74e36bb9336bc2d20dedd7fe4",
+      "bytes": 457405,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-shared-weapon-8.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-8.png",
+      "oldGuid": "450e0e3e27ede3640a0a97a7bc7d23d3",
+      "canonicalGuid": "d2d9c6ead9f743119f26e57fc6d79ed6",
+      "sha256": "f223deb256f7d0b16e3ad20d077a1952470b2ce9d0e121683ee9c071a861b8ab",
+      "bytes": 463314,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Portraits/Gear-shared-weapon-9.png",
+      "canonical": "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-9.png",
+      "oldGuid": "d2f926d8cad5b7a44ad2bf01a538613e",
+      "canonicalGuid": "b72cd8d7f8d7432d887730b539c40609",
+      "sha256": "ea237a1aa17a71e203a02882b4a0b369be05aed6d04942603aa06fa479366c2c",
+      "bytes": 548912,
+      "reason": "Byte-identical equipment duplicate",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/Entry/Background-PingPong-4K.mp4",
+      "sha256": "8522c1778e7970a07974b1d976632fe7fea0f5f1816d5a96cb4b4cbcedf30e90",
+      "bytes": 22343664,
+      "oldGuid": "55e82871c4af07d49b2d105c79171f31",
+      "reason": "Unused alternate video; active Background-Loop-4K is retained",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/SourceAssets/UI/Entry-v1/Background-Portrait.png",
+      "sha256": "35cb7b0a99ec2b69474907319594f038cc57aa7b15d60dd1bbd590ea16bb09d2",
+      "bytes": 2496420,
+      "oldGuid": "7bf2d84b79cfacf449cc0a5a0bd82c59",
+      "reason": "Unreferenced archived source duplicate",
+      "canonical": "Assets/Resources/Mobile/Entry/Background-Portrait.png",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/SourceAssets/UI/Entry-v1/Button-Login.png",
+      "sha256": "b2c3e36777cee0d21eb9397bff99da38687d01ee624132dc4f710c34d4e949d5",
+      "bytes": 1688961,
+      "oldGuid": "99c18125b0f09d34c8d3a7c92d2fcda3",
+      "reason": "Unreferenced archived source duplicate",
+      "canonical": "Assets/Resources/Mobile/Entry/Button-Login-Native.png",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/SourceAssets/UI/Entry-v1/Button-Register.png",
+      "sha256": "a84cbf9a7d0f3ae624923b5b6ccd237ecf3444323b7f29e5112aa88f64d2570e",
+      "bytes": 1955628,
+      "oldGuid": "46ccd66a68ccdde40ab577becc343379",
+      "reason": "Unreferenced archived source duplicate",
+      "canonical": "Assets/Resources/Mobile/Entry/Button-Register-Native.png",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/SourceAssets/UI/Entry-v1/Loading-Fill.png",
+      "sha256": "c19db6c24c41b0c3f4bd3333c9609c4a7462d911b33444b61026b75da35ae28e",
+      "bytes": 467281,
+      "oldGuid": "9721adb3b3a0a4b46b0d2f58100823fd",
+      "reason": "Unreferenced archived source duplicate",
+      "canonical": "Assets/Resources/Mobile/Entry/Loading-Fill.png",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/SourceAssets/UI/Entry-v1/Loading-Track.png",
+      "sha256": "29809676d462d587c158d423e3bf2dedcf9b03c507a67cb28aa9526771f21b50",
+      "bytes": 367281,
+      "oldGuid": "6eab814f63840d34da7e66cfe5a9f39c",
+      "reason": "Unreferenced archived source duplicate",
+      "canonical": "Assets/Resources/Mobile/Entry/Loading-Track.png",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/SourceAssets/UI/Entry-v1/Panel-Login.png",
+      "sha256": "9a430d441d5277062247a0f3bdf0ff3fa0b64ecc85a46e7637e61ac1ee6e4515",
+      "bytes": 2120241,
+      "oldGuid": "fd798ffd685835241a2c58c1f12723a1",
+      "reason": "Unreferenced archived source duplicate",
+      "canonical": "Assets/Resources/Mobile/Entry/Panel-Login.png",
+      "referenceFiles": []
+    },
+    {
+      "path": "Assets/Resources/Mobile/SourceAssets/UI/Entry-v1/Panel-Register.png",
+      "sha256": "1ec37efcf13095cfd4216a39985147ca1bc2c25c3341612a24758720966f8d16",
+      "bytes": 2112711,
+      "oldGuid": "24cef1a7167a63b4ab15153bea1bb74f",
+      "reason": "Unreferenced archived source duplicate",
+      "canonical": "Assets/Resources/Mobile/Entry/Panel-Register.png",
+      "referenceFiles": []
+    }
+  ],
+  "guidRemaps": {
+    "41f80b6bdc7ab384c9af915e754abcda": "28619e8e384b49bfbf8d9d9e0e6d1118",
+    "f386bafef21061d4f85b907acd65a115": "321da7e78ace42278935a3e79e00acff",
+    "c38823804b4234c41af5876489e74a6a": "42bd4e3f879f4a258a1271a7b8dc550f",
+    "c627a1fc488d15c47a3522ab359df9ac": "8343e4f6993f4471b6ce83398cd17d83",
+    "4d6e2b0344850d04cbb7e02fc7e36de5": "670f22983f2c4a2b8646bd7864aaa15f",
+    "16d4dcccad414ec439440650ed47611b": "0ec3c2696a9e43e4a42e84c08bca510f",
+    "5ae77af9d6fbc584f89bdc98a151f7fe": "74273879e55640249cb0ff85299343a2",
+    "a0bbd4725314a564498d3ba211e13d5e": "beeb97271d2143c79d88214c77bdec42",
+    "e9becd58e2a1f2b42be6a9e56394aadf": "636ce51929394e228933881fdc4aaed1",
+    "59b8760e28202344483240e35c6e5e85": "ab4fcaa779df4f8f810ebd8b970024cb",
+    "d80da0926317cb24aa42abe5f4763b73": "72c46716f3a743bb859599341f218ab3",
+    "6fa2993ab12f09d438af74a647f5350e": "048b082b55a943c48636ecd49de160f7",
+    "9f2a6455b5acc7c429243944dcc31bb8": "eea9f3152b6d426599a637c4c93412fb",
+    "458efab9bbfce5e4e9def3d6edbdc415": "d51c890a539142c1be87d2a9243ef32d",
+    "845eacbdd71147942a2e4b94d67b19e8": "c05f3fc181a44559b3fb1c251feb90b6",
+    "aa09cfc073ca96746935705fe540189e": "451ccb1534f34eaeb8fad649ec35382f",
+    "176457173f4c4534886c2b308dac24c8": "8c985c2b5b37466eaa90fd0d865277b0",
+    "b28d62673351d3a49bb7865fe5c24f0c": "c1b8b23724e44a2eb23c33dccefea6dc",
+    "8f556e3c4a491b043b441ea9e532b9f1": "39f0420906c340d18a6537cdeb1155bf",
+    "cb1c42fdea526c948be4ae24cce17276": "f5d8ff7f473c45a78590b9efdb578514",
+    "9cdf42dae0095204984ca936cc684675": "7fbbaaa84a6844ee976ba35f9496d7c9",
+    "97fc8b1a9ddb3e947ac145ff617cb1a4": "3303d0c286cb418b9aac8f0b2037c6c9",
+    "0917b4e678ad3e24ca5c61257d64ede7": "2d7c8a2fefe04340b3fce6d48f9dfe9b",
+    "1328a4599e297f8498d7ff1c9f1bc8f1": "e3cec1e37f62489b9f8f39a6f0ad6402",
+    "60039a073bcef9b49828679fa9b2b5d2": "15c40b177320431b808599198768e62a",
+    "c2c382538b7470d4fa368d96dae363d4": "9ed4fc1af5544360ae52e2d45f6beec7",
+    "7726a53da3160de4385565311efc60bb": "081b1836c1e147918511f890e0a6ef2d",
+    "a31aa7f173d9d9e488565970750821e7": "63de00e0de1c4ee291563f7afb3447c3",
+    "d104683f5c4d78f4d9c02699c1fdd910": "2b68fe60890f4a938cc07ef02bcc3b8d",
+    "bb390fb46b8804f479ece6143e34989a": "25cb32bec16f43e3938f477660e50afa",
+    "c617be083d45923449b4df8ac5e86b67": "805926d5a702407a95742b1c87c85db7",
+    "74b048d27251dce4ca4d076e961943a9": "7591a10c99eb4454a757b74c5e9e12ee",
+    "547a797cb00b9194eb758dc2536b23ae": "0aa94a0f5af04c0da3716781d03dac2d",
+    "a22f1dcbeff12184984660f5494194bf": "abdd4254005d46e9a4d2980bc49bb45a",
+    "6d35d93b3d4c24c4b84f17d60d68d857": "966ea1528d7043eeb8d9cdbc59886209",
+    "54c5d3fb51865494dac4380be630ffa0": "74bcf1c53426412f9b7e97d99558b245",
+    "eccc3862071b55849bb1d0de4934311a": "4900f1c9f37b443f8a59ebd6c590dc1d",
+    "47d4d3c1f6dcd5a43acc34a81465075d": "b4a81aad52b74c07aaba06c6e46db609",
+    "cbd444414043be54b8c4fb593cb78a07": "169b1e4ec55f4470a3348ff7f0e697fe",
+    "40a8aad91f83b8447846fef147bb6480": "ab3c0e01b5404483a0e09332452f14d7",
+    "e91e54183262ba6459d3a813edae334b": "04e1d99557b74ee589ea3911b45b45af",
+    "5c8f70870b5ddb749910b9097ca34e5e": "fb9b0e50a2224e1bbd10271fe22a1b32",
+    "732d4969728539d4cb12f0dfbf412e01": "e2ba3ca11e4d436c8c954f2f423d14b3",
+    "a7710ff441048ed48bd5aeeba0f405a8": "394c9ba71fee499fa291bcd40d5664fd",
+    "61eba92373c566046a18049f9e0a8d47": "36f771222c8942e2ac09cf18998cf028",
+    "81bff2af5844dac4eae0e1b786d38054": "6aff8d5f15ac422eb9a0132405756006",
+    "254f5103c846f2f4dbf2f850021eb7de": "3e4d513ef1bb4c6a854d8c846fa0ea0e",
+    "c40c066a17086d04281176f1f338d294": "e56543bdd51541cfb2015d3497fcf279",
+    "fd24f6c046ec8c1419be0fb7901756c6": "03cba6c1cf2e475d8941697506993259",
+    "4ee35b5785bb4cb4d989799f516f49ab": "54d8ea133e6e4b829c7fcdbd5547fe5a",
+    "c0cdeda4c9e02f7439755cbca36233f2": "aedb845226964aa7a6ead72e9a09caaf",
+    "8e9392357ca096a49a74d401e23f2f5d": "b99c93cd314d433f8e29f6aa19381177",
+    "82f8f9be61f30b74386510c20322ddef": "989dd99e105840cd90a3e9ea894dae93",
+    "a01aa20575268e94d979d94c25c08ab5": "1c1b2e32229c407984b20c68ce0b27c9",
+    "9d060a1c7e13d994c89b4e3fafdf48db": "410b70f13a234ed1a9cd6e8840743b52",
+    "258f8143758aa4c409cea93fd400510a": "ba5710c52ba24ff792d766a60a5e7c32",
+    "dc326ecf8ab2cfb47bfaeb451d1c2d15": "e21cce0f64874b7bbd74ed75c0cd6a8e",
+    "27e0b061b6bb4754392c7440e0df513c": "2fc66ce28f2948459d20d99aefb940d5",
+    "e2a7f27640ae8d64e889ad246b9604cc": "f46b057363fe493bbb129098a8b70ee5",
+    "2e04eecad1330224dab2f7b645d120f8": "2f9e560da3494b1f822c890fb10cd1c7",
+    "6a687c749d788f842beb5865096e3687": "1e7fcebdfe314cb69f92bf466783856b",
+    "d111b0ba929fe784eaaa0106baa9d9b8": "c32e989d7d09440bac5bee9defbfcc31",
+    "e85a18fc076d8e342a50e8978c00b963": "2dea8d2a16364646966f5817dbf03505",
+    "7e78e98dd89964749ac3e05505ba2317": "ee9bc2baa64643c78c1cf9775d5892cc",
+    "d4f10c159c911d349858033ef277d8d3": "1fb41ecaa79244f5a0e3dd37ca71eedf",
+    "a4ecc74ee0efcc945bc4ace088ae0e7b": "08543e301688431b8044657a84080904",
+    "cd926644878e2f84494411b02e03407e": "3cf4ebfe3f8f4aea95ea9d255ed65318",
+    "67ab859858a2c604c9a5188403863c69": "0f4d4ce706f942acb769755976ca2a29",
+    "0415137b5cdfb554fbb181b3ad7ed85f": "8cfb90655277462f8b67a28c7024dafd",
+    "ce3cdb03bff0ed24dbcf670dc7657575": "d84c8aad80164434a54d085f25ef6507",
+    "916e2624c7637bc4dbc22a1949d6ea35": "5b1ac90af08c4f18994796104fa8cc8d",
+    "22cb2677e9cf88f429cc0a938bd63186": "25349218686c4462a4b0b09011975f33",
+    "0fb9475f97eddab4794a6a2e8b1d1456": "9f1d4e7dd5a64744b088cff7df0165d4",
+    "5f9f4459cf7027847b3a13df228dd4de": "c1f39e6c39b1422fad9ff0fac175b72c",
+    "2efa5c8a4c0da8e4daf5d11365f50002": "cb4101d167f34a998517816f5a3a522b",
+    "525bee2c84c277e43aa7b6c68b4c3190": "5c0b3d280caa44668355d672cf45f6a1",
+    "7980ea7c14b9d4f4d88f1d54464c5536": "50ed334204744b26bda690ad9e821454",
+    "790ac31447df6b4439e9a5754ac3c2d3": "42048fb6b5394820b619e6a092a9f656",
+    "b1782dcad20018942aed3b3724fca072": "2a8963348c0146ccb1d819e035ff0abb",
+    "ea3fbb368b966b44ea0ceb285bb0e4e5": "d61021985a0346979a91d04e2e37fc51",
+    "29b94f0a9ef62b74ababb475f4cb8d06": "b33c5684e3474bf38a1239f89fc6fe0b",
+    "8669f03d200cb064aa911dbd8965bd71": "8bc2c6ef60fc43689aceb51f562db669",
+    "b7a852a00597b20478f6be0bdc71f029": "eee93c3844484162814d647a1ecc9224",
+    "e633a928386668b418b0d8b5a0f93386": "eee41be710134ed588aba533ed246565",
+    "cfec60d1036df154a9e0f210603fe757": "d5cb581d9e8b49e19be94af819b0bfaa",
+    "b57548a7cf77ff04986776237dd99f7c": "0f5a5c935320410cb114b5f5e3df2555",
+    "32dc9f0c5c00fcb48b0b378e8c5bd2db": "739703feb3094fc89202584a418599e7",
+    "1cc9aed26b7081c44b1aa0ee3a35fafb": "6c7b58990128438baee78e867a1fb0c2",
+    "1b7e462bde1bf05499ef13e95534976a": "017376b909884947bfa01961a9f37915",
+    "0627a21cd448d314cbb6e8b7cb53fea4": "aea0e17d3fa749d8b66fdfa2c1001d27",
+    "0b8724cb6b07c62449b96f42db61e378": "ff7e558491ce4f93961e9e361d018914",
+    "ac7087dc09e7b0a42bf9e41db8b6612f": "a9260f82e04e4a9b85c7f5ca3a037c3b",
+    "161c9603069ad4a47912a987e297d5f6": "004a7390904f42ad975db0711a216b6b",
+    "5d047011410bca043a419bdfe42c6adb": "9501193f122546a2bd625936b967a823",
+    "89299411cf7f3ac44b5b895d15dca64f": "c00c2dbe985b4347bb9b8ac3bf3e4e52",
+    "ef1dd817d6d73fe4d865b414a9bb9fe4": "2493eeb7cb1247d2b41922da1a91fa17",
+    "bbd8452b2107a054f81ebd471f9e763b": "4ce52d7af8904a979e1d3ad094ab21cc",
+    "ebd7fb21110ddd8499a30c8e3d5f4d5b": "d2d0279108044c87bc735e1095a714a6",
+    "660e6bb27dd8ec6429e32bef7017d3d7": "6c93c0f1197c44cabba8aa0ee1435a06",
+    "bd6e4ac71f658f04aba5f5cf9c28c0a7": "fb31cc95568e44bd89bfd1bc30d34c7b",
+    "2480c0713eafaab49b0144c4bfc7ed42": "c44f7931b18e40c5bb7d8699e0528655",
+    "cb670462f4106bd488bca9bdbc6c5f32": "28c73655035a47d08fe33204777a4736",
+    "7d82549d7718ebd4e9b1a8d59a652171": "9cfd5d418d6548a5b8a3c53b07e2c280",
+    "7a0b91ca633154b42aa633cac5cf151b": "7c40d0b7939640efae4c4ce3551f64a7",
+    "4291b94feaad9904cb3101108fdf00ae": "1e3852c212014113b2d7d280bc68425b",
+    "cf3ca88d81fc8a8488a37452bc70829b": "ecb62f79698c436da07c15e70dbdc3c3",
+    "d072bc9942920834fbbd1e08324c954e": "f16c49c48a714f82ae4e03ae90838070",
+    "8c05b76812f239942a3be4d301742a55": "2b28671602ad4e6e95e3b77b5fbf3c3b",
+    "450e0e3e27ede3640a0a97a7bc7d23d3": "d2d9c6ead9f743119f26e57fc6d79ed6",
+    "d2f926d8cad5b7a44ad2bf01a538613e": "b72cd8d7f8d7432d887730b539c40609"
+  },
+  "importers": [
+    {
+      "path": "Assets/Resources/Mobile/Entry/Button-Login-Native.png",
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 2048,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 1400832,
+      "reasons": [
+        "iOS ASTC 4x4, max 2048"
+      ],
+      "sourceSha256": "b2c3e36777cee0d21eb9397bff99da38687d01ee624132dc4f710c34d4e949d5"
+    },
+    {
+      "path": "Assets/Resources/Mobile/Entry/Button-Register-Native.png",
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 2048,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 1400832,
+      "reasons": [
+        "iOS ASTC 4x4, max 2048"
+      ],
+      "sourceSha256": "a84cbf9a7d0f3ae624923b5b6ccd237ecf3444323b7f29e5112aa88f64d2570e"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Buttons/Button-Equip.png",
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "beforeIosMax": 1024,
+      "afterIosMax": 1024,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 352256,
+      "reasons": [
+        "iOS ASTC 4x4, max 1024"
+      ],
+      "sourceSha256": "9f361303e96320b1931c70a685422e489586d661ad6f0509105340d692594347"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Buttons/Button-Equipped.png",
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "beforeIosMax": 1024,
+      "afterIosMax": 1024,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 352256,
+      "reasons": [
+        "iOS ASTC 4x4, max 1024"
+      ],
+      "sourceSha256": "ef1b18723fe7d9b646d8ee33ad89f67cb5c149bd12d1c77ddc904ad04c66cc7d"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Enhancement/Button-Enhance.png",
+      "sourceDimensions": [
+        2194,
+        717
+      ],
+      "beforeIosMax": 1024,
+      "afterIosMax": 1024,
+      "beforeAstcBaseBytes": 344064,
+      "afterAstcBaseBytes": 344064,
+      "reasons": [
+        "Cleared invalid copied sprite slices; texture-only consumers verified"
+      ],
+      "sourceSha256": "fd5b8d7e6599108e18f67f1d3cdd30ac31845d49a84d4e8ae8e4fa46faa5385e"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Enhancement/Button-StarUpgrade.png",
+      "sourceDimensions": [
+        2123,
+        741
+      ],
+      "beforeIosMax": 1024,
+      "afterIosMax": 1024,
+      "beforeAstcBaseBytes": 368640,
+      "afterAstcBaseBytes": 368640,
+      "reasons": [
+        "Cleared invalid copied sprite slices; texture-only consumers verified"
+      ],
+      "sourceSha256": "01ed6b682ed4ef7ec4b022bdabb55e8905019cdfa67a888f05fc32dfb95ebff7"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Enhancement/Equipment-Card.png",
+      "sourceDimensions": [
+        1024,
+        1536
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 2048,
+      "beforeAstcBaseBytes": 1572864,
+      "afterAstcBaseBytes": 1572864,
+      "reasons": [
+        "Cleared invalid copied sprite slices; texture-only consumers verified"
+      ],
+      "sourceSha256": "99cacd34e3194604c70a5f96cc0617a67381000a2f65f2d05efbb2e7c8c61fd9"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Mail/Mail-Claim-All.png",
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 2048,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 1400832,
+      "reasons": [
+        "iOS ASTC 4x4, max 2048"
+      ],
+      "sourceSha256": "338748e80c3e896edc9afcabeced56f509d72fc69068c1c0c75159e30c26f576"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Mail/Mail-Delete-Read.png",
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 2048,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 1400832,
+      "reasons": [
+        "iOS ASTC 4x4, max 2048"
+      ],
+      "sourceSha256": "1fac460e6d146d90f863d076f4bb42e3af09ddee96a04e7948b7336521513657"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Mail/Mail-Divider.png",
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 2048,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 1400832,
+      "reasons": [
+        "iOS ASTC 4x4, max 2048"
+      ],
+      "sourceSha256": "b1b7e51f69588d8e3ed3af83dcf5978e2d526e9764262527fecf4aaec9c199ae"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Mail/Mail-Envelope-Read.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 2048,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 1577536,
+      "reasons": [
+        "iOS ASTC 4x4, max 2048"
+      ],
+      "sourceSha256": "117ec53f722aa59a6debfac704e604ebc2f1a06d817b293d68b1c285aa83b0e2"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Mail/Mail-Envelope-Unread.png",
+      "sourceDimensions": [
+        1263,
+        1246
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 2048,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 1577472,
+      "reasons": [
+        "iOS ASTC 4x4, max 2048"
+      ],
+      "sourceSha256": "acd093b8cf5be831b52745ae5791a1c92d9581969040334bb0fcebe17cb72716"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Mail/Mail-Panel.png",
+      "sourceDimensions": [
+        1024,
+        1536
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 2048,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 1572864,
+      "reasons": [
+        "iOS ASTC 4x4, max 2048"
+      ],
+      "sourceSha256": "898d9d296adfcaaf0c494ee536df89a9e816c112b15ced0e5a84d01e9302dfa4"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Mail/Mail-Row-Read.png",
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 2048,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 1400832,
+      "reasons": [
+        "iOS ASTC 4x4, max 2048"
+      ],
+      "sourceSha256": "62b56b6eb863cdc7066932fead50ede67dc9ab648d80f7159c832b9d261d34f6"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Mail/Mail-Row-Unread.png",
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 2048,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 1400832,
+      "reasons": [
+        "iOS ASTC 4x4, max 2048"
+      ],
+      "sourceSha256": "96ee3d7eaf82e48da08af6039532f88ed0a03d39b38ecc6b8cd048f5195133f4"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Mail/Mail-Title.png",
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 2048,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 1400832,
+      "reasons": [
+        "iOS ASTC 4x4, max 2048"
+      ],
+      "sourceSha256": "e1167068efe364a2904d187442910108abd626a72dd345d0bef436eeafaa926f"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Mentorship/Mentorship-Buff.png",
+      "sourceDimensions": [
+        2176,
+        723
+      ],
+      "beforeIosMax": 1024,
+      "afterIosMax": 1024,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 348160,
+      "reasons": [
+        "iOS ASTC 4x4, max 1024"
+      ],
+      "sourceSha256": "8b73abefb462bc182e6cb4c65493ec62ca5db496b3bddaac679ab96f18c2bc0e"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Mentorship/Mentorship-Card.png",
+      "sourceDimensions": [
+        2098,
+        749
+      ],
+      "beforeIosMax": 1024,
+      "afterIosMax": 1024,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 376832,
+      "reasons": [
+        "iOS ASTC 4x4, max 1024"
+      ],
+      "sourceSha256": "826f1e184524e5b0d8a72dd26263b5e32a51170c238da343abbd73bea40a4929"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Mentorship/Mentorship-Header.png",
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "beforeIosMax": 1024,
+      "afterIosMax": 1024,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 352256,
+      "reasons": [
+        "iOS ASTC 4x4, max 1024"
+      ],
+      "sourceSha256": "6cd40a3e7e236fd3e33555897f521c667b6df3791e02467f5f20d8c52d03196c"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/MenuIcons/Icon-Mentorship.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 1024,
+      "afterIosMax": 1024,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 1048576,
+      "reasons": [
+        "iOS ASTC 4x4, max 1024"
+      ],
+      "sourceSha256": "a6ebe3f71cbe9085eb145133293c19663de9bedbff8199a60133643740af3be3"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/MenuIcons/Icon-Shop.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 1024,
+      "afterIosMax": 1024,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 1048576,
+      "reasons": [
+        "iOS ASTC 4x4, max 1024"
+      ],
+      "sourceSha256": "0eddb27da00a7b5c7aa39aec15aeef6b7076511d95dc3d49a89954998bb24317"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Mounts/Mount-Set-Card.png",
+      "sourceDimensions": [
+        1280,
+        1229
+      ],
+      "beforeIosMax": 1024,
+      "afterIosMax": 1024,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 1007616,
+      "reasons": [
+        "iOS ASTC 4x4, max 1024"
+      ],
+      "sourceSha256": "2b2d611337f98e1169935bb7caf7b2e619585a4cab6b6ba68c18caadd3c856e9"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Quests/Quest-Detail-Panel.png",
+      "sourceDimensions": [
+        1030,
+        1527
+      ],
+      "beforeIosMax": 1024,
+      "afterIosMax": 1024,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 708608,
+      "reasons": [
+        "iOS ASTC 4x4, max 1024"
+      ],
+      "sourceSha256": "8195a3bc0e6b7d92bffbfb7a7ae3f09bad68ef428b432c49e2f60d1638fd03d8"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Quests/Quest-Panel.png",
+      "sourceDimensions": [
+        1610,
+        977
+      ],
+      "beforeIosMax": 1024,
+      "afterIosMax": 1024,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 638976,
+      "reasons": [
+        "iOS ASTC 4x4, max 1024"
+      ],
+      "sourceSha256": "da511ee95650c78257e48155b8f7c4e7b1c768c5f498d23e6b485ce451d6de11"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Settings/Settings-Checkbox-Unchecked.png",
+      "sourceDimensions": [
+        1268,
+        1241
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 2048,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 1577392,
+      "reasons": [
+        "Read/Write disabled; editor crop reads a temporary PNG decode and destroys it",
+        "iOS ASTC 4x4, max 2048"
+      ],
+      "sourceSha256": "364b7a3ea0a395c36a33189c1475188442c8435974b9480ff39fa03c6450c355"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Settings/Settings-Knob.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 2048,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 1577536,
+      "reasons": [
+        "Read/Write disabled; editor crop reads a temporary PNG decode and destroys it"
+      ],
+      "sourceSha256": "8cd69560bebc8f41754856f6ddfef75dc13a6c5fb85e1edb15dfe2daec8ff5a9"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Settings/Settings-Logout.png",
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "beforeIosMax": 1024,
+      "afterIosMax": 1024,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 352256,
+      "reasons": [
+        "Read/Write disabled; editor crop reads a temporary PNG decode and destroys it",
+        "iOS ASTC 4x4, max 1024"
+      ],
+      "sourceSha256": "f03885f884dac9e3290ec249c28d55c5b408fa9f1dbe784c7cd7b74fcfecd3bd"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Settings/Settings-Redeem.png",
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "beforeIosMax": 1024,
+      "afterIosMax": 1024,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 352256,
+      "reasons": [
+        "Read/Write disabled; editor crop reads a temporary PNG decode and destroys it",
+        "iOS ASTC 4x4, max 1024"
+      ],
+      "sourceSha256": "8549e242052e92bf9d9f0b1fc2a9bf6ddcd7282cef8521695d1d5f9f4a8e30f9"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Shop/Currency-Contribution.png",
+      "sourceDimensions": [
+        1109,
+        1419
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 2048,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 1579040,
+      "reasons": [
+        "iOS ASTC 4x4, max 2048"
+      ],
+      "sourceSha256": "75544709e84106d721dd38d43ee1f71d18f7ffbc5f4abd82b379e28d242a1e78"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Shop/Currency-Copper.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 2048,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 1577536,
+      "reasons": [
+        "iOS ASTC 4x4, max 2048"
+      ],
+      "sourceSha256": "5c7439f19142ff1c1c0330100997a99c7b00ba329797b9b92d2199355c47bc09"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Shop/Currency-Honor.png",
+      "sourceDimensions": [
+        1312,
+        1199
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 2048,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 1574400,
+      "reasons": [
+        "iOS ASTC 4x4, max 2048"
+      ],
+      "sourceSha256": "6896f77d98a354da2b8993039ffe09edacc66b50c0e9aa34964d9197ac385fe9"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Shop/Currency-SpiritStone.png",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 2048,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 1572864,
+      "reasons": [
+        "iOS ASTC 4x4, max 2048"
+      ],
+      "sourceSha256": "819af433ace1b82b0ae57f1ea18b3c81babf381584ff7cf7f44497b26552727a"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Shop/Shop-Item-Card.png",
+      "sourceDimensions": [
+        1226,
+        1283
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 2048,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 1576752,
+      "reasons": [
+        "iOS ASTC 4x4, max 2048"
+      ],
+      "sourceSha256": "b62eb882932dcf58f926c86e584e8c65289d9d87a3f64043daf0231ecdf23e60"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Shop/Shop-Tab-Normal.png",
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 2048,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 1400832,
+      "reasons": [
+        "iOS ASTC 4x4, max 2048"
+      ],
+      "sourceSha256": "1147648e84bf6a3940e94d384d62b954324d3e9c2639ef2bdd0907bb0e469bea"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Shop/Shop-Tab-Selected.png",
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 2048,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 1400832,
+      "reasons": [
+        "iOS ASTC 4x4, max 2048"
+      ],
+      "sourceSha256": "65f9eaabba825be70eb6b3a902f03e8908fc7f98f6fc11ffe444dd4db2640986"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Shop/Shop-Title.png",
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 2048,
+      "beforeAstcBaseBytes": null,
+      "afterAstcBaseBytes": 1400832,
+      "reasons": [
+        "iOS ASTC 4x4, max 2048"
+      ],
+      "sourceSha256": "10850f0e048355a8f12072e14ab586694c8817eecf6537362945d8e4b7d0a023"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Skills/Banners/DanHoaSkillBanner.png",
+      "sourceDimensions": [
+        1920,
+        819
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 2048,
+      "beforeAstcBaseBytes": 1574400,
+      "afterAstcBaseBytes": 1574400,
+      "reasons": [
+        "Cleared invalid copied sprite slices; texture-only consumers verified"
+      ],
+      "sourceSha256": "06ca6d6eba8ce26b05e1b49e5e69926768365dd7ac26f50991de96043b98470a"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Skills/Banners/ThanhDiemSkillBanner.png",
+      "sourceDimensions": [
+        1920,
+        819
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 2048,
+      "beforeAstcBaseBytes": 1574400,
+      "afterAstcBaseBytes": 1574400,
+      "reasons": [
+        "Cleared invalid copied sprite slices; texture-only consumers verified"
+      ],
+      "sourceSha256": "25446a710009717d5e4e9e1367ce2a2cf4be6ded4caee5fee75f8218d6ce70cd"
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Skills/Skill-Card.png",
+      "sourceDimensions": [
+        1859,
+        846
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 2048,
+      "beforeAstcBaseBytes": 1577280,
+      "afterAstcBaseBytes": 1577280,
+      "reasons": [
+        "Cleared invalid copied sprite slices; texture-only consumers verified"
+      ],
+      "sourceSha256": "356879094ca8e21c7525c129f9d6d6387be146132d3ec559a627d4bef8673c0f"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-1.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "37b8477d1b36150e9f5935856b57e72a90bad7a3f1e85395d1c17c94d7d92463"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-10.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "f3ccc5a0da8e4ae1a45f841b0991f261236ce36ccf49f7ad272434f4cc478d7d"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-2.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "ba4b87994760d5613ddcd0579d7d18846da40caf52ffad10fd906d547a82c36b"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-3.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "e408dc1195c7c983f8c64418699c6cbd9a368813739c4956b9fd16eefde48081"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-4.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "61c975e800d5cb11638b18b7146f321ee5ce8bbd5879b714b8cea808044968f3"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-5.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "b04c0d4fcb166355dc97da4f7b0fb314a6cd7fbd060fec993963608475281da9"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-6.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "f3f71adc0356f7973806d800e77fb81f8e3ec0d3b14cf01d4a7cf27356759286"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-7.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "a4d5a431ef84b4c050dc995bf9f86418943ab612a8cfce8f71dce64384bfc55b"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-8.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "236a0b6638d42a7850615462a5ceb8e61027ce9ace0c593e55dc892d2008da64"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-9.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "59e8421149223d59ba913cf59bed9fdad06c4a9fc487770c4935f1847247573d"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-1.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "64a493d3133acf4ea85f3f72b6d477e8240e3224778411a1105b012227e4bdf6"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-10.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "ff45da471c31e6bf0c4517e9e258be8a96cda258db52dd51c20c6bd1dbf3e699"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-2.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "8755057c18e5320e92ffc2fa69871000066ad696bd14bffa42794d03e62f77d2"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-3.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "aa111e4c14aea5875288c2223ad8c8954e0bd80cb62c26a4a67b864e65534811"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-4.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "5fb7b0802b8eada70c2d92cdf147d559ce4d10a004debe139304dbded04968cc"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-5.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "fe26e03a9a65f849fa519351db772376cbfd4974410c06d925130abec4accc33"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-6.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "7f9d27866f80b21c9a48c124310982e2564b7627f6f04188ed2fdcbea4978e31"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-7.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "069b46dc806345af02a4d72ad5a4e25a06f8d21265054986be4140a2d2a6ef2c"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-8.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "68282c18fb650ceed7df96aa49be20e77ccd074abd2ff04b888193d458cd04f2"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-9.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "a8f92e9ba1611c8d02f442800b201e9086034e39d9b6d23a040293922dd2befc"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-1.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "7c1a30b8a41d4c8563d1caa9bb5e3668a6d8273390663d4e1b5b90c5414278de"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-10.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "c033d9bea70e5951f461bedffde9983f8377e87720c5d2e235dbb29c51af1e47"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-2.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "c36d833f08f69423f46ad9af146e48595640724f8128f1ed7c0189b4a07a83bc"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-3.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "7e9650da56b8392716ab2f99d1024d5fef62982d287877b8109dc9fd8a44bbe8"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-4.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "d0bdcec922d32be69431089b3a8fe8a2e934f3eccd349249b20109fc5cf6a56e"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-5.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "d0af7c389659a7d95277a1605742ce330354d9cca7ebd001a81930a44fd8afba"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-6.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "ac909f021fec5357d3aba1685521c603a71e16f74d04cc358ea0a87971fdd207"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-7.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "82daea88384cb371d2117ac9e23d47351de81b652774f0070bf7c4e243723d8f"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-8.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "3c18d7da99e62431c5ee21b865ece585d90cbffe441c91f50026a4ddc4b3f1f9"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-9.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "3686c8233f4c3f26ed389ef9dabcf9bb366e4d874ab0dc41bd35b7f7126fc8ff"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-1.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "dfadf032cd3a3358b58847a16995e3b345e2e5ecd1be74468511f12c611b4273"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-10.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "26855e6d0c7d16152ca0498ae171ea734b9812aef9bc7309be8fa61eadde330e"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-2.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "f874a85247aaa0cc5ebdb6d896f475742ab96eb65cd088e898852dbeb1ff2b9d"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-3.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "f237b6b3dbe7d44f73a6202944409a5a9f685d1f44bedb0023d12b05cf971186"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-4.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "76d9cfd0907069e32f08dbf75587998207aef15670e6b25c62f7b4bd350fdb8f"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-5.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "c5a2cc12662deb0b2af2c8d617406bcf706fdf2963b6622ba7a71629bd4285c7"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-6.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "a3b635603385381025aff23480e7d9edb0952bbaf6360a518235c1bc362755c0"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-7.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "9f0f4ec53e4a520e2610b8e146981e902cf4d5f5b1edbc085e27781d45ada8d9"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-8.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "57b6b2b08b612db9c11e1088768308be9ebd02297b7d1e5771e28707e7baa373"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-9.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "529dcdc9e51efb46340017dea9768ba169f5d8c3a523a8e620a3f3236a8b819b"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-1.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "8fd06ad99772a16cf8dc1e109802e41c9ec324443078ec70ebf4410a829536c7"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-10.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "01b5bb6a695f08976dddc15614d0c614df35addb4da2492c7503f9a2e41efd97"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-2.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "75f23a1e0a8f8ff1bafacaee529ba7970d02e6036b928743ef0b40ff788d92bb"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-3.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "cf34203967f5d8000b5a83df5ec4423bdf7e3b056e45dd5fc416354c13a14415"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-4.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "cc2bb2e2ea10914a2a790c51f152c8d44f38cf2d09ef1b2bfdc60397eca766d9"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-5.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "4cd86f41f1c287c6234d6f7483fc5e05faa0560614afdf3f891790a712b3295d"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-6.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "b1a08469899922cb9850ab87a5392e136166b747f614a27e155adf9687940b53"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-7.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "90765d4356e6acc14d43293d4d5ddd57a09e31125875cf902dfe8ed4220f4c40"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-8.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "aabee1a6b063e16021b8f24a9f128473a9b65547c2006ad7753e4329095d2af9"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-9.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "7c405e85d064405b842221ae088992bb669ce0c44f2704c606938d81103c2954"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-1.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "abd8ebaf8d3d72e1c2aef2cfa73da2d3b5e7f042068be54bc62da75df110bb08"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-10.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "66c6cd294f2d84ef21ddb4947ccbd893afd5e830725a744cc6ef815827b1b346"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-2.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "54c81486c6cf559bab7a99639a299d88da74eeb8864d2727c5d6af66d0a4bd40"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-3.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "285677300887c71cdfa8c98c7fe5f8fecb8989fd7c64d02466e308188e879a3a"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-4.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "a95e807b8390eb10a152ef3ff825b8214464548744f0834ee70712cf7261ae39"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-5.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "4a05ca67e7457bb3db252a7eb23c08802416d06df118969abce1fcf55dbaa193"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-6.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "2bd6e1530ebc8d8b28124f869de87c60e5f95f1386d8a0210daffa5f58c5527c"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-7.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "6b2475b252e3bb40c1889895ecc53a2f80cac020ceef5d44636b84fa706b9c6d"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-8.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "351b5edf676f11fffd64395588ee5a73bd62c939d7cb8e15d9a6ade1371f8da8"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-9.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "91d2c8da947e507cdc7aab9d6328113465bf4c98c6c8edcb3a7f06ec23f9c394"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-1.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "cc750299d7bc2bdd2dac2475bd750acc75eb80a44b28e0b31e78506f5d7c7ec6"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-10.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "54323b61184acb2a25f7ca5b960c78c32ba36859a6eeb6f9c400310ed7312f15"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-2.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "a2281da731075e89cea1b9be1481500a84b41b45ae60ae6fb109629655ce4a77"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-3.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "a8b5f7cbddfc13979e3145d900debf224c94b9456cfc6542257615a52a9aea8f"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-4.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "f8f21dae35a2b09177327ddbad99c68cb9bab3772816df1a60d935f3f3bb639d"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-5.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "449b49983f3d0c09e9e7f0c51ec3f5302ab92d8ec4da1b9295e2c3f0d93fe6c9"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-6.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "9bf08397877ae7b8f4a3b67374db92dfe411515dea7c749719f0491581104d2d"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-7.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "98d27891eb39c4379badf3642ddfcab9200ed5be7ce771a49fd3cd003c83a0d8"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-8.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "c8f84d96ec5427e15d9074e67ef7f90ebd28afe7e496515279a567b6c08f080f"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-9.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "1428fa78c793cc22ccbc59e8bee9a8a2e215badf8a43ed10dea2b1081885fb9a"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-1.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "ed2bcc687d68c3ad9f8e3e21f604ab09aeea68059da197871374fc4b05b7a617"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-10.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "4c4762a5a94e9819dd998b007e4ee2bb3a4fd40ee96c3cfdffc8c2ffe163ed36"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-2.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "d658aae70b08eafd78326a3f9e957aa6f6693dac18ce9ebf58ebaa90186bb733"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-3.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "b0a7e3daf249f98646d8e35803f476c74c1c59bf4555612f4cbd0c0a5be03c97"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-4.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "79de25de8d92ec3a5100287607fb677d8ebb9595c9e9660ec6a6e5ef718946a0"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-5.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "c1e924d2f595075f6916efdecd7c02061efba25b9faf69141b8f8936242519ce"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-6.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "b588f785ce22e6901501d4d53c1d3ff42ffc3fd5374ffedac4bd47f1946fd56d"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-7.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "8649786fe632632eea581caf127d54ea26066fe665205303e2a47347f1df7cd1"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-8.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "cd0b5c6ebc30b611ff4bb5f2aa79ca90ca5b175d9b8f12ec310f6ca09d138150"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-9.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "fa459e84bfb8b2d6f007a1a7e0f4e281173b857e77adc9198bf4d015638ae287"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-1.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "1bf4eb9e89a5b4621de5ad5210fc4e46bcd083e1b248a2453ddd3456a018679e"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-10.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "4722b66647a2682eafef3412517bb6f4f1fd75d02f3aabc58667646cf262814d"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-2.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "ccf0e6d91ec3b2b1ffc0f09695163eaa181b5506c7b4e1bdf60ed1a62d3d24eb"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-3.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "ea1c526674117f4fb7d0b49ff37918844589a6cd378820cc0ffeca3cdbdaa8d1"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-4.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "da0e6a032f730c2f8706d4d004fdcd6a697b63352fe983e816a7aa5d7a455fa1"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-5.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "976785ffd69bc2dcc107b8efe615fc4dccfa586b06d0d531284ad079d14dfe6f"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-6.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "bee791d12fe39842fc41f82a1ecd699e107160701fa23db03f227f8a4548a849"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-7.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "0073bd12e43f62ec9d9eff9d5b60e1d75fae13808e6f7b99302e43512b105f18"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-8.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "6a060434bf30306b738e42b1d5d547f088930072cd815fb57b2c0e32d6ac1407"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-9.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "5805cac6817a67cbdeebcfc3a5e921b48c01bb975ade79861ff1056144b10945"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-1.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "eb7875a5329267c80667b6f968da55da781befb4da6db7e7ba89171e1822d6fe"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-10.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "ffe2e794c9484f8735d4f72cd35d7be03d9c3a4ce9b7d7b82a85471db5624933"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-2.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "bf1bc32d54c8644882c7539ebdb022e24f798baf2e86fe6210cb59a963f209b8"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-3.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "66473761e2bafd621f4a2e2f3984d912185d7089c80657d2e319cb3e0633fae4"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-4.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "5e84a06b8f5af5e2c6168fcd0db0eb5c559ff8f162e30f097f08bc82656b0c9d"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-5.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "77a4a7c752be38bb655c47cb545299d335343cd209d9ba959613c9fe77fda9b7"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-6.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "83576b383090619efeede89bf5d010223a759a8b525fad144b0c5dfa4a75d824"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-7.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "db6c16ae91749b407e580e59294e744c7f0ab999b31fdaeacb8cc1cd98c5366a"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-8.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "c5c4894aa0ccb7fc989df633449229aa152d3d24621e2b84b0e373cfb6e35ed5"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-9.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "4c5d4ef56bec3e60375c059416b5fef8bc9dc963461f111a40d6700809f24f51"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-1.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "d77a03824414adcc02a5f4bee794f648c448cf7bf370bacee3449046910afbca"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-10.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "d34e9d1ed97d4998259c8f207789a0f52083f3d9038751fd90921962a8c21014"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-2.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "19bdfad650e23d4e42238d620c88cd80e6272d41088d591c2fe54cd49aaedf4a"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-3.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "728733fb96bf7f0d030943a7302363e9e6aac43d8d853719ca548a2d7ff4e5bf"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-4.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "908ad15f82590ed2410c2b965cec9fda66fef077036369c6a8c840634bd226b7"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-5.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "90870eb106f1dfa3d61f67324f6de3dbde983f2021a01b090d12d9dff83ed436"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-6.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "a3bddbc697a39ef83217918760309f90655ec45930702fb3a5f73eeb33b16129"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-7.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "77d741ded9266e08ae02da00688d0edaacb817b74e36bb9336bc2d20dedd7fe4"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-8.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "f223deb256f7d0b16e3ad20d077a1952470b2ce9d0e121683ee9c071a861b8ab"
+    },
+    {
+      "path": "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-9.png",
+      "sourceDimensions": [
+        1254,
+        1254
+      ],
+      "beforeIosMax": 2048,
+      "afterIosMax": 512,
+      "beforeAstcBaseBytes": 1577536,
+      "afterAstcBaseBytes": 262144,
+      "reasons": [
+        "iOS ASTC 4x4, max 512"
+      ],
+      "sourceSha256": "ea237a1aa17a71e203a02882b4a0b369be05aed6d04942603aa06fa479366c2c"
+    }
+  ],
+  "editedFiles": [
+    "Assets/Editor/RepairSettingsVisuals.cs",
+    "Assets/Resources/Mobile/Entry/Button-Login-Native.png.meta",
+    "Assets/Resources/Mobile/Entry/Button-Register-Native.png.meta",
+    "Assets/Resources/Mobile/UI/Buttons/Button-Equip.png.meta",
+    "Assets/Resources/Mobile/UI/Buttons/Button-Equipped.png.meta",
+    "Assets/Resources/Mobile/UI/Enhancement/Button-Enhance.png.meta",
+    "Assets/Resources/Mobile/UI/Enhancement/Button-StarUpgrade.png.meta",
+    "Assets/Resources/Mobile/UI/Enhancement/Equipment-Card.png.meta",
+    "Assets/Resources/Mobile/UI/Mail/Mail-Claim-All.png.meta",
+    "Assets/Resources/Mobile/UI/Mail/Mail-Delete-Read.png.meta",
+    "Assets/Resources/Mobile/UI/Mail/Mail-Divider.png.meta",
+    "Assets/Resources/Mobile/UI/Mail/Mail-Envelope-Read.png.meta",
+    "Assets/Resources/Mobile/UI/Mail/Mail-Envelope-Unread.png.meta",
+    "Assets/Resources/Mobile/UI/Mail/Mail-Panel.png.meta",
+    "Assets/Resources/Mobile/UI/Mail/Mail-Row-Read.png.meta",
+    "Assets/Resources/Mobile/UI/Mail/Mail-Row-Unread.png.meta",
+    "Assets/Resources/Mobile/UI/Mail/Mail-Title.png.meta",
+    "Assets/Resources/Mobile/UI/Mentorship/Mentorship-Buff.png.meta",
+    "Assets/Resources/Mobile/UI/Mentorship/Mentorship-Card.png.meta",
+    "Assets/Resources/Mobile/UI/Mentorship/Mentorship-Header.png.meta",
+    "Assets/Resources/Mobile/UI/MenuIcons/Icon-Mentorship.png.meta",
+    "Assets/Resources/Mobile/UI/MenuIcons/Icon-Shop.png.meta",
+    "Assets/Resources/Mobile/UI/Mounts/Mount-Set-Card.png.meta",
+    "Assets/Resources/Mobile/UI/Quests/Quest-Detail-Panel.png.meta",
+    "Assets/Resources/Mobile/UI/Quests/Quest-Panel.png.meta",
+    "Assets/Resources/Mobile/UI/Settings/Settings-Checkbox-Unchecked.png.meta",
+    "Assets/Resources/Mobile/UI/Settings/Settings-Knob.png.meta",
+    "Assets/Resources/Mobile/UI/Settings/Settings-Logout.png.meta",
+    "Assets/Resources/Mobile/UI/Settings/Settings-Redeem.png.meta",
+    "Assets/Resources/Mobile/UI/Shop/Currency-Contribution.png.meta",
+    "Assets/Resources/Mobile/UI/Shop/Currency-Copper.png.meta",
+    "Assets/Resources/Mobile/UI/Shop/Currency-Honor.png.meta",
+    "Assets/Resources/Mobile/UI/Shop/Currency-SpiritStone.png.meta",
+    "Assets/Resources/Mobile/UI/Shop/Shop-Item-Card.png.meta",
+    "Assets/Resources/Mobile/UI/Shop/Shop-Tab-Normal.png.meta",
+    "Assets/Resources/Mobile/UI/Shop/Shop-Tab-Selected.png.meta",
+    "Assets/Resources/Mobile/UI/Shop/Shop-Title.png.meta",
+    "Assets/Resources/Mobile/UI/Skills/Banners/DanHoaSkillBanner.png.meta",
+    "Assets/Resources/Mobile/UI/Skills/Banners/ThanhDiemSkillBanner.png.meta",
+    "Assets/Resources/Mobile/UI/Skills/Skill-Card.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-1.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-10.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-2.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-3.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-4.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-5.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-6.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-7.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-8.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-9.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-1.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-10.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-2.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-3.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-4.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-5.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-6.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-7.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-8.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-9.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-1.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-10.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-2.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-3.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-4.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-5.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-6.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-7.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-8.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-9.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-1.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-10.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-2.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-3.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-4.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-5.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-6.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-7.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-8.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-9.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-1.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-10.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-2.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-3.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-4.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-5.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-6.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-7.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-8.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-9.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-1.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-10.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-2.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-3.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-4.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-5.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-6.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-7.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-8.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-9.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-1.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-10.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-2.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-3.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-4.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-5.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-6.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-7.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-8.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-9.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-1.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-10.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-2.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-3.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-4.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-5.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-6.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-7.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-8.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-9.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-1.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-10.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-2.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-3.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-4.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-5.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-6.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-7.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-8.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-9.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-1.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-10.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-2.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-3.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-4.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-5.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-6.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-7.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-8.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-9.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-1.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-10.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-2.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-3.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-4.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-5.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-6.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-7.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-8.png.meta",
+    "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-9.png.meta"
+  ],
+  "sourceBytesArchived": 150433374,
+  "settingsEditorPixelDecodePatched": true,
+  "excluded": [],
+  "measurementNote": "ASTC base estimates exclude mipmaps and are not IPA size or simultaneous GPU residency."
+}

@@ -1,0 +1,89 @@
+{
+  "implemented": true,
+  "clientSource": "C:/Users/Admin/Ghep doi tik tok",
+  "serverLive": true,
+  "serverTestsPassed": 35,
+  "assetTestsPassed": 4,
+  "clientPolicyTests": [
+    "durable original request survives uncertain retry",
+    "completed request gets new ID",
+    "only matching confirmation clears pending intent",
+    "XP pulses conserve confirmed totals and handle resets/invalid values"
+  ],
+  "runtimeAndEditorCompile": {
+    "errors": 0,
+    "warnings": 0,
+    "engine": "6000.6.7f1",
+    "mode": "isolated full C# compile from installed sources"
+  },
+  "assets": {
+    "ok": true,
+    "errors": [],
+    "remainingMetaCount": 903,
+    "resourcePngCount": 450,
+    "missingIosOverrides": [],
+    "sourceBytesArchived": 150433374,
+    "sourceMiBArchived": 143.46,
+    "sourcePixelsPreserved": true
+  },
+  "editorSafety": {
+    "filesChanged": 36,
+    "automaticWriteHooksRemoved": 52,
+    "backupsBeforeExplicitMaintenance": true
+  },
+  "serverPostDeploy": {
+    "services": "both active",
+    "website": 200,
+    "unauthenticatedCharacterApi": 401,
+    "unauthenticatedProgressApi": 401,
+    "syncRejectionsObserved": 0,
+    "databaseLockedErrorsObserved": 0,
+    "readSmokeDisconnects": 2
+  },
+  "preserved": [
+    "original PNG pixels",
+    "active 4K video",
+    "spirit FX quality",
+    "native authored scene UI"
+  ],
+  "requiresNewClientBuild": true,
+  "ipaSizeMeasured": false,
+  "deviceFpsMeasured": false,
+  "backups": [
+    "C:/Users/Admin/Documents/VoCucTienGioi-OptimizationBackup-20261123-Code",
+    "C:/Users/Admin/Documents/VoCucTienGioi-OptimizationBackup-20261123-Assets"
+  ],
+  "serverDeployment": {
+    "backup": "/home/ec2-user/.private/game-backups/optimization-20261123-120733",
+    "databases": {
+      "accounts.sqlite3": {
+        "bytes": 18948096,
+        "integrity": "ok",
+        "restore": "ok",
+        "tables": 20
+      },
+      "progress.sqlite3": {
+        "bytes": 2187264,
+        "integrity": "ok",
+        "restore": "ok",
+        "tables": 22
+      }
+    },
+    "runtime": {
+      "/home/ec2-user/sect-website/server.py": "e6d0ad30f8b1351db88e93c07aef2a1fa56eaa55f789d95eca220f0779665c3c",
+      "/home/ec2-user/cultivation-server/server.py": "a6224724602676aede826454de07e7f286db7d5443b9df0a7fe54d3ae0fc0dde",
+      "/home/ec2-user/sect-website/server_safety.py": "3cb578577972dfa1fd2d5d7da092b47cc4d33da3739c2cd045fad38d309e3263",
+      "/home/ec2-user/cultivation-server/server_safety.py": "3cb578577972dfa1fd2d5d7da092b47cc4d33da3739c2cd045fad38d309e3263"
+    },
+    "services": {
+      "sect-website.service": "active",
+      "cultivation-progress.service": "active"
+    },
+    "http": {
+      "http://127.0.0.1:8768/": 200,
+      "http://127.0.0.1:8768/api/mobile/character": 401,
+      "https://tutienonline.peacee1.io.vn/": 200
+    },
+    "success": true
+  }
+}

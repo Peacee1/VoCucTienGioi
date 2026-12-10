@@ -1,0 +1,938 @@
+fileFormatVersion: 2
+guid: 12b6b229a7828ba48994a6f528b24ba3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7374289821487180907
+    second: BacDauKyLan_0
+  - first:
+      213: -5655567033032226698
+    second: BacDauKyLan_1
+  - first:
+      213: 1556310479665628555
+    second: BacDauKyLan_2
+  - first:
+      213: 6187023384101963189
+    second: BacDauKyLan_3
+  - first:
+      213: -535895143349366053
+    second: BacDauKyLan_4
+  - first:
+      213: -9001537131611975843
+    second: BacDauKyLan_5
+  - first:
+      213: -5143349704488114406
+    second: BacDauKyLan_6
+  - first:
+      213: -2551165409375943665
+    second: BacDauKyLan_7
+  - first:
+      213: 464442042129283028
+    second: BacDauKyLan_8
+  - first:
+      213: -5356618512888524952
+    second: BacDauKyLan_9
+  - first:
+      213: 5358324854402590189
+    second: BacDauKyLan_10
+  - first:
+      213: -4861226104633871245
+    second: BacDauKyLan_11
+  - first:
+      213: -3039265082365059188
+    second: BacDauKyLan_12
+  - first:
+      213: 7482948054843401719
+    second: BacDauKyLan_13
+  - first:
+      213: -4326706673368533964
+    second: BacDauKyLan_14
+  - first:
+      213: 709313353167454837
+    second: BacDauKyLan_15
+  - first:
+      213: 8304408390978609127
+    second: BacDauKyLan_16
+  - first:
+      213: -2137594602631063528
+    second: BacDauKyLan_17
+  - first:
+      213: 7346191908488877528
+    second: BacDauKyLan_18
+  - first:
+      213: -119665420374684622
+    second: BacDauKyLan_19
+  - first:
+      213: -6257292861654418125
+    second: BacDauKyLan_20
+  - first:
+      213: -2225876333255048662
+    second: BacDauKyLan_21
+  - first:
+      213: 5242868713277912020
+    second: BacDauKyLan_22
+  - first:
+      213: -3627849850873205923
+    second: BacDauKyLan_23
+  - first:
+      213: 6187431168357570640
+    second: BacDauKyLan_24
+  - first:
+      213: 1565056426903482837
+    second: BacDauKyLan_25
+  - first:
+      213: -5904173491581602392
+    second: BacDauKyLan_26
+  - first:
+      213: -4158525612629673845
+    second: BacDauKyLan_27
+  - first:
+      213: -8953110087792397554
+    second: BacDauKyLan_28
+  - first:
+      213: 5071748006064820056
+    second: BacDauKyLan_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BacDauKyLan_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 23
+        width: 1239
+        height: 1228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ca580a58db65660800000000000000
+      internalID: 7374289821487180907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_1
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 1239
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67844b87fb36381b0800000000000000
+      internalID: -5655567033032226698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_2
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 1187
+        width: 35
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8500b4b220299510800000000000000
+      internalID: 1556310479665628555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_3
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 1219
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b5ce62dcf8bcd550800000000000000
+      internalID: 6187023384101963189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_4
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 1213
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd2ddc7d43e1098f0800000000000000
+      internalID: -535895143349366053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_5
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 1211
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f87c5cbad141380800000000000000
+      internalID: -9001537131611975843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_6
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1209
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a172064c1b62f98b0800000000000000
+      internalID: -5143349704488114406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_7
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 1154
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0402eaa390789cd0800000000000000
+      internalID: -2551165409375943665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_8
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 1183
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d77fdb9397027600800000000000000
+      internalID: 464442042129283028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_9
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 1189
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f8ff5d7d779a5b0800000000000000
+      internalID: -5356618512888524952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_10
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1017
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de520d1c0189c5a40800000000000000
+      internalID: 5358324854402590189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_11
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 900
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374317c1d94798cb0800000000000000
+      internalID: -4861226104633871245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_12
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 899
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8fd163a28c52d5d0800000000000000
+      internalID: -3039265082365059188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_13
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 352
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f524a90c95c8d760800000000000000
+      internalID: 7482948054843401719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_14
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 363
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4347e86543374f3c0800000000000000
+      internalID: -4326706673368533964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_15
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 331
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 572ccf19cbcf7d900800000000000000
+      internalID: 709313353167454837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_16
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 335
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ef9d06de6f2f3370800000000000000
+      internalID: 8304408390978609127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_17
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 337
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 818126cc80db552e0800000000000000
+      internalID: -2137594602631063528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_18
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 23
+        width: 53
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d514557e9ae2f560800000000000000
+      internalID: 7346191908488877528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_19
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 57
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c4ba62fecd65ef0800000000000000
+      internalID: -119665420374684622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_20
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 41
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33d308d7b41a929a0800000000000000
+      internalID: -6257292861654418125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_21
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 55
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a224262a4491c11e0800000000000000
+      internalID: -2225876333255048662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_22
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 45
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d370fa115962c840800000000000000
+      internalID: 5242868713277912020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_23
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 55
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5baf3428c947adc0800000000000000
+      internalID: -3627849850873205923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_24
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 53
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058122e7ddb2ed550800000000000000
+      internalID: 6187431168357570640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_25
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 41
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1360b378238b510800000000000000
+      internalID: 1565056426903482837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_26
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 55
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a53006bd79201ea0800000000000000
+      internalID: -5904173491581602392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_27
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 55
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8838d5fcf2f946c0800000000000000
+      internalID: -4158525612629673845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_28
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 37
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e03fa2e8fc920c380800000000000000
+      internalID: -8953110087792397554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BacDauKyLan_29
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 43
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f0ac3b0f7726640800000000000000
+      internalID: 5071748006064820056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BacDauKyLan_0: 7374289821487180907
+      BacDauKyLan_1: -5655567033032226698
+      BacDauKyLan_10: 5358324854402590189
+      BacDauKyLan_11: -4861226104633871245
+      BacDauKyLan_12: -3039265082365059188
+      BacDauKyLan_13: 7482948054843401719
+      BacDauKyLan_14: -4326706673368533964
+      BacDauKyLan_15: 709313353167454837
+      BacDauKyLan_16: 8304408390978609127
+      BacDauKyLan_17: -2137594602631063528
+      BacDauKyLan_18: 7346191908488877528
+      BacDauKyLan_19: -119665420374684622
+      BacDauKyLan_2: 1556310479665628555
+      BacDauKyLan_20: -6257292861654418125
+      BacDauKyLan_21: -2225876333255048662
+      BacDauKyLan_22: 5242868713277912020
+      BacDauKyLan_23: -3627849850873205923
+      BacDauKyLan_24: 6187431168357570640
+      BacDauKyLan_25: 1565056426903482837
+      BacDauKyLan_26: -5904173491581602392
+      BacDauKyLan_27: -4158525612629673845
+      BacDauKyLan_28: -8953110087792397554
+      BacDauKyLan_29: 5071748006064820056
+      BacDauKyLan_3: 6187023384101963189
+      BacDauKyLan_4: -535895143349366053
+      BacDauKyLan_5: -9001537131611975843
+      BacDauKyLan_6: -5143349704488114406
+      BacDauKyLan_7: -2551165409375943665
+      BacDauKyLan_8: 464442042129283028
+      BacDauKyLan_9: -5356618512888524952
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

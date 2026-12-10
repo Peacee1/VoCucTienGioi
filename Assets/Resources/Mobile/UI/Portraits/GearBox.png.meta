@@ -1,0 +1,873 @@
+fileFormatVersion: 2
+guid: d23e50fc465644940abc158d00c03700
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8376734874610666373
+    second: GearBox_0
+  - first:
+      213: -4744288063292768693
+    second: GearBox_1
+  - first:
+      213: -8982269504148684938
+    second: GearBox_2
+  - first:
+      213: 9069665970160524868
+    second: GearBox_3
+  - first:
+      213: -3973858602662279929
+    second: GearBox_4
+  - first:
+      213: 8798989040172931878
+    second: GearBox_5
+  - first:
+      213: -7579611165262451999
+    second: GearBox_6
+  - first:
+      213: -3892447499489398739
+    second: GearBox_7
+  - first:
+      213: 6156795812203576443
+    second: GearBox_8
+  - first:
+      213: -3934060208255217437
+    second: GearBox_9
+  - first:
+      213: 3473263496115459679
+    second: GearBox_10
+  - first:
+      213: 8163691112196168492
+    second: GearBox_11
+  - first:
+      213: 6291755551916428434
+    second: GearBox_12
+  - first:
+      213: 474985167756853037
+    second: GearBox_13
+  - first:
+      213: 3211762674027811697
+    second: GearBox_14
+  - first:
+      213: -7763694727498748568
+    second: GearBox_15
+  - first:
+      213: -7387745497458652145
+    second: GearBox_16
+  - first:
+      213: -7174114592069246465
+    second: GearBox_17
+  - first:
+      213: -2408500986658697580
+    second: GearBox_18
+  - first:
+      213: -4220204090785537074
+    second: GearBox_19
+  - first:
+      213: 6816319705160239293
+    second: GearBox_20
+  - first:
+      213: -2240799780777845176
+    second: GearBox_21
+  - first:
+      213: -5335423225118216817
+    second: GearBox_22
+  - first:
+      213: -281141107106105543
+    second: GearBox_23
+  - first:
+      213: -1849463612631486143
+    second: GearBox_24
+  - first:
+      213: -8771961397604162032
+    second: GearBox_25
+  - first:
+      213: -7757788581903230385
+    second: GearBox_26
+  - first:
+      213: 5602928288733691913
+    second: GearBox_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 1
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GearBox_0
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1230
+        width: 45
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b74743d630cdfbb80800000000000000
+      internalID: -8376734874610666373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GearBox_1
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 1221
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4efe4b8427e82eb0800000000000000
+      internalID: -4744288063292768693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GearBox_2
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 1224
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67fb460e971985380800000000000000
+      internalID: -8982269504148684938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GearBox_3
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 1217
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44eddde852deddd70800000000000000
+      internalID: 9069665970160524868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GearBox_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1237
+        height: 1221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7054fa0c7a40ad8c0800000000000000
+      internalID: -3973858602662279929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GearBox_5
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 1211
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b101ab9e94c1a70800000000000000
+      internalID: 8798989040172931878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GearBox_6
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 1173
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea62febdcfcfc690800000000000000
+      internalID: -7579611165262451999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GearBox_7
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 1175
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20b31e4f9f3bf9c0800000000000000
+      internalID: -3892447499489398739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GearBox_8
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 1159
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7cb10dcb25517550800000000000000
+      internalID: 6156795812203576443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GearBox_9
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 1151
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e0d2f985196769c0800000000000000
+      internalID: -3934060208255217437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GearBox_10
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 117
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f561b416fb2833030800000000000000
+      internalID: 3473263496115459679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GearBox_11
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 106
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b577e30d14b4170800000000000000
+      internalID: 8163691112196168492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GearBox_12
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 79
+        width: 59
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c029dd65ec05750800000000000000
+      internalID: 6291755551916428434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GearBox_13
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 98
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2ff9b55e7c779600800000000000000
+      internalID: 474985167756853037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GearBox_14
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 112
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1735948a229729c20800000000000000
+      internalID: 3211762674027811697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GearBox_15
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 101
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d2dd677c0d14490800000000000000
+      internalID: -7763694727498748568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GearBox_16
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 109
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0c4cfcac94797990800000000000000
+      internalID: -7387745497458652145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GearBox_17
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 77
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff124c1e9cc607c90800000000000000
+      internalID: -7174114592069246465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GearBox_18
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 73
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ec7090d19439ed0800000000000000
+      internalID: -2408500986658697580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GearBox_19
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 61
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec3e3113db2de65c0800000000000000
+      internalID: -4220204090785537074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GearBox_20
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 77
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8429d48ae689e50800000000000000
+      internalID: 6816319705160239293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GearBox_21
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 45
+        width: 49
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e96fdb87417e0e0800000000000000
+      internalID: -2240799780777845176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GearBox_22
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 71
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8da57458d4c4f5b0800000000000000
+      internalID: -5335423225118216817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GearBox_23
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 47
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9373e2317af291cf0800000000000000
+      internalID: -281141107106105543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GearBox_24
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 43
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141f618a4a26556e0800000000000000
+      internalID: -1849463612631486143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GearBox_25
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 33
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0166d50b59bb34680800000000000000
+      internalID: -8771961397604162032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GearBox_26
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 16
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4a9315236cc65490800000000000000
+      internalID: -7757788581903230385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GearBox_27
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 11
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90085ffc79991cd40800000000000000
+      internalID: 5602928288733691913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GearBox_0: -8376734874610666373
+      GearBox_1: -4744288063292768693
+      GearBox_10: 3473263496115459679
+      GearBox_11: 8163691112196168492
+      GearBox_12: 6291755551916428434
+      GearBox_13: 474985167756853037
+      GearBox_14: 3211762674027811697
+      GearBox_15: -7763694727498748568
+      GearBox_16: -7387745497458652145
+      GearBox_17: -7174114592069246465
+      GearBox_18: -2408500986658697580
+      GearBox_19: -4220204090785537074
+      GearBox_2: -8982269504148684938
+      GearBox_20: 6816319705160239293
+      GearBox_21: -2240799780777845176
+      GearBox_22: -5335423225118216817
+      GearBox_23: -281141107106105543
+      GearBox_24: -1849463612631486143
+      GearBox_25: -8771961397604162032
+      GearBox_26: -7757788581903230385
+      GearBox_27: 5602928288733691913
+      GearBox_3: 9069665970160524868
+      GearBox_4: -3973858602662279929
+      GearBox_5: 8798989040172931878
+      GearBox_6: -7579611165262451999
+      GearBox_7: -3892447499489398739
+      GearBox_8: 6156795812203576443
+      GearBox_9: -3934060208255217437
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

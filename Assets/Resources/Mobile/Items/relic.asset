@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3b8578b3b7fdd747831ccd3f3cf3f5c, type: 3}
+  m_Name: relic
+  m_EditorClassIdentifier: 
+  displayName: "H\u1ED9p ph\xE1p b\u1EA3o"
+  sprite: {fileID: -8568277785582624613, guid: 4bfeab9e196c9d542969ca1d495d3812, type: 3}
+  icon: {fileID: 2800000, guid: 4bfeab9e196c9d542969ca1d495d3812, type: 3}
+  tier: 1
+  itemType: "H\u1ED9p v\xE0 r\u01B0\u01A1ng"
+  description: "M\u1EDF \u0111\u1EC3 nh\u1EADn ph\xE1p b\u1EA3o."

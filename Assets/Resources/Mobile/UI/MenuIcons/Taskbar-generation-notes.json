@@ -1,0 +1,13 @@
+{
+  "generator": "built-in image generation",
+  "style": "2D xianxia manhua; thin dark outlines; clean cel shaded blocks; transparent background; no circular outer badge; separate labels in scene",
+  "icons": {
+    "Character": "exec-be6ab10a-e33d-4c63-ac88-da0faab9003f.png",
+    "Inventory": "exec-2ec79004-8f6f-4033-a813-8d6ca73e174f.png",
+    "Skills": "exec-fe1e452d-c106-4484-93aa-3af2209a83db.png",
+    "Enhancement": "exec-e12f2323-bb02-45f5-af76-f61cda833708.png",
+    "CrystalArray": "exec-26125fa5-2ce4-4501-96ae-eb792fd6abf3.png",
+    "Sect": "exec-738df700-47be-4e0f-b251-153354c324ae.png"
+  },
+  "characterRevision": "Added pale gold-white head halo and cyan spirit energy ribbons around the seated cultivator, retaining the same face and clothing."
+}

@@ -1,0 +1,114 @@
+{
+  "InventorySlot-Cam.png": {
+    "size": [
+      1254,
+      1254
+    ],
+    "cornerAlpha": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "innerAlphaRange": [
+      249,
+      253
+    ]
+  },
+  "InventorySlot-Do.png": {
+    "size": [
+      1254,
+      1254
+    ],
+    "cornerAlpha": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "innerAlphaRange": [
+      245,
+      253
+    ]
+  },
+  "InventorySlot-Lam.png": {
+    "size": [
+      1254,
+      1254
+    ],
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "innerAlphaRange": [
+      250,
+      253
+    ]
+  },
+  "InventorySlot-Luc.png": {
+    "size": [
+      1254,
+      1254
+    ],
+    "cornerAlpha": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "innerAlphaRange": [
+      248,
+      253
+    ]
+  },
+  "InventorySlot-Tim.png": {
+    "size": [
+      1254,
+      1254
+    ],
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "innerAlphaRange": [
+      250,
+      253
+    ]
+  },
+  "InventorySlot-Vang.png": {
+    "size": [
+      1254,
+      1254
+    ],
+    "cornerAlpha": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "innerAlphaRange": [
+      249,
+      253
+    ]
+  },
+  "InventorySlot-Xam.png": {
+    "size": [
+      1254,
+      1254
+    ],
+    "cornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "innerAlphaRange": [
+      251,
+      253
+    ]
+  }
+}

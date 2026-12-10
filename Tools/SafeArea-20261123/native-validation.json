@@ -1,0 +1,439 @@
+{
+  "project": "C:/Users/Admin/Ghep doi tik tok",
+  "createdAt": "2026-11-23T13:16:13.950Z",
+  "files": [
+    {
+      "path": "Assets/Scenes/Mobile/MobileEntry.unity",
+      "baselineSha256": "b500f0255fc4a860df498001f90b1c56d64bd4fe2062c5c9a781f855ecc5e4b1",
+      "stagedSha256": "766e78f6a1a9cc1fd743479da96a4a9c2f0a05e114fbdf8693e406b090da1d0c",
+      "newLocalFileIds": [
+        "9711230000000"
+      ],
+      "baselineUnresolvedLocalReferences": [],
+      "stagedUnresolvedLocalReferences": [],
+      "actions": [
+        {
+          "action": "attachSafeArea",
+          "gameObject": "107922344",
+          "rect": "107922345",
+          "component": "9711230000000"
+        }
+      ]
+    },
+    {
+      "path": "Assets/Scenes/Mobile/KhuTapDich.unity",
+      "baselineSha256": "a13a51d7d7cedce3452ca72840e3b06133cf43c8af72e6725217a93966995f06",
+      "stagedSha256": "810601d615bb4126e35db42b7709f171ca76ddbd5821390a2aa66c8f9e866438",
+      "newLocalFileIds": [
+        "9711230000001",
+        "9711230000002",
+        "9711230000003",
+        "9711230000004",
+        "9711230000005",
+        "9711230000006",
+        "9711230000007",
+        "9711230000008",
+        "9711230000009"
+      ],
+      "baselineUnresolvedLocalReferences": [],
+      "stagedUnresolvedLocalReferences": [],
+      "actions": [
+        {
+          "action": "configureFitter",
+          "gameObject": "2200000012",
+          "rect": "2200000013",
+          "component": "2200004333",
+          "designSize": [
+            430,
+            932
+          ],
+          "padding": 0,
+          "motionDisabled": 0
+        },
+        {
+          "action": "configureFitter",
+          "gameObject": "2200000241",
+          "rect": "2200000242",
+          "component": "2200004334",
+          "designSize": [
+            430,
+            932
+          ],
+          "padding": 0,
+          "motionDisabled": 0
+        },
+        {
+          "action": "configureFitter",
+          "gameObject": "2200000721",
+          "rect": "2200000722",
+          "component": "2200004335",
+          "designSize": [
+            430,
+            932
+          ],
+          "padding": 0,
+          "motionDisabled": 0
+        },
+        {
+          "action": "configureFitter",
+          "gameObject": "2200001201",
+          "rect": "2200001202",
+          "component": "2200004336",
+          "designSize": [
+            430,
+            932
+          ],
+          "padding": 0,
+          "motionDisabled": 0
+        },
+        {
+          "action": "configureFitter",
+          "gameObject": "2200001681",
+          "rect": "2200001682",
+          "component": "2200004337",
+          "designSize": [
+            430,
+            932
+          ],
+          "padding": 0,
+          "motionDisabled": 0
+        },
+        {
+          "action": "configureFitter",
+          "gameObject": "2200002161",
+          "rect": "2200002162",
+          "component": "2200004338",
+          "designSize": [
+            430,
+            932
+          ],
+          "padding": 0,
+          "motionDisabled": 0
+        },
+        {
+          "action": "configureFitter",
+          "gameObject": "2200002641",
+          "rect": "2200002642",
+          "component": "2200004339",
+          "designSize": [
+            430,
+            932
+          ],
+          "padding": 0,
+          "motionDisabled": 0
+        },
+        {
+          "action": "configureFitter",
+          "gameObject": "2200003121",
+          "rect": "2200003122",
+          "component": "2200004340",
+          "designSize": [
+            430,
+            932
+          ],
+          "padding": 0,
+          "motionDisabled": 0
+        },
+        {
+          "action": "configureFitter",
+          "gameObject": "2200003218",
+          "rect": "2200003219",
+          "component": "2200004341",
+          "designSize": [
+            430,
+            932
+          ],
+          "padding": 0,
+          "motionDisabled": 0
+        },
+        {
+          "action": "configureFitter",
+          "gameObject": "2200003698",
+          "rect": "2200003699",
+          "component": "2200004342",
+          "designSize": [
+            430,
+            932
+          ],
+          "padding": 0,
+          "motionDisabled": 0
+        },
+        {
+          "action": "configureFitter",
+          "gameObject": "2200003735",
+          "rect": "2200003736",
+          "component": "2200004343",
+          "designSize": [
+            430,
+            932
+          ],
+          "padding": 0,
+          "motionDisabled": 0
+        },
+        {
+          "action": "configureFitter",
+          "gameObject": "9400000010",
+          "rect": "9400000011",
+          "component": "9400000014",
+          "designSize": [
+            430,
+            932
+          ],
+          "padding": 0,
+          "motionDisabled": 1
+        },
+        {
+          "action": "configureFitter",
+          "gameObject": "303933311702652324",
+          "rect": "303933311702652331",
+          "component": "303933311702652330",
+          "designSize": [
+            430,
+            932
+          ],
+          "padding": 0,
+          "motionDisabled": 0
+        },
+        {
+          "action": "configureFitter",
+          "gameObject": "3172599964326614420",
+          "rect": "3172599964326614427",
+          "component": "3172599964326614426",
+          "designSize": [
+            430,
+            932
+          ],
+          "padding": 0,
+          "motionDisabled": 0
+        },
+        {
+          "action": "configureFitter",
+          "gameObject": "8456888960612216917",
+          "rect": "8456888960612216922",
+          "component": "8456888960612216923",
+          "designSize": [
+            430,
+            932
+          ],
+          "padding": 0,
+          "motionDisabled": 0
+        },
+        {
+          "action": "attachSafeArea",
+          "gameObject": "2200004214",
+          "rect": "2200004215",
+          "component": "9711230000001"
+        },
+        {
+          "action": "authorSafeWrapper",
+          "parentRect": "1872272540",
+          "childRect": "804441275",
+          "gameObject": "9711230000002",
+          "rect": "9711230000003",
+          "component": "9711230000004"
+        },
+        {
+          "action": "authorSafeWrapper",
+          "parentRect": "2200004308",
+          "childRect": "2200004313",
+          "gameObject": "9711230000005",
+          "rect": "9711230000006",
+          "component": "9711230000007"
+        },
+        {
+          "action": "attachFitter",
+          "gameObject": "2100000012",
+          "rect": "2100000013",
+          "component": "9711230000008",
+          "designSize": [
+            430,
+            932
+          ],
+          "padding": 0,
+          "motionDisabled": 0
+        },
+        {
+          "action": "attachFitter",
+          "gameObject": "599561238",
+          "rect": "599561239",
+          "component": "9711230000009",
+          "designSize": [
+            430,
+            680
+          ],
+          "padding": 0,
+          "motionDisabled": 0
+        },
+        {
+          "action": "moveFullbleedBackground",
+          "rect": "3172599964326614424",
+          "fromRect": "3172599964326614427",
+          "toRect": "3172599964326614417"
+        },
+        {
+          "action": "moveFullbleedBackground",
+          "rect": "8456888960612216921",
+          "fromRect": "8456888960612216922",
+          "toRect": "8456888960612216912"
+        }
+      ]
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Equipment/EquipmentPageTemplate.prefab",
+      "baselineSha256": "e06f9cd40d02afd4e62701c828de8714ce943618cc5ba7071c223f07727d6280",
+      "stagedSha256": "4bf282ef7a548f596637c8f4cc92ad5abbd6204fdc2ba2709521b0c1cedbcfff",
+      "newLocalFileIds": [],
+      "baselineUnresolvedLocalReferences": [],
+      "stagedUnresolvedLocalReferences": [],
+      "actions": [
+        {
+          "action": "configureFitter",
+          "gameObject": "2200000241",
+          "rect": "2200000242",
+          "component": "2200004334",
+          "designSize": [
+            430,
+            932
+          ],
+          "padding": 0,
+          "motionDisabled": 0
+        }
+      ]
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Crystals/CrystalPageTemplate.prefab",
+      "baselineSha256": "b50605e1972b73cfc6fb2cf673c2bf79041d1bc0c76f12a369ebd423b32a7f0b",
+      "stagedSha256": "200ae29a9358889b1af7c537787488fc914c5253e8a50d78ff9a4fa28e6ea489",
+      "newLocalFileIds": [],
+      "baselineUnresolvedLocalReferences": [],
+      "stagedUnresolvedLocalReferences": [],
+      "actions": [
+        {
+          "action": "configureFitter",
+          "gameObject": "2200003735",
+          "rect": "2200003736",
+          "component": "2200004343",
+          "designSize": [
+            430,
+            932
+          ],
+          "padding": 0,
+          "motionDisabled": 0
+        }
+      ]
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Mail/MailPanel.prefab",
+      "baselineSha256": "813c56480f18178555b64eda302efe5a3f54c6d5f630e8cd7e5f89ca2f864d88",
+      "stagedSha256": "0c2146448bd7e6f08b48ad95330257b277454713585a8f6e7de3afcfecfb4053",
+      "newLocalFileIds": [],
+      "baselineUnresolvedLocalReferences": [],
+      "stagedUnresolvedLocalReferences": [],
+      "actions": [
+        {
+          "action": "configureFitter",
+          "gameObject": "9800000007",
+          "rect": "9800000008",
+          "component": "9800000009",
+          "designSize": [
+            430,
+            932
+          ],
+          "padding": 0,
+          "motionDisabled": 0
+        }
+      ]
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Shop/ShopPanel.prefab",
+      "baselineSha256": "557e07126b816076589d8fac72d51fc950b0441b4ceb83da0ec8379027375ede",
+      "stagedSha256": "40d75cca238d4ec774dfed084f5bae93bde1a9714e4ec813ad3bf0fb68a47285",
+      "newLocalFileIds": [],
+      "baselineUnresolvedLocalReferences": [],
+      "stagedUnresolvedLocalReferences": [],
+      "actions": [
+        {
+          "action": "configureFitter",
+          "gameObject": "10000000007",
+          "rect": "10000000008",
+          "component": "10000000009",
+          "designSize": [
+            430,
+            932
+          ],
+          "padding": 0,
+          "motionDisabled": 0
+        },
+        {
+          "action": "moveFullbleedBackground",
+          "rect": "10000000011",
+          "fromRect": "10000000008",
+          "toRect": "10000000002"
+        }
+      ]
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Mentorship/MentorshipPanel.prefab",
+      "baselineSha256": "e538d1f580ccd699a5f56f002bbadd38e00ca2ddbdfa011f617aa7e184b1692c",
+      "stagedSha256": "c6e8c8088c5be7795c3eb0ac38e29c56aaf8f7ca91f6843a533321cd2f508ebe",
+      "newLocalFileIds": [],
+      "baselineUnresolvedLocalReferences": [],
+      "stagedUnresolvedLocalReferences": [],
+      "actions": [
+        {
+          "action": "configureFitter",
+          "gameObject": "19000000007",
+          "rect": "19000000008",
+          "component": "19000000009",
+          "designSize": [
+            430,
+            932
+          ],
+          "padding": 0,
+          "motionDisabled": 0
+        },
+        {
+          "action": "moveFullbleedBackground",
+          "rect": "19000000011",
+          "fromRect": "19000000008",
+          "toRect": "19000000002"
+        }
+      ]
+    },
+    {
+      "path": "Assets/Resources/Mobile/UI/Settings/SettingsPanel.prefab",
+      "baselineSha256": "e12c3aa171229c5ed7508ff83fb100a088f7796327aea1fec738ac0e3ee9c612",
+      "stagedSha256": "fb04a7d473925ded31ba15366019e498707b779ac3b8a96a5e8a53808d8a88df",
+      "newLocalFileIds": [
+        "9711230000010"
+      ],
+      "baselineUnresolvedLocalReferences": [],
+      "stagedUnresolvedLocalReferences": [],
+      "actions": [
+        {
+          "action": "attachFitter",
+          "gameObject": "7615941388539527542",
+          "rect": "7642484618506639922",
+          "component": "9711230000010",
+          "designSize": [
+            430,
+            680
+          ],
+          "padding": 0,
+          "motionDisabled": 0
+        }
+      ]
+    }
+  ],
+  "controlsPreserved": true,
+  "testSummary": [
+    "Assets/Scenes/Mobile/MobileEntry.unity: preserved 55 existing transforms except declared parent/children/background fields; no new unresolved local references.",
+    "Assets/Scenes/Mobile/KhuTapDich.unity: preserved 3024 existing transforms except declared parent/children/background fields; no new unresolved local references.",
+    "Assets/Resources/Mobile/UI/Equipment/EquipmentPageTemplate.prefab: preserved 201 existing transforms except declared parent/children/background fields; no new unresolved local references.",
+    "Assets/Resources/Mobile/UI/Crystals/CrystalPageTemplate.prefab: preserved 221 existing transforms except declared parent/children/background fields; no new unresolved local references.",
+    "Assets/Resources/Mobile/UI/Mail/MailPanel.prefab: preserved 476 existing transforms except declared parent/children/background fields; no new unresolved local references.",
+    "Assets/Resources/Mobile/UI/Shop/ShopPanel.prefab: preserved 114 existing transforms except declared parent/children/background fields; no new unresolved local references.",
+    "Assets/Resources/Mobile/UI/Mentorship/MentorshipPanel.prefab: preserved 74 existing transforms except declared parent/children/background fields; no new unresolved local references.",
+    "Assets/Resources/Mobile/UI/Settings/SettingsPanel.prefab: preserved 63 existing transforms except declared parent/children/background fields; no new unresolved local references."
+  ]
+}

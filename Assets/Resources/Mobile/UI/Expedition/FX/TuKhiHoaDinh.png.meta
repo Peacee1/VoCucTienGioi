@@ -1,0 +1,2303 @@
+fileFormatVersion: 2
+guid: 86c1e42ee6cfce34089056940cb72cbb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7031650327226714918
+    second: TuKhiHoaDinh_0
+  - first:
+      213: -2275328749838175332
+    second: TuKhiHoaDinh_1
+  - first:
+      213: -6097984804057455590
+    second: TuKhiHoaDinh_2
+  - first:
+      213: 4941644010766271351
+    second: TuKhiHoaDinh_3
+  - first:
+      213: 6216712051893348481
+    second: TuKhiHoaDinh_4
+  - first:
+      213: 3506271855953020438
+    second: TuKhiHoaDinh_5
+  - first:
+      213: 9017756288510800156
+    second: TuKhiHoaDinh_6
+  - first:
+      213: -2030469859945841885
+    second: TuKhiHoaDinh_7
+  - first:
+      213: 529894566104022522
+    second: TuKhiHoaDinh_8
+  - first:
+      213: -5885211803188969227
+    second: TuKhiHoaDinh_9
+  - first:
+      213: -1265674444687856837
+    second: TuKhiHoaDinh_10
+  - first:
+      213: -4397248011073283244
+    second: TuKhiHoaDinh_11
+  - first:
+      213: 2600063828403017466
+    second: TuKhiHoaDinh_12
+  - first:
+      213: 430933840385705958
+    second: TuKhiHoaDinh_13
+  - first:
+      213: -2047934694199757017
+    second: TuKhiHoaDinh_14
+  - first:
+      213: 7896974253917243029
+    second: TuKhiHoaDinh_15
+  - first:
+      213: -3939435464807896698
+    second: TuKhiHoaDinh_16
+  - first:
+      213: 8421511574963486617
+    second: TuKhiHoaDinh_17
+  - first:
+      213: 7510214192963823836
+    second: TuKhiHoaDinh_18
+  - first:
+      213: 8543811381718957867
+    second: TuKhiHoaDinh_19
+  - first:
+      213: 9049851735898086094
+    second: TuKhiHoaDinh_20
+  - first:
+      213: 4524636316704022688
+    second: TuKhiHoaDinh_21
+  - first:
+      213: -6143347061078684476
+    second: TuKhiHoaDinh_22
+  - first:
+      213: -5315779092501091702
+    second: TuKhiHoaDinh_23
+  - first:
+      213: -7630305607585614822
+    second: TuKhiHoaDinh_24
+  - first:
+      213: 230649591923506559
+    second: TuKhiHoaDinh_25
+  - first:
+      213: -605997820329176747
+    second: TuKhiHoaDinh_26
+  - first:
+      213: 4901841404909747636
+    second: TuKhiHoaDinh_27
+  - first:
+      213: -6488286509658178748
+    second: TuKhiHoaDinh_28
+  - first:
+      213: -5156532381958103829
+    second: TuKhiHoaDinh_29
+  - first:
+      213: -4907003285226209692
+    second: TuKhiHoaDinh_30
+  - first:
+      213: -1829866731746491104
+    second: TuKhiHoaDinh_31
+  - first:
+      213: 4213417481991919874
+    second: TuKhiHoaDinh_32
+  - first:
+      213: 6418563685283813821
+    second: TuKhiHoaDinh_33
+  - first:
+      213: 5376633805682216434
+    second: TuKhiHoaDinh_34
+  - first:
+      213: 3550284724433432757
+    second: TuKhiHoaDinh_35
+  - first:
+      213: -8799732322022720274
+    second: TuKhiHoaDinh_36
+  - first:
+      213: -3205650000478073516
+    second: TuKhiHoaDinh_37
+  - first:
+      213: 8111134934091509831
+    second: TuKhiHoaDinh_38
+  - first:
+      213: -4081581549158054932
+    second: TuKhiHoaDinh_39
+  - first:
+      213: 3178760073369930436
+    second: TuKhiHoaDinh_40
+  - first:
+      213: -300211669620867749
+    second: TuKhiHoaDinh_41
+  - first:
+      213: -2985654931741873501
+    second: TuKhiHoaDinh_42
+  - first:
+      213: 7081536081726888068
+    second: TuKhiHoaDinh_43
+  - first:
+      213: -5399322859822491595
+    second: TuKhiHoaDinh_44
+  - first:
+      213: 1053290442412771593
+    second: TuKhiHoaDinh_45
+  - first:
+      213: -3951405153472158839
+    second: TuKhiHoaDinh_46
+  - first:
+      213: 1037155305764790075
+    second: TuKhiHoaDinh_47
+  - first:
+      213: -2872068827974539750
+    second: TuKhiHoaDinh_48
+  - first:
+      213: -9037606259768442271
+    second: TuKhiHoaDinh_49
+  - first:
+      213: -6229528167641930858
+    second: TuKhiHoaDinh_50
+  - first:
+      213: 6315866710532217107
+    second: TuKhiHoaDinh_51
+  - first:
+      213: 4515933976150077997
+    second: TuKhiHoaDinh_52
+  - first:
+      213: -7826026432768844477
+    second: TuKhiHoaDinh_53
+  - first:
+      213: 917086026488501708
+    second: TuKhiHoaDinh_54
+  - first:
+      213: -1476674457343873132
+    second: TuKhiHoaDinh_55
+  - first:
+      213: -5251420669780568895
+    second: TuKhiHoaDinh_56
+  - first:
+      213: -3494648830699060304
+    second: TuKhiHoaDinh_57
+  - first:
+      213: 4305560629891717187
+    second: TuKhiHoaDinh_58
+  - first:
+      213: -3938160372073174515
+    second: TuKhiHoaDinh_59
+  - first:
+      213: -6504516231220327937
+    second: TuKhiHoaDinh_60
+  - first:
+      213: -521421459749910300
+    second: TuKhiHoaDinh_61
+  - first:
+      213: 2243105304130000244
+    second: TuKhiHoaDinh_62
+  - first:
+      213: -5615764355250460293
+    second: TuKhiHoaDinh_63
+  - first:
+      213: -3212908865653815844
+    second: TuKhiHoaDinh_64
+  - first:
+      213: -850066016883319702
+    second: TuKhiHoaDinh_65
+  - first:
+      213: -1782793980763523212
+    second: TuKhiHoaDinh_66
+  - first:
+      213: -8343092821718588442
+    second: TuKhiHoaDinh_67
+  - first:
+      213: 996774946838561777
+    second: TuKhiHoaDinh_68
+  - first:
+      213: -1713733226931978639
+    second: TuKhiHoaDinh_69
+  - first:
+      213: 375637514811374244
+    second: TuKhiHoaDinh_70
+  - first:
+      213: -4252359956656092918
+    second: TuKhiHoaDinh_71
+  - first:
+      213: -8045705370617869354
+    second: TuKhiHoaDinh_72
+  - first:
+      213: 5992386983168008970
+    second: TuKhiHoaDinh_73
+  - first:
+      213: -6512345754834808220
+    second: TuKhiHoaDinh_74
+  - first:
+      213: 1914447511086488102
+    second: TuKhiHoaDinh_75
+  - first:
+      213: 3465379080496822467
+    second: TuKhiHoaDinh_76
+  - first:
+      213: -4815057967578614010
+    second: TuKhiHoaDinh_77
+  - first:
+      213: -9088848869139632962
+    second: TuKhiHoaDinh_78
+  - first:
+      213: 4062485365259016608
+    second: TuKhiHoaDinh_79
+  - first:
+      213: -3990966078813039994
+    second: TuKhiHoaDinh_80
+  - first:
+      213: 2164075057339054390
+    second: TuKhiHoaDinh_81
+  - first:
+      213: 7998274973104940137
+    second: TuKhiHoaDinh_82
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 1
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 190
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b8b13a7b0759160800000000000000
+      internalID: 7031650327226714918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_1
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 1216
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9379a6ae886c60e0800000000000000
+      internalID: -2275328749838175332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_2
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 1189
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14ec64112b9f5ba0800000000000000
+      internalID: -6097984804057455590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_3
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 1126
+        width: 31
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773092cbb0f349440800000000000000
+      internalID: 4941644010766271351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_4
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 1159
+        width: 38
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1882ef37ca2364650800000000000000
+      internalID: 6216712051893348481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_5
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 1012
+        width: 134
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616870c0da7c8a030800000000000000
+      internalID: 3506271855953020438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_6
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 1124
+        width: 49
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c113bb7f091852d70800000000000000
+      internalID: 9017756288510800156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_7
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 1048
+        width: 226
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b7ac69b6252d3e0800000000000000
+      internalID: -2030469859945841885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_8
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 1186
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afd3a05ec409a5700800000000000000
+      internalID: 529894566104022522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_9
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 1140
+        width: 60
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f04cf2db07835ea0800000000000000
+      internalID: -5885211803188969227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_10
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 1164
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3b27136ccb6f6ee0800000000000000
+      internalID: -1265674444687856837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_11
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 1110
+        width: 49
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b1fa64b36d9f2c0800000000000000
+      internalID: -4397248011073283244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_12
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 1173
+        width: 27
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af6dd45b648451420800000000000000
+      internalID: 2600063828403017466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_13
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 1154
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e782ed6b0cfaf500800000000000000
+      internalID: 430933840385705958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_14
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 1130
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 727760dfe364493e0800000000000000
+      internalID: -2047934694199757017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_15
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 1146
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59684257e30b79d60800000000000000
+      internalID: 7896974253917243029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_16
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 1152
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689ac8811505459c0800000000000000
+      internalID: -3939435464807896698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_17
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 1124
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ff98988283fd470800000000000000
+      internalID: 8421511574963486617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_18
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1124
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8a4b68404a93860800000000000000
+      internalID: 7510214192963823836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_19
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 1129
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f3c434f27b19670800000000000000
+      internalID: 8543811381718957867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_20
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 1131
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eca5824a438879d70800000000000000
+      internalID: 9049851735898086094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_21
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 1076
+        width: 45
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a0a9fae1ccbace30800000000000000
+      internalID: 4524636316704022688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_22
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 1123
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc077495627ebaa0800000000000000
+      internalID: -6143347061078684476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_23
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 1132
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a260f541f8a36b0800000000000000
+      internalID: -5315779092501091702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1246
+        height: 1119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14303c1a75bb1690800000000000000
+      internalID: -7630305607585614822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_25
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 1091
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d7032f49e633300800000000000000
+      internalID: 230649591923506559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_26
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 1110
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5515e9071301797f0800000000000000
+      internalID: -605997820329176747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_27
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 1108
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd72f469c6d60440800000000000000
+      internalID: 4901841404909747636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_28
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 1072
+        width: 57
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44b7ddebbc9f4f5a0800000000000000
+      internalID: -6488286509658178748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_29
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 1114
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec969c7e115078b0800000000000000
+      internalID: -5156532381958103829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_30
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 1111
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46eba60b282d6ebb0800000000000000
+      internalID: -4907003285226209692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_31
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 1090
+        width: 29
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02502fb07e10b96e0800000000000000
+      internalID: -1829866731746491104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_32
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 1098
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2099c8050e0197a30800000000000000
+      internalID: 4213417481991919874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_33
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 1090
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9509d2aa1531950800000000000000
+      internalID: 6418563685283813821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_34
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 1100
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd8b0ba5f3ad9a40800000000000000
+      internalID: 5376633805682216434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_35
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 1065
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b0b95b8525254130800000000000000
+      internalID: 3550284724433432757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_36
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 1094
+        width: 36
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eecff4b731211e580800000000000000
+      internalID: -8799732322022720274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_37
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 1002
+        width: 91
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45d064f0f4e3383d0800000000000000
+      internalID: -3205650000478073516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_38
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 1060
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74039c77f3a809070800000000000000
+      internalID: 8111134934091509831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_39
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 783
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce345a8c43f4b57c0800000000000000
+      internalID: -4081581549158054932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_40
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 697
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cac867e1793d1c20800000000000000
+      internalID: 3178760073369930436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_41
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 708
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d32dab31f65dbf0800000000000000
+      internalID: -300211669620867749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_42
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 718
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aae1a388a2d096d0800000000000000
+      internalID: -2985654931741873501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_43
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 702
+        width: 35
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4885177fb8ba64260800000000000000
+      internalID: 7081536081726888068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_44
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 539
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53852a04770c115b0800000000000000
+      internalID: -5399322859822491595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_45
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 505
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 909c359a31a0e9e00800000000000000
+      internalID: 1053290442412771593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_46
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 353
+        width: 135
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 983e4a7c2f9c929c0800000000000000
+      internalID: -3951405153472158839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_47
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 549
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f95096147b46e00800000000000000
+      internalID: 1037155305764790075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_48
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 533
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a16ea1a2e9c5428d0800000000000000
+      internalID: -2872068827974539750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_49
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 493
+        width: 28
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 162c7a27df8f39280800000000000000
+      internalID: -9037606259768442271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_50
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 513
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693a96113254c89a0800000000000000
+      internalID: -6229528167641930858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_51
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 483
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 319dcf17f4776a750800000000000000
+      internalID: 6315866710532217107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_52
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 467
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d22fa8d5602dbae30800000000000000
+      internalID: 4515933976150077997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_53
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 375
+        width: 74
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ddef76c6e546390800000000000000
+      internalID: -7826026432768844477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_54
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 320
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc55255d1e42abc00800000000000000
+      internalID: 917086026488501708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_55
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 326
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f2021a76cc18be0800000000000000
+      internalID: -1476674457343873132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_56
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 226
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c4d59b59b43f17b0800000000000000
+      internalID: -5251420669780568895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_57
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 51
+        width: 158
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3c2776763808fc0800000000000000
+      internalID: -3494648830699060304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_58
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 65
+        width: 75
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3485a9fb49c60cb30800000000000000
+      internalID: 4305560629891717187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_59
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 166
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0aee02c108d859c0800000000000000
+      internalID: -3938160372073174515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_60
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 99
+        width: 17
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff9895a33f05bb5a0800000000000000
+      internalID: -6504516231220327937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_61
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 91
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e84759e1f983c8f0800000000000000
+      internalID: -521421459749910300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_62
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 37
+        width: 121
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 475967eb36c112f10800000000000000
+      internalID: 2243105304130000244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_63
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 90
+        width: 68
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b79eefe821cc012b0800000000000000
+      internalID: -5615764355250460293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_64
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 87
+        width: 44
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5400fc8647963d0800000000000000
+      internalID: -3212908865653815844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_65
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 73
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6cd9042675f334f0800000000000000
+      internalID: -850066016883319702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_66
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 74
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 477b2e4f15e3247e0800000000000000
+      internalID: -1782793980763523212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_67
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 118
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e32a514841673c80800000000000000
+      internalID: -8343092821718588442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_68
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 103
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f34253788145dd00800000000000000
+      internalID: 996774946838561777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_69
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 89
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e7fe8b5b89738e0800000000000000
+      internalID: -1713733226931978639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_70
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 93
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa74aa5458863500800000000000000
+      internalID: 375637514811374244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_71
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 73
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a090b6e36259cf4c0800000000000000
+      internalID: -4252359956656092918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_72
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 71
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db8ed8e799e75090800000000000000
+      internalID: -8045705370617869354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_73
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 61
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a036760563c392350800000000000000
+      internalID: 5992386983168008970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_74
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 59
+        width: 29
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4625c843a008f95a0800000000000000
+      internalID: -6512345754834808220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_75
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 37
+        width: 77
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ad07f3edb719a10800000000000000
+      internalID: 1914447511086488102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_76
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 38
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c83511d9ef771030800000000000000
+      internalID: 3465379080496822467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_77
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 55
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607ff8d2a4a7d2db0800000000000000
+      internalID: -4815057967578614010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_78
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 45
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebca8b9bb1cedd180800000000000000
+      internalID: -9088848869139632962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_79
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 42
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a99c7d6ae8d06830800000000000000
+      internalID: 4062485365259016608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_80
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 33
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68217b11f7d3d98c0800000000000000
+      internalID: -3990966078813039994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_81
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 33
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6393af38cc6580e10800000000000000
+      internalID: 2164075057339054390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TuKhiHoaDinh_82
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 15
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96421db16b49ffe60800000000000000
+      internalID: 7998274973104940137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TuKhiHoaDinh_0: 7031650327226714918
+      TuKhiHoaDinh_1: -2275328749838175332
+      TuKhiHoaDinh_10: -1265674444687856837
+      TuKhiHoaDinh_11: -4397248011073283244
+      TuKhiHoaDinh_12: 2600063828403017466
+      TuKhiHoaDinh_13: 430933840385705958
+      TuKhiHoaDinh_14: -2047934694199757017
+      TuKhiHoaDinh_15: 7896974253917243029
+      TuKhiHoaDinh_16: -3939435464807896698
+      TuKhiHoaDinh_17: 8421511574963486617
+      TuKhiHoaDinh_18: 7510214192963823836
+      TuKhiHoaDinh_19: 8543811381718957867
+      TuKhiHoaDinh_2: -6097984804057455590
+      TuKhiHoaDinh_20: 9049851735898086094
+      TuKhiHoaDinh_21: 4524636316704022688
+      TuKhiHoaDinh_22: -6143347061078684476
+      TuKhiHoaDinh_23: -5315779092501091702
+      TuKhiHoaDinh_24: -7630305607585614822
+      TuKhiHoaDinh_25: 230649591923506559
+      TuKhiHoaDinh_26: -605997820329176747
+      TuKhiHoaDinh_27: 4901841404909747636
+      TuKhiHoaDinh_28: -6488286509658178748
+      TuKhiHoaDinh_29: -5156532381958103829
+      TuKhiHoaDinh_3: 4941644010766271351
+      TuKhiHoaDinh_30: -4907003285226209692
+      TuKhiHoaDinh_31: -1829866731746491104
+      TuKhiHoaDinh_32: 4213417481991919874
+      TuKhiHoaDinh_33: 6418563685283813821
+      TuKhiHoaDinh_34: 5376633805682216434
+      TuKhiHoaDinh_35: 3550284724433432757
+      TuKhiHoaDinh_36: -8799732322022720274
+      TuKhiHoaDinh_37: -3205650000478073516
+      TuKhiHoaDinh_38: 8111134934091509831
+      TuKhiHoaDinh_39: -4081581549158054932
+      TuKhiHoaDinh_4: 6216712051893348481
+      TuKhiHoaDinh_40: 3178760073369930436
+      TuKhiHoaDinh_41: -300211669620867749
+      TuKhiHoaDinh_42: -2985654931741873501
+      TuKhiHoaDinh_43: 7081536081726888068
+      TuKhiHoaDinh_44: -5399322859822491595
+      TuKhiHoaDinh_45: 1053290442412771593
+      TuKhiHoaDinh_46: -3951405153472158839
+      TuKhiHoaDinh_47: 1037155305764790075
+      TuKhiHoaDinh_48: -2872068827974539750
+      TuKhiHoaDinh_49: -9037606259768442271
+      TuKhiHoaDinh_5: 3506271855953020438
+      TuKhiHoaDinh_50: -6229528167641930858
+      TuKhiHoaDinh_51: 6315866710532217107
+      TuKhiHoaDinh_52: 4515933976150077997
+      TuKhiHoaDinh_53: -7826026432768844477
+      TuKhiHoaDinh_54: 917086026488501708
+      TuKhiHoaDinh_55: -1476674457343873132
+      TuKhiHoaDinh_56: -5251420669780568895
+      TuKhiHoaDinh_57: -3494648830699060304
+      TuKhiHoaDinh_58: 4305560629891717187
+      TuKhiHoaDinh_59: -3938160372073174515
+      TuKhiHoaDinh_6: 9017756288510800156
+      TuKhiHoaDinh_60: -6504516231220327937
+      TuKhiHoaDinh_61: -521421459749910300
+      TuKhiHoaDinh_62: 2243105304130000244
+      TuKhiHoaDinh_63: -5615764355250460293
+      TuKhiHoaDinh_64: -3212908865653815844
+      TuKhiHoaDinh_65: -850066016883319702
+      TuKhiHoaDinh_66: -1782793980763523212
+      TuKhiHoaDinh_67: -8343092821718588442
+      TuKhiHoaDinh_68: 996774946838561777
+      TuKhiHoaDinh_69: -1713733226931978639
+      TuKhiHoaDinh_7: -2030469859945841885
+      TuKhiHoaDinh_70: 375637514811374244
+      TuKhiHoaDinh_71: -4252359956656092918
+      TuKhiHoaDinh_72: -8045705370617869354
+      TuKhiHoaDinh_73: 5992386983168008970
+      TuKhiHoaDinh_74: -6512345754834808220
+      TuKhiHoaDinh_75: 1914447511086488102
+      TuKhiHoaDinh_76: 3465379080496822467
+      TuKhiHoaDinh_77: -4815057967578614010
+      TuKhiHoaDinh_78: -9088848869139632962
+      TuKhiHoaDinh_79: 4062485365259016608
+      TuKhiHoaDinh_8: 529894566104022522
+      TuKhiHoaDinh_80: -3990966078813039994
+      TuKhiHoaDinh_81: 2164075057339054390
+      TuKhiHoaDinh_82: 7998274973104940137
+      TuKhiHoaDinh_9: -5885211803188969227
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,56 @@
+[
+  {
+    "rel": "Assets/Resources/Mobile/UI/Headers/Header-DanhHieu.png",
+    "key": "DanhHieu",
+    "prompt": "Remove ALL the broad pale cream/white/gray glow BEHIND and OUTSIDE this gold lettering. There is still a connected cloudy white matte surrounding 'Danh Hiệu' and filling spaces between letters: it MUST be fully erased to alpha 0. KEEP only the sharply bounded gold calligraphy strokes, thin dark-brown ink contour, left jade pendant/scroll/tassel and gold underline. No outer glow at all, no white halo, no soft shadow, no background ribbon. Empty holes within D,a,h,H,ệ,u and all inter-letter spaces must be fully transparent. Preserve exact Vietnamese text 'Danh Hiệu' and source letter shapes and layout. Clean sticker cutout with 1-pixel antialiasing ONLY at physical edges, no feathered matte. Truly transparent canvas. Do not add a replacement background color. Keep source canvas size and positioning.",
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-5ce16a04-94dd-447b-b825-b08620f30ac1.png"
+  },
+  {
+    "rel": "Assets/Resources/Mobile/UI/Headers/Header-TongMon.png",
+    "key": "TongMon",
+    "prompt": "Remove ALL broad pale cream/white/gray glow BEHIND and OUTSIDE this existing gold lettering. The connected cloudy matte around and BETWEEN \"Tông Môn\" must become alpha 0. KEEP only sharply bounded original gold calligraphy strokes, their thin dark-brown ink contour, left thematic prop with real tassel and gold ornamental underline. No outer glow AT ALL, no haze, no feathered drop shadow, no background ribbon. Every empty hole within and between characters must be truly transparent. Preserve exact text \"Tông Môn\", Vietnamese diacritics, original letter shapes, layout, proportions, canvas size and placement. Clean sticker cutout: 1-pixel antialiasing only at actual physical edges. Nothing else. Do not substitute a painted black or white background.",
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-8e38bd99-ed14-467b-a61b-f67cbbb16aa6.png"
+  },
+  {
+    "rel": "Assets/Resources/Mobile/UI/Character/Header-NhanVat.png",
+    "key": "NhanVat",
+    "prompt": "Remove ALL broad pale cream/white/gray glow BEHIND and OUTSIDE this existing gold lettering. The connected cloudy matte around and BETWEEN \"Nhân Vật\" must become alpha 0. KEEP only sharply bounded original gold calligraphy strokes, their thin dark-brown ink contour, left thematic prop with real tassel and gold ornamental underline. No outer glow AT ALL, no haze, no feathered drop shadow, no background ribbon. Every empty hole within and between characters must be truly transparent. Preserve exact text \"Nhân Vật\", Vietnamese diacritics, original letter shapes, layout, proportions, canvas size and placement. Clean sticker cutout: 1-pixel antialiasing only at actual physical edges. Nothing else. Do not substitute a painted black or white background.",
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-d31b9aaf-facc-461b-9067-5d889076fb1e.png"
+  },
+  {
+    "rel": "Assets/Resources/Mobile/UI/Headers/Header-KyNang.png",
+    "key": "KyNang",
+    "prompt": "Remove ALL broad pale cream/white/gray glow BEHIND and OUTSIDE this existing gold lettering. The connected cloudy matte around and BETWEEN \"Kỹ Năng\" must become alpha 0. KEEP only sharply bounded original gold calligraphy strokes, their thin dark-brown ink contour, left thematic prop with real tassel and gold ornamental underline. No outer glow AT ALL, no haze, no feathered drop shadow, no background ribbon. Every empty hole within and between characters must be truly transparent. Preserve exact text \"Kỹ Năng\", Vietnamese diacritics, original letter shapes, layout, proportions, canvas size and placement. Clean sticker cutout: 1-pixel antialiasing only at actual physical edges. Nothing else. Do not substitute a painted black or white background.",
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-8cc18641-d7a7-4f92-b7d1-a211399505b4.png"
+  },
+  {
+    "rel": "Assets/Resources/Mobile/UI/Headers/Header-Canh.png",
+    "key": "Canh",
+    "prompt": "Remove ALL broad pale cream/white/gray glow BEHIND and OUTSIDE this existing gold lettering. The connected cloudy matte around and BETWEEN \"Cánh\" must become alpha 0. KEEP only sharply bounded original gold calligraphy strokes, their thin dark-brown ink contour, left thematic prop with real tassel and gold ornamental underline. No outer glow AT ALL, no haze, no feathered drop shadow, no background ribbon. Every empty hole within and between characters must be truly transparent. Preserve exact text \"Cánh\", Vietnamese diacritics, original letter shapes, layout, proportions, canvas size and placement. Clean sticker cutout: 1-pixel antialiasing only at actual physical edges. Nothing else. Do not substitute a painted black or white background.",
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-92c73007-c8a8-45ef-92f1-70a10f55ea78.png"
+  },
+  {
+    "rel": "Assets/Resources/Mobile/UI/Headers/Header-HuyenTinh.png",
+    "key": "HuyenTinh",
+    "prompt": "Remove ALL broad pale cream/white/gray glow BEHIND and OUTSIDE this existing gold lettering. The connected cloudy matte around and BETWEEN \"Huyền Tinh\" must become alpha 0. KEEP only sharply bounded original gold calligraphy strokes, their thin dark-brown ink contour, left thematic prop with real tassel and gold ornamental underline. No outer glow AT ALL, no haze, no feathered drop shadow, no background ribbon. Every empty hole within and between characters must be truly transparent. Preserve exact text \"Huyền Tinh\", Vietnamese diacritics, original letter shapes, layout, proportions, canvas size and placement. Clean sticker cutout: 1-pixel antialiasing only at actual physical edges. Nothing else. Do not substitute a painted black or white background.",
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-6408821c-2013-461d-af3f-571ed7312f38.png"
+  },
+  {
+    "rel": "Assets/Resources/Mobile/UI/Headers/Header-CuongHoa.png",
+    "key": "CuongHoa",
+    "prompt": "Remove ALL broad pale cream/white/gray glow BEHIND and OUTSIDE this existing gold lettering. The connected cloudy matte around and BETWEEN \"Cường Hóa\" must become alpha 0. KEEP only sharply bounded original gold calligraphy strokes, their thin dark-brown ink contour, left thematic prop with real tassel and gold ornamental underline. No outer glow AT ALL, no haze, no feathered drop shadow, no background ribbon. Every empty hole within and between characters must be truly transparent. Preserve exact text \"Cường Hóa\", Vietnamese diacritics, original letter shapes, layout, proportions, canvas size and placement. Clean sticker cutout: 1-pixel antialiasing only at actual physical edges. Nothing else. Do not substitute a painted black or white background.",
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-a8db8b72-916f-48a8-bcb8-49f1408f330f.png"
+  },
+  {
+    "rel": "Assets/Resources/Mobile/UI/Headers/Header-PhapBao.png",
+    "key": "PhapBao",
+    "prompt": "Remove ALL broad pale cream/white/gray glow BEHIND and OUTSIDE this existing gold lettering. The connected cloudy matte around and BETWEEN \"Pháp Bảo\" must become alpha 0. KEEP only sharply bounded original gold calligraphy strokes, their thin dark-brown ink contour, left thematic prop with real tassel and gold ornamental underline. No outer glow AT ALL, no haze, no feathered drop shadow, no background ribbon. Every empty hole within and between characters must be truly transparent. Preserve exact text \"Pháp Bảo\", Vietnamese diacritics, original letter shapes, layout, proportions, canvas size and placement. Clean sticker cutout: 1-pixel antialiasing only at actual physical edges. Nothing else. Do not substitute a painted black or white background.",
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-d198fa5a-3ab9-4ad0-8ca8-74a684f40642.png"
+  },
+  {
+    "rel": "Assets/Resources/Mobile/UI/Headers/Header-ToaKy.png",
+    "key": "ToaKy",
+    "prompt": "Remove ALL broad pale cream/white/gray glow BEHIND and OUTSIDE this existing gold lettering. The connected cloudy matte around and BETWEEN \"Tọa Kỵ\" must become alpha 0. KEEP only sharply bounded original gold calligraphy strokes, their thin dark-brown ink contour, left thematic prop with real tassel and gold ornamental underline. No outer glow AT ALL, no haze, no feathered drop shadow, no background ribbon. Every empty hole within and between characters must be truly transparent. Preserve exact text \"Tọa Kỵ\", Vietnamese diacritics, original letter shapes, layout, proportions, canvas size and placement. Clean sticker cutout: 1-pixel antialiasing only at actual physical edges. Nothing else. Do not substitute a painted black or white background.",
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-2b087efe-291d-4ffd-b076-1b0ffe5815d8.png"
+  }
+]

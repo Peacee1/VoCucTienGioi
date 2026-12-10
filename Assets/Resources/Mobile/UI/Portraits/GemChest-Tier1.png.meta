@@ -1,0 +1,691 @@
+fileFormatVersion: 2
+guid: c9eb7292ef8863e4d876b1928a24c9ff
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7366897158949313436
+    second: GemChest-Tier1_0
+  - first:
+      213: 4765636468549465131
+    second: GemChest-Tier1_1
+  - first:
+      213: -4835746527372724143
+    second: GemChest-Tier1_2
+  - first:
+      213: 3386069161190896492
+    second: GemChest-Tier1_3
+  - first:
+      213: -1923383697591800884
+    second: GemChest-Tier1_4
+  - first:
+      213: -6787449287510731883
+    second: GemChest-Tier1_5
+  - first:
+      213: 8441033524614877875
+    second: GemChest-Tier1_6
+  - first:
+      213: 5452582778393648065
+    second: GemChest-Tier1_7
+  - first:
+      213: -5801060056534804162
+    second: GemChest-Tier1_8
+  - first:
+      213: 1282984335868977497
+    second: GemChest-Tier1_9
+  - first:
+      213: 8721113426613368846
+    second: GemChest-Tier1_10
+  - first:
+      213: 6545438983273344200
+    second: GemChest-Tier1_11
+  - first:
+      213: 8684492282249372204
+    second: GemChest-Tier1_12
+  - first:
+      213: 545660530621867338
+    second: GemChest-Tier1_13
+  - first:
+      213: 7292950371209313411
+    second: GemChest-Tier1_14
+  - first:
+      213: 1171889725305707846
+    second: GemChest-Tier1_15
+  - first:
+      213: -7270621642761781673
+    second: GemChest-Tier1_16
+  - first:
+      213: 5350478101706771794
+    second: GemChest-Tier1_17
+  - first:
+      213: 1661287822732558457
+    second: GemChest-Tier1_18
+  - first:
+      213: -2205410970800463283
+    second: GemChest-Tier1_19
+  - first:
+      213: -3406960450654498416
+    second: GemChest-Tier1_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 1
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GemChest-Tier1_0
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 468
+        width: 90
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 464edffb01683c990800000000000000
+      internalID: -7366897158949313436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GemChest-Tier1_1
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 461
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b24b9846e11f22240800000000000000
+      internalID: 4765636468549465131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GemChest-Tier1_2
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 457
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 158be1c772af3ecb0800000000000000
+      internalID: -4835746527372724143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GemChest-Tier1_3
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 451
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6330b146fbbdfe20800000000000000
+      internalID: 3386069161190896492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GemChest-Tier1_4
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 449
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccb6342b7b4ce45e0800000000000000
+      internalID: -1923383697591800884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GemChest-Tier1_5
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 437
+        width: 37
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 593d1fe95d22ec1a0800000000000000
+      internalID: -6787449287510731883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GemChest-Tier1_6
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 446
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b255d3a443942570800000000000000
+      internalID: 8441033524614877875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GemChest-Tier1_7
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 439
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cbd09ed5277bab40800000000000000
+      internalID: 5452582778393648065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GemChest-Tier1_8
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 173
+        width: 902
+        height: 902
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3919892d9e7e7fa0800000000000000
+      internalID: -5801060056534804162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GemChest-Tier1_9
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 427
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9516cd7b4731ec110800000000000000
+      internalID: 1282984335868977497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GemChest-Tier1_10
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 433
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e08fd2f747e970970800000000000000
+      internalID: 8721113426613368846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GemChest-Tier1_11
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 87
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cc6009731216da50800000000000000
+      internalID: 6545438983273344200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GemChest-Tier1_12
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 66
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c226812e7b3858870800000000000000
+      internalID: 8684492282249372204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GemChest-Tier1_13
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 58
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a45eaaf8c53929700800000000000000
+      internalID: 545660530621867338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GemChest-Tier1_14
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 66
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38cfb7019b3c53560800000000000000
+      internalID: 7292950371209313411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GemChest-Tier1_15
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 46
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64dd6c80f73634010800000000000000
+      internalID: 1171889725305707846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GemChest-Tier1_16
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 52
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75ebae62320991b90800000000000000
+      internalID: -7270621642761781673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GemChest-Tier1_17
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 35
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25d0db64c77b04a40800000000000000
+      internalID: 5350478101706771794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GemChest-Tier1_18
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 22
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97008af09741e0710800000000000000
+      internalID: 1661287822732558457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GemChest-Tier1_19
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 9
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4260b5286ec461e0800000000000000
+      internalID: -2205410970800463283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GemChest-Tier1_20
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 21
+        width: 61
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0911fee558b08b0d0800000000000000
+      internalID: -3406960450654498416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GemChest-Tier1_0: -7366897158949313436
+      GemChest-Tier1_1: 4765636468549465131
+      GemChest-Tier1_10: 8721113426613368846
+      GemChest-Tier1_11: 6545438983273344200
+      GemChest-Tier1_12: 8684492282249372204
+      GemChest-Tier1_13: 545660530621867338
+      GemChest-Tier1_14: 7292950371209313411
+      GemChest-Tier1_15: 1171889725305707846
+      GemChest-Tier1_16: -7270621642761781673
+      GemChest-Tier1_17: 5350478101706771794
+      GemChest-Tier1_18: 1661287822732558457
+      GemChest-Tier1_19: -2205410970800463283
+      GemChest-Tier1_2: -4835746527372724143
+      GemChest-Tier1_20: -3406960450654498416
+      GemChest-Tier1_3: 3386069161190896492
+      GemChest-Tier1_4: -1923383697591800884
+      GemChest-Tier1_5: -6787449287510731883
+      GemChest-Tier1_6: 8441033524614877875
+      GemChest-Tier1_7: 5452582778393648065
+      GemChest-Tier1_8: -5801060056534804162
+      GemChest-Tier1_9: 1282984335868977497
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

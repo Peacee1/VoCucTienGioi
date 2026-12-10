@@ -1,0 +1,74 @@
+[
+  {
+    "asset": "Assets\\Scenes\\Mobile\\KhuTapDich.unity",
+    "feedback": 602,
+    "panels": 30,
+    "taskbar": 6
+  },
+  {
+    "asset": "Assets\\Scenes\\Mobile\\MobileEntry.unity",
+    "feedback": 15,
+    "panels": 3,
+    "taskbar": 0
+  },
+  {
+    "asset": "Assets\\Resources\\Mobile\\UI\\Chat\\ChatHUD.prefab",
+    "feedback": 3,
+    "panels": 1,
+    "taskbar": 0
+  },
+  {
+    "asset": "Assets\\Resources\\Mobile\\UI\\Crystals\\CrystalPageTemplate.prefab",
+    "feedback": 61,
+    "panels": 2,
+    "taskbar": 0
+  },
+  {
+    "asset": "Assets\\Resources\\Mobile\\UI\\Equipment\\EquipmentPageTemplate.prefab",
+    "feedback": 55,
+    "panels": 2,
+    "taskbar": 0
+  },
+  {
+    "asset": "Assets\\Resources\\Mobile\\UI\\Mail\\MailPanel.prefab",
+    "feedback": 20,
+    "panels": 3,
+    "taskbar": 0
+  },
+  {
+    "asset": "Assets\\Resources\\Mobile\\UI\\Mentorship\\MentorshipPanel.prefab",
+    "feedback": 17,
+    "panels": 2,
+    "taskbar": 0
+  },
+  {
+    "asset": "Assets\\Resources\\Mobile\\UI\\MenuIcons\\HomeSideIcons.prefab",
+    "feedback": 2,
+    "panels": 0,
+    "taskbar": 0
+  },
+  {
+    "asset": "Assets\\Resources\\Mobile\\UI\\Mounts\\MountBrowser.prefab",
+    "feedback": 25,
+    "panels": 0,
+    "taskbar": 0
+  },
+  {
+    "asset": "Assets\\Resources\\Mobile\\UI\\Quests\\QuestInteraction.prefab",
+    "feedback": 4,
+    "panels": 1,
+    "taskbar": 0
+  },
+  {
+    "asset": "Assets\\Resources\\Mobile\\UI\\Settings\\SettingsPanel.prefab",
+    "feedback": 11,
+    "panels": 2,
+    "taskbar": 0
+  },
+  {
+    "asset": "Assets\\Resources\\Mobile\\UI\\Shop\\ShopPanel.prefab",
+    "feedback": 23,
+    "panels": 2,
+    "taskbar": 0
+  }
+]

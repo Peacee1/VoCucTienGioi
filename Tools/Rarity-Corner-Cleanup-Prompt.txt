@@ -1,0 +1,1 @@
+Built-in image generation edit using each original slot as reference. Remove only opaque exterior around rounded border; preserve palette, outlines, engraving, and opaque interior. Retry purple/gray with explicit solid interior constraint. Gold existing cleaned sprite retained. Originals backed up outside Assets.

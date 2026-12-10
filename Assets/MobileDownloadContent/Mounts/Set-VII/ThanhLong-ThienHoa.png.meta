@@ -1,0 +1,938 @@
+fileFormatVersion: 2
+guid: 9964dd4ea5beb4143b2587d3363c5011
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3338957242961844659
+    second: ThanhLong-ThienHoa_0
+  - first:
+      213: 6650457245948066437
+    second: ThanhLong-ThienHoa_1
+  - first:
+      213: -7302128298781999553
+    second: ThanhLong-ThienHoa_2
+  - first:
+      213: -349042615333496073
+    second: ThanhLong-ThienHoa_3
+  - first:
+      213: -7147156550781445565
+    second: ThanhLong-ThienHoa_4
+  - first:
+      213: 6965338197021456523
+    second: ThanhLong-ThienHoa_5
+  - first:
+      213: -6328903206229122079
+    second: ThanhLong-ThienHoa_6
+  - first:
+      213: -457097951233857341
+    second: ThanhLong-ThienHoa_7
+  - first:
+      213: -6387729707656310633
+    second: ThanhLong-ThienHoa_8
+  - first:
+      213: -6467859006667321188
+    second: ThanhLong-ThienHoa_9
+  - first:
+      213: 1960522315133741426
+    second: ThanhLong-ThienHoa_10
+  - first:
+      213: -3669696608479142472
+    second: ThanhLong-ThienHoa_11
+  - first:
+      213: -8349725408809808102
+    second: ThanhLong-ThienHoa_12
+  - first:
+      213: 2130923363203293931
+    second: ThanhLong-ThienHoa_13
+  - first:
+      213: -5578932276288068136
+    second: ThanhLong-ThienHoa_14
+  - first:
+      213: 1174084405107629453
+    second: ThanhLong-ThienHoa_15
+  - first:
+      213: -5549076916677452321
+    second: ThanhLong-ThienHoa_16
+  - first:
+      213: -7845140661861751093
+    second: ThanhLong-ThienHoa_17
+  - first:
+      213: 6718866833831941650
+    second: ThanhLong-ThienHoa_18
+  - first:
+      213: -6615753313408874911
+    second: ThanhLong-ThienHoa_19
+  - first:
+      213: 3707348759324079083
+    second: ThanhLong-ThienHoa_20
+  - first:
+      213: 4049635558413499733
+    second: ThanhLong-ThienHoa_21
+  - first:
+      213: -6189571972871947979
+    second: ThanhLong-ThienHoa_22
+  - first:
+      213: 6132592815586358677
+    second: ThanhLong-ThienHoa_23
+  - first:
+      213: 4074252563638003044
+    second: ThanhLong-ThienHoa_24
+  - first:
+      213: 1294253064944576947
+    second: ThanhLong-ThienHoa_25
+  - first:
+      213: 7789819659678389273
+    second: ThanhLong-ThienHoa_26
+  - first:
+      213: 1850418689399167207
+    second: ThanhLong-ThienHoa_27
+  - first:
+      213: -7885747429132290390
+    second: ThanhLong-ThienHoa_28
+  - first:
+      213: -7109399921570329732
+    second: ThanhLong-ThienHoa_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1254
+        height: 1238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d46aa0df314a9a1d0800000000000000
+      internalID: -3338957242961844659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_1
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 1195
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a38aa21ab2b4c50800000000000000
+      internalID: 6650457245948066437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_2
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 1181
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e75c62001a9aa90800000000000000
+      internalID: -7302128298781999553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_3
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 889
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fad2953793f72bf0800000000000000
+      internalID: -349042615333496073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_4
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 887
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ad09cfbf230dc90800000000000000
+      internalID: -7147156550781445565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_5
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 886
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b887cedaf2ad9a060800000000000000
+      internalID: 6965338197021456523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_6
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 741
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e3e1eed0183b28a0800000000000000
+      internalID: -6328903206229122079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_7
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 716
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8a52dc5df08a9f0800000000000000
+      internalID: -457097951233857341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 713
+        width: 5
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7909fedaca93a57a0800000000000000
+      internalID: -6387729707656310633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_9
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 698
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c90984a608c8d36a0800000000000000
+      internalID: -6467859006667321188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_10
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 666
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279e5c788ac253b10800000000000000
+      internalID: 1960522315133741426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_11
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 585
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd1522a06e921dc0800000000000000
+      internalID: -3669696608479142472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_12
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 516
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f86dbbaf0df1c80800000000000000
+      internalID: -8349725408809808102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_13
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 457
+        width: 26
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be2205b328f829d10800000000000000
+      internalID: 2130923363203293931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_14
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 427
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d563e537a6a392b0800000000000000
+      internalID: -5578932276288068136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_15
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 413
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8d14cebb8f2b4010800000000000000
+      internalID: 1174084405107629453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_16
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 409
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fddde1ec1f7bdf2b0800000000000000
+      internalID: -5549076916677452321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_17
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 369
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6e1c42226702390800000000000000
+      internalID: -7845140661861751093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_18
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 383
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216d4bb89c53e3d50800000000000000
+      internalID: 6718866833831941650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_19
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 318
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16686a8c96f1034a0800000000000000
+      internalID: -6615753313408874911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_20
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 220
+        width: 17
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be33ff1ed06237330800000000000000
+      internalID: 3707348759324079083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_21
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 194
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55df601a512333830800000000000000
+      internalID: 4049635558413499733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_22
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 55
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 539f04d95193a1aa0800000000000000
+      internalID: -6189571972871947979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_23
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 55
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59533258ca85b1550800000000000000
+      internalID: 6132592815586358677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_24
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 55
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4652edcce17aa8830800000000000000
+      internalID: 4074252563638003044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_25
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 61
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b96b792e4c16f110800000000000000
+      internalID: 1294253064944576947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_26
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 25
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9141c7f45bffa1c60800000000000000
+      internalID: 7789819659678389273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_27
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 23
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8916b7ef10ea910800000000000000
+      internalID: 1850418689399167207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_28
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 34
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6be126e72309290800000000000000
+      internalID: -7885747429132290390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThanhLong-ThienHoa_29
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 39
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b4c944076565d90800000000000000
+      internalID: -7109399921570329732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ThanhLong-ThienHoa_0: -3338957242961844659
+      ThanhLong-ThienHoa_1: 6650457245948066437
+      ThanhLong-ThienHoa_10: 1960522315133741426
+      ThanhLong-ThienHoa_11: -3669696608479142472
+      ThanhLong-ThienHoa_12: -8349725408809808102
+      ThanhLong-ThienHoa_13: 2130923363203293931
+      ThanhLong-ThienHoa_14: -5578932276288068136
+      ThanhLong-ThienHoa_15: 1174084405107629453
+      ThanhLong-ThienHoa_16: -5549076916677452321
+      ThanhLong-ThienHoa_17: -7845140661861751093
+      ThanhLong-ThienHoa_18: 6718866833831941650
+      ThanhLong-ThienHoa_19: -6615753313408874911
+      ThanhLong-ThienHoa_2: -7302128298781999553
+      ThanhLong-ThienHoa_20: 3707348759324079083
+      ThanhLong-ThienHoa_21: 4049635558413499733
+      ThanhLong-ThienHoa_22: -6189571972871947979
+      ThanhLong-ThienHoa_23: 6132592815586358677
+      ThanhLong-ThienHoa_24: 4074252563638003044
+      ThanhLong-ThienHoa_25: 1294253064944576947
+      ThanhLong-ThienHoa_26: 7789819659678389273
+      ThanhLong-ThienHoa_27: 1850418689399167207
+      ThanhLong-ThienHoa_28: -7885747429132290390
+      ThanhLong-ThienHoa_29: -7109399921570329732
+      ThanhLong-ThienHoa_3: -349042615333496073
+      ThanhLong-ThienHoa_4: -7147156550781445565
+      ThanhLong-ThienHoa_5: 6965338197021456523
+      ThanhLong-ThienHoa_6: -6328903206229122079
+      ThanhLong-ThienHoa_7: -457097951233857341
+      ThanhLong-ThienHoa_8: -6387729707656310633
+      ThanhLong-ThienHoa_9: -6467859006667321188
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

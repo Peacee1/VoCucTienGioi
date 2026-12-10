@@ -1,0 +1,21 @@
+{
+  "runtime": {
+    "web_server.py": "e6d0ad30f8b1351db88e93c07aef2a1fa56eaa55f789d95eca220f0779665c3c",
+    "progress_server.py": "a6224724602676aede826454de07e7f286db7d5443b9df0a7fe54d3ae0fc0dde",
+    "server_safety.py": "3cb578577972dfa1fd2d5d7da092b47cc4d33da3739c2cd045fad38d309e3263"
+  },
+  "baseline": {
+    "web_server.py": "1334af1403f63d3208d122ae6fbfa781087bdcdeed43f99b8e4d2d00b6a98c2b",
+    "progress_server.py": "a52f25d42cb52419f4b16bcd357ce014fbf9e0b3e11fe02ae2ea140b090532b3"
+  },
+  "readOnlyDependencies": {
+    "armor.py": "c31ec1a1f845de9f9587fc66194b2b1f99c557a13266036cdf6860121d56d785",
+    "gems.py": "36296f2ab43bfd6b36166f3365a3a5e2eee9594f16a0a1ca5a46f6ca6ced57ed",
+    "offline_training.py": "27ec08656c410aa858c2f839d08d872c7c5fb25a6e3189881099360962fa06ca",
+    "donation_log.py": "be4cf70e9420d432d27a7cc7778e57118183847f40b0e9b2d64c167a1097b1fc",
+    "soul_mount_rewards.py": "04f99e33893c3278f0f807a5818f6f516cdd3a51ec82790fe54fed11a1eb76f5"
+  },
+  "testCommand": "python -m unittest -v test_server_safety",
+  "testsPassed": 35,
+  "networkOrLiveWrites": false
+}

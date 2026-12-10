@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "name": "Thanh Vân Kiếm",
+    "grade": "normal"
+  },
+  {
+    "id": 2,
+    "name": "Xích Viêm Kiếm",
+    "grade": "red"
+  },
+  {
+    "id": 3,
+    "name": "Băng Phách Kiếm",
+    "grade": "normal"
+  },
+  {
+    "id": 4,
+    "name": "Tử Điện Kiếm",
+    "grade": "normal"
+  },
+  {
+    "id": 5,
+    "name": "Kim Long Kiếm",
+    "grade": "normal"
+  },
+  {
+    "id": 6,
+    "name": "Huyền Thiết Đao",
+    "grade": "normal"
+  },
+  {
+    "id": 7,
+    "name": "Bán Nguyệt Luân",
+    "grade": "normal"
+  },
+  {
+    "id": 8,
+    "name": "Long Vân Thương",
+    "grade": "normal"
+  },
+  {
+    "id": 9,
+    "name": "Phong Lôi Chùy",
+    "grade": "gold"
+  },
+  {
+    "id": 10,
+    "name": "Như Ý Bổng",
+    "grade": "normal"
+  },
+  {
+    "id": 11,
+    "name": "Tuần Hồn Phiên",
+    "grade": "normal"
+  },
+  {
+    "id": 12,
+    "name": "Cuồng Phong Phiến",
+    "grade": "normal"
+  },
+  {
+    "id": 13,
+    "name": "Thanh Ngọc Hồ Lô",
+    "grade": "normal"
+  },
+  {
+    "id": 14,
+    "name": "Tử Kim Hồ Lô",
+    "grade": "normal"
+  },
+  {
+    "id": 15,
+    "name": "Ngũ Hành Đỉnh",
+    "grade": "normal"
+  },
+  {
+    "id": 16,
+    "name": "Cửu Long Tháp",
+    "grade": "gold"
+  },
+  {
+    "id": 17,
+    "name": "Trấn Sơn Ấn",
+    "grade": "normal"
+  },
+  {
+    "id": 18,
+    "name": "Linh Khê Lệnh",
+    "grade": "normal"
+  },
+  {
+    "id": 19,
+    "name": "Huyền Thiên Kính",
+    "grade": "normal"
+  },
+  {
+    "id": 20,
+    "name": "Kim Cương Chung",
+    "grade": "normal"
+  },
+  {
+    "id": 21,
+    "name": "Nhiếp Hồn Linh",
+    "grade": "normal"
+  },
+  {
+    "id": 22,
+    "name": "Thiên Cơ Bàn",
+    "grade": "normal"
+  },
+  {
+    "id": 23,
+    "name": "Ngọc Giản",
+    "grade": "gold"
+  },
+  {
+    "id": 24,
+    "name": "Vô Tự Thiên Thư",
+    "grade": "normal"
+  },
+  {
+    "id": 25,
+    "name": "Sơn Hà Quyển",
+    "grade": "red"
+  },
+  {
+    "id": 26,
+    "name": "Huyền Băng Châu",
+    "grade": "normal"
+  },
+  {
+    "id": 27,
+    "name": "Xích Dương Châu",
+    "grade": "normal"
+  },
+  {
+    "id": 28,
+    "name": "Thanh Liên Đăng",
+    "grade": "normal"
+  },
+  {
+    "id": 29,
+    "name": "Tam Bảo Ngọc Như Ý",
+    "grade": "normal"
+  },
+  {
+    "id": 30,
+    "name": "Cửu Tiết Tiên",
+    "grade": "gold"
+  }
+]

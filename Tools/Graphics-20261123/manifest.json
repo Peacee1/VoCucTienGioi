@@ -1,0 +1,122 @@
+[
+  {
+    "path": "ProjectSettings/QualitySettings.asset",
+    "before": "c1ed060f85623d3595b1e9eea133d957cd92191639a6edc51c638e3edcba240c",
+    "after": "43d6e8aa6e957f7a9bc423dec915ca300263abe24ae36ccf15769f3fc6fe0d46"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileGraphicsConfig.cs.meta",
+    "before": null,
+    "after": "29c5d7c31f3b4a143502f09c6b9397122a251498d8fe1748513602ff8da82429"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileGraphicsSettings.cs.meta",
+    "before": null,
+    "after": "bbb546ab11f42d11d2a9455791464b7f2a3db66004de2838bf3450993946775c"
+  },
+  {
+    "path": "Assets/Resources/Mobile/Settings/MobileColorGrade.asset",
+    "before": null,
+    "after": "199db5c478488e2397883f7a9f680d9d9a446049bd8336a6db1a1ef23143566e"
+  },
+  {
+    "path": "Assets/Resources/Mobile/Settings/MobileColorGrade.asset.meta",
+    "before": null,
+    "after": "026da8e89c7e31dd7fee7dd528d268b00a0460b2e9a85f199f80627af4b9ed13"
+  },
+  {
+    "path": "Assets/Resources/Mobile/Settings/MobileGraphicsConfig.asset",
+    "before": null,
+    "after": "8437ceef558da4615cf0ce214f6bf57831f2d738ed75e50df415c4a99dfb2ab3"
+  },
+  {
+    "path": "Assets/Resources/Mobile/Settings/MobileGraphicsConfig.asset.meta",
+    "before": null,
+    "after": "fa1ffb234b64b6958ef70741e78d1331f9f769092b5cc3f36d6f27c678926e73"
+  },
+  {
+    "path": "Assets/Resources/Mobile/UI/Settings/SettingsPanel.prefab",
+    "before": "a71b3a63146425c53ecbeb431c97541c77364c40e9ac3413e714e941bf0018d5",
+    "after": "e12c3aa171229c5ed7508ff83fb100a088f7796327aea1fec738ac0e3ee9c612"
+  },
+  {
+    "path": "Assets/Scenes/Mobile/KhuTapDich.unity",
+    "before": "88e7538d3f21965fbd71ffae5de5e93f1dbd0fc5549de58deefd05090c66c879",
+    "after": "a13a51d7d7cedce3452ca72840e3b06133cf43c8af72e6725217a93966995f06"
+  },
+  {
+    "path": "Assets/Settings/Mobile/Mobile-High.asset",
+    "before": null,
+    "after": "7d814bc85b0df7a5a1421a841dae093b2faa105daba89744e83aaf441afae9b9"
+  },
+  {
+    "path": "Assets/Settings/Mobile/Mobile-High.asset.meta",
+    "before": null,
+    "after": "503da0eed452862fa92d57473c4f231c8e039a060b54400f04531d5ce33985ea"
+  },
+  {
+    "path": "Assets/Settings/Mobile/Mobile-Low.asset",
+    "before": null,
+    "after": "315d15f0ebf8eacc2a2d59bdb6f3e272c642265f2bb1b5a2e633075d2a3a1533"
+  },
+  {
+    "path": "Assets/Settings/Mobile/Mobile-Low.asset.meta",
+    "before": null,
+    "after": "9178760894f5e397ef5634025907a6f482b7e94c62ac81a461315fdfd916b52a"
+  },
+  {
+    "path": "Assets/Settings/Mobile/Mobile-Medium.asset",
+    "before": null,
+    "after": "a79fa96ddc5a3359fada2bbda14dd1be719c0649026a20826ebad00ce1c4d8d8"
+  },
+  {
+    "path": "Assets/Settings/Mobile/Mobile-Medium.asset.meta",
+    "before": null,
+    "after": "6913e3e5b69138a0b65a0c508f28da5a3b3ae1d63764453cc07ed0ff8f91e93c"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileGameMenus.Settings.cs",
+    "before": "633d9286abd5c1823336dbc527c23178efcfb641ecc4237b1cbf199a2ba71949",
+    "after": "1847ed53efdf2e082c22486f54fa9ced4da761c0fa80af5ff6d455210f799f7a"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileGraphicsConfig.cs",
+    "before": null,
+    "after": "2d02661110a615254d9308fa547e764f9f86e4d7e445e0b307cdce7fefc65b5d"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileGraphicsSettings.cs",
+    "before": null,
+    "after": "ea6ca5561e11a2cd79c28722b50d73a1ead49230c63c65392aa4673973b8cc31"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileSpiritFlowPaths.cs",
+    "before": "5bd3e48da85f605b0e80ec1430623630d1b7beaab89f1bb88fe9163a2fbbdbcd",
+    "after": "6a44bf889ef4c42903411c4b7f0b00566b45cdf6e7ca2cf880faac12e70018ba"
+  },
+  {
+    "path": "Assets/Resources/Mobile/Courtyard/CaveCornerMist.shader",
+    "before": "51293355c19c750d2455758938753abe31a9afe01e94f265a12d6b1143928877",
+    "after": "b2acbb18a89def6bc5db57b6105199d840291dc74d6f228694d4671d45d126db"
+  },
+  {
+    "path": "Assets/Resources/Mobile/Courtyard/CaveSkylightRays.shader",
+    "before": "86e7b3446e21c1bfd092e23dc2581b19bafe631665e3ece27f07b645ba643cdb",
+    "after": "770fd5bbe27d6201137f7dca3fcd5a09ff651595428c36d4985761cdc97fa56d"
+  },
+  {
+    "path": "Assets/Resources/Mobile/Settings.meta",
+    "before": null,
+    "after": "b37959a0394d60154c0326761dc7edf282c241e513d87b9302ba99f7d4b25a3b"
+  },
+  {
+    "path": "Assets/Settings/Mobile.meta",
+    "before": null,
+    "after": "e29b49b4225d044625889a9a379369aa47a33ce0e1e4a6af79ddb7e6a60b40ad"
+  },
+  {
+    "path": "GAME_RULES.md",
+    "before": "a45e4368ed61bb52db936f9b9478d31e277748de3f9ea5e990b30f6be126efcb",
+    "after": "d7cb6cf36c275c9136205c913a51e4426247e051c745b55790e2e7b38ddab4ac"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "key": "DanhHieu",
+    "text": "Danh Hiệu",
+    "prop": "a small antique gold honor seal and jade medallion with a cream tassel",
+    "prompt": "Create ONE separate transparent mobile game page-heading sprite. Exact Vietnamese lettering, preserve all diacritics: \"Danh Hiệu\". Match the reference heading \"Nhân Vật\" closely in calligraphic type style, pale warm-gold lettering, thin antique-gold outline, soft shallow illustrated shading, flowing understated pale-jade silk/spirit ribbon behind text, fine gold cloud underline and one small thematic prop to the LEFT: a small antique gold honor seal and jade medallion with a cream tassel. Xianxia manhua 2D, delicate clean ink contours, restrained cel shading, no photoreal texture, no 3D render. Text remains dominant and highly legible; prop occupies around 18% width, not a separate huge icon. Wide horizontal composition approximately 3:1, centered balanced layout, full prop and all letters inside 7% transparent padding. Use exactly the same lettering height and visual weight across this four-title set; whole heading designed to sit beside the existing back button. No rectangular background, no UI button, no border frame, no extra words, no English, no watermark, no scattered sparkles. TRUE alpha-transparent outside lettering and small supporting ornaments. This is ONE sprite, not a sheet.",
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-bb318410-2efe-4a51-a139-fdfa00427d7c.png",
+    "installed": "C:\\Users\\Admin\\Ghep doi tik tok\\Assets\\Resources\\Mobile\\UI\\Headers\\Header-DanhHieu.png"
+  },
+  {
+    "key": "Canh",
+    "text": "Cánh",
+    "prop": "a delicate pair of small ivory and pale aqua feathers with gold bindings",
+    "prompt": "Create ONE separate transparent mobile game page-heading sprite. Exact Vietnamese lettering, preserve all diacritics: \"Cánh\". Match the reference heading \"Nhân Vật\" closely in calligraphic type style, pale warm-gold lettering, thin antique-gold outline, soft shallow illustrated shading, flowing understated pale-jade silk/spirit ribbon behind text, fine gold cloud underline and one small thematic prop to the LEFT: a delicate pair of small ivory and pale aqua feathers with gold bindings. Xianxia manhua 2D, delicate clean ink contours, restrained cel shading, no photoreal texture, no 3D render. Text remains dominant and highly legible; prop occupies around 18% width, not a separate huge icon. Wide horizontal composition approximately 3:1, centered balanced layout, full prop and all letters inside 7% transparent padding. Use exactly the same lettering height and visual weight across this four-title set; whole heading designed to sit beside the existing back button. No rectangular background, no UI button, no border frame, no extra words, no English, no watermark, no scattered sparkles. TRUE alpha-transparent outside lettering and small supporting ornaments. This is ONE sprite, not a sheet.",
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-236b8493-d718-405a-97a3-1190c20ac5f3.png",
+    "installed": "C:\\Users\\Admin\\Ghep doi tik tok\\Assets\\Resources\\Mobile\\UI\\Headers\\Header-Canh.png"
+  },
+  {
+    "key": "PhapBao",
+    "text": "Pháp Bảo",
+    "prop": "a small antique golden cultivation cauldron and jade charm",
+    "prompt": "Create ONE separate transparent mobile game page-heading sprite. Exact Vietnamese lettering, preserve all diacritics: \"Pháp Bảo\". Match the reference heading \"Nhân Vật\" closely in calligraphic type style, pale warm-gold lettering, thin antique-gold outline, soft shallow illustrated shading, flowing understated pale-jade silk/spirit ribbon behind text, fine gold cloud underline and one small thematic prop to the LEFT: a small antique golden cultivation cauldron and jade charm. Xianxia manhua 2D, delicate clean ink contours, restrained cel shading, no photoreal texture, no 3D render. Text remains dominant and highly legible; prop occupies around 18% width, not a separate huge icon. Wide horizontal composition approximately 3:1, centered balanced layout, full prop and all letters inside 7% transparent padding. Use exactly the same lettering height and visual weight across this four-title set; whole heading designed to sit beside the existing back button. No rectangular background, no UI button, no border frame, no extra words, no English, no watermark, no scattered sparkles. TRUE alpha-transparent outside lettering and small supporting ornaments. This is ONE sprite, not a sheet.",
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-e52df698-f69b-46f8-a86a-5aaa73775248.png",
+    "installed": "C:\\Users\\Admin\\Ghep doi tik tok\\Assets\\Resources\\Mobile\\UI\\Headers\\Header-PhapBao.png"
+  },
+  {
+    "key": "ToaKy",
+    "text": "Tọa Kỵ",
+    "prop": "a graceful miniature azure spirit dragon head with ivory horns and a jade bridle",
+    "prompt": "Create ONE separate transparent mobile game page-heading sprite. Exact Vietnamese lettering, preserve all diacritics: \"Tọa Kỵ\". Match the reference heading \"Nhân Vật\" closely in calligraphic type style, pale warm-gold lettering, thin antique-gold outline, soft shallow illustrated shading, flowing understated pale-jade silk/spirit ribbon behind text, fine gold cloud underline and one small thematic prop to the LEFT: a graceful miniature azure spirit dragon head with ivory horns and a jade bridle. Xianxia manhua 2D, delicate clean ink contours, restrained cel shading, no photoreal texture, no 3D render. Text remains dominant and highly legible; prop occupies around 18% width, not a separate huge icon. Wide horizontal composition approximately 3:1, centered balanced layout, full prop and all letters inside 7% transparent padding. Use exactly the same lettering height and visual weight across this four-title set; whole heading designed to sit beside the existing back button. No rectangular background, no UI button, no border frame, no extra words, no English, no watermark, no scattered sparkles. TRUE alpha-transparent outside lettering and small supporting ornaments. This is ONE sprite, not a sheet.",
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-098c18ed-d551-47d8-8b51-401680f655b7.png",
+    "installed": "C:\\Users\\Admin\\Ghep doi tik tok\\Assets\\Resources\\Mobile\\UI\\Headers\\Header-ToaKy.png"
+  }
+]

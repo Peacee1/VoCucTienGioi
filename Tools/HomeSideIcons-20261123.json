@@ -1,0 +1,31 @@
+{
+  "generator": "built-in image_gen",
+  "assets": [
+    {
+      "name": "Icon-Shop",
+      "prompt": "Use supplied existing mail icon as visual-family reference. Generate exactly one separate xianxia mobile game menu icon: a small open jade-green brocade treasure pouch, three bright gold coins and a tiny elegant merchant stall canopy; readable clean silhouette. Round deep jade teal medallion with thin double antique gold rim, 2D hand-painted manhua cel shading, consistent with reference, no photorealism. Exact Vietnamese label 'Cửa Hàng' below circle, bold warm ivory-gold lettering with a subtle dark outline, accurate diacritics and easy to read small. Round medallion must remain a true circle. Opaque inside icon, actual alpha transparent exterior around icon and text. Tight balanced square framing, no red notification dot, no extra icons, no background scenery.",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-b702def3-313c-44d6-aa82-057a9a9a674d.png",
+      "destination": "Assets\\Resources\\Mobile\\UI\\MenuIcons\\Icon-Shop.png",
+      "uv": {
+        "serializedVersion": 2,
+        "x": 0.18819776714513556,
+        "y": 0.13875598086124397,
+        "width": 0.6220095693779905,
+        "height": 0.759170653907496
+      }
+    },
+    {
+      "name": "Icon-Mentorship",
+      "prompt": "Use supplied existing mail icon as visual-family reference. Generate exactly one separate xianxia mobile game menu icon: a dignified adult cultivation master and a younger disciple, two small stylized ivory-and-jade robed figures facing an open golden teaching scroll, warm shared spiritual glow; simple readable silhouettes. Round deep jade teal medallion with thin double antique gold rim, 2D hand-painted manhua cel shading, consistent with reference, no photorealism. Exact Vietnamese label 'Sư Đồ' below circle, bold warm ivory-gold lettering with a subtle dark outline, accurate diacritics and easy to read small. Round medallion must remain a true circle. Opaque inside icon, actual alpha transparent exterior around icon and text. Tight balanced square framing, no red notification dot, no extra icons, no background scenery.",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-aaa6340a-66ab-4f14-b63f-c2a899777ed4.png",
+      "destination": "Assets\\Resources\\Mobile\\UI\\MenuIcons\\Icon-Mentorship.png",
+      "uv": {
+        "serializedVersion": 2,
+        "x": 0.19776714513556617,
+        "y": 0.16108452950558216,
+        "width": 0.5909090909090909,
+        "height": 0.7376395534290271
+      }
+    }
+  ]
+}

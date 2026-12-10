@@ -1,0 +1,1708 @@
+[
+  {
+    "name": "Gear-female-boots-1",
+    "gender": "female",
+    "type": "boots",
+    "tier": 1,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-b88dac35-6641-4384-a1e6-745dc3495263.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-1.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-boots-1.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-boots-2",
+    "gender": "female",
+    "type": "boots",
+    "tier": 2,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-a57ea050-489e-4904-b258-303e15e92711.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-2.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-boots-2.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-boots-7",
+    "gender": "female",
+    "type": "boots",
+    "tier": 7,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-d6386bdd-e547-445d-bfab-e664bc0f4a80.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-7.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-boots-7.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-boots-4",
+    "gender": "female",
+    "type": "boots",
+    "tier": 4,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-f8afbd4b-4f7c-46ad-997c-8cbdc7bb66fe.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-4.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-boots-4.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-boots-8",
+    "gender": "female",
+    "type": "boots",
+    "tier": 8,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-18bdc7e4-d923-449c-9edc-f52cc4eaaf7f.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-8.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-boots-8.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-boots-10",
+    "gender": "female",
+    "type": "boots",
+    "tier": 10,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-dc6b73bd-f4db-4624-b6de-27cc328d6b4e.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-10.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-boots-10.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-boots-3",
+    "gender": "female",
+    "type": "boots",
+    "tier": 3,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-5b8c1068-5255-4e54-832a-43013b9e5b44.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-3.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-boots-3.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-boots-9",
+    "gender": "female",
+    "type": "boots",
+    "tier": 9,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-34a99406-2aa5-4e5d-8d35-5a5592d58762.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-9.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-boots-9.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-chest-2",
+    "gender": "female",
+    "type": "chest",
+    "tier": 2,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-3c4a2f76-1cc7-40fa-9d76-342c60c8d736.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-2.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-chest-2.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-chest-1",
+    "gender": "female",
+    "type": "chest",
+    "tier": 1,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-17c12536-62f3-4e34-a2ae-7f393983ef54.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-1.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-chest-1.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-chest-3",
+    "gender": "female",
+    "type": "chest",
+    "tier": 3,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-70402c27-7540-4b0b-94b5-0662ae9fb33f.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-3.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-chest-3.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-boots-6",
+    "gender": "female",
+    "type": "boots",
+    "tier": 6,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-3e8a4fd8-6854-4c99-9037-6d6c761689f6.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-6.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-boots-6.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-chest-5",
+    "gender": "female",
+    "type": "chest",
+    "tier": 5,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-8a7b3fa9-c55c-4498-a2bc-3acc124875c1.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-5.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-chest-5.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-chest-7",
+    "gender": "female",
+    "type": "chest",
+    "tier": 7,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-e92b40cb-0c44-4c5d-99b8-cddb8141f79b.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-7.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-chest-7.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-boots-5",
+    "gender": "female",
+    "type": "boots",
+    "tier": 5,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-454e3296-0410-41b3-abcf-effe483fdbcb.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-boots-5.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-boots-5.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-chest-4",
+    "gender": "female",
+    "type": "chest",
+    "tier": 4,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-9b59acc8-ff5e-40a0-96c3-df34518862cb.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-4.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-chest-4.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-chest-6",
+    "gender": "female",
+    "type": "chest",
+    "tier": 6,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-56a44cce-96c4-4bda-9993-66838a614708.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-6.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-chest-6.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-chest-9",
+    "gender": "female",
+    "type": "chest",
+    "tier": 9,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-ae87f519-460c-435e-8ad0-fbf11407afb0.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-9.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-chest-9.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-gloves-2",
+    "gender": "female",
+    "type": "gloves",
+    "tier": 2,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-7c5713dd-4d0a-4196-8304-7d2f717d3b06.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-2.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-gloves-2.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-chest-8",
+    "gender": "female",
+    "type": "chest",
+    "tier": 8,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-63f37f37-3668-47b7-bd86-d40e56bebe3b.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-8.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-chest-8.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-gloves-3",
+    "gender": "female",
+    "type": "gloves",
+    "tier": 3,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-257e4525-0734-4ba1-ba23-bd1e22839c1d.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-3.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-gloves-3.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-chest-10",
+    "gender": "female",
+    "type": "chest",
+    "tier": 10,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-b78f5607-d3de-450b-9e58-400117528ff9.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-chest-10.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-chest-10.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-gloves-1",
+    "gender": "female",
+    "type": "gloves",
+    "tier": 1,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-cab6e3b1-1d28-4d72-98e2-d42cdf78cf61.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-1.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-gloves-1.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-gloves-4",
+    "gender": "female",
+    "type": "gloves",
+    "tier": 4,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-c987e21d-25b3-41ad-be6c-4c7f1b8bf248.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-4.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-gloves-4.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-gloves-7",
+    "gender": "female",
+    "type": "gloves",
+    "tier": 7,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-888c1f13-305d-4207-9b86-994d0d4a97dd.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-7.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-gloves-7.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-gloves-9",
+    "gender": "female",
+    "type": "gloves",
+    "tier": 9,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-2753e6cd-1264-4973-b51b-7a3e7f84f5c7.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-9.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-gloves-9.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-gloves-5",
+    "gender": "female",
+    "type": "gloves",
+    "tier": 5,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-18efbefa-060c-4b3b-a345-4507e0952214.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-5.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-gloves-5.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-gloves-8",
+    "gender": "female",
+    "type": "gloves",
+    "tier": 8,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-dae1246a-4f76-4265-9af0-bbcccca659e1.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-8.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-gloves-8.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-helmet-2",
+    "gender": "female",
+    "type": "helmet",
+    "tier": 2,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-26a8f974-d601-4f13-8ef8-75259aeaaf7d.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-2.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-helmet-2.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-gloves-10",
+    "gender": "female",
+    "type": "gloves",
+    "tier": 10,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-69f7fb50-acf5-4cdb-a83a-450ffcee056f.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-10.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-gloves-10.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-gloves-6",
+    "gender": "female",
+    "type": "gloves",
+    "tier": 6,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-1bc3443d-96a4-41f4-9c4c-453c87fc26c6.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-gloves-6.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-gloves-6.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-helmet-5",
+    "gender": "female",
+    "type": "helmet",
+    "tier": 5,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-923870cb-4b54-4655-876a-17cdd9e89bc8.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-5.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-helmet-5.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-helmet-3",
+    "gender": "female",
+    "type": "helmet",
+    "tier": 3,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-5e2df8aa-9f69-43a4-88ae-6e22955a7684.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-3.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-helmet-3.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-helmet-1",
+    "gender": "female",
+    "type": "helmet",
+    "tier": 1,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-1075c68c-a5ed-43cb-8e5c-16c6c2155208.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-1.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-helmet-1.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-helmet-7",
+    "gender": "female",
+    "type": "helmet",
+    "tier": 7,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-38a13459-7549-4cc4-bb21-f8cedb31d1d1.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-7.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-helmet-7.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-helmet-4",
+    "gender": "female",
+    "type": "helmet",
+    "tier": 4,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-2aa14b1c-a236-4bdd-bbc3-e03baef84a46.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-4.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-helmet-4.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-helmet-6",
+    "gender": "female",
+    "type": "helmet",
+    "tier": 6,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-c3e0e2db-d7c9-43f8-8f81-57aa849c3b88.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-6.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-helmet-6.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-helmet-8",
+    "gender": "female",
+    "type": "helmet",
+    "tier": 8,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-092269a9-a31d-4f94-9275-e5fd3e4af8d9.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-8.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-helmet-8.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-legs-2",
+    "gender": "female",
+    "type": "legs",
+    "tier": 2,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-b524169e-1a36-4a7c-af3e-fd298384750f.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-2.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-legs-2.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-legs-3",
+    "gender": "female",
+    "type": "legs",
+    "tier": 3,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-df6566ca-52e4-4c8f-b001-ccc4550a3523.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-3.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-legs-3.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-legs-5",
+    "gender": "female",
+    "type": "legs",
+    "tier": 5,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-4f480fa5-69bc-4ce0-91a6-ac5cbeef8a12.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-5.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-legs-5.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-helmet-9",
+    "gender": "female",
+    "type": "helmet",
+    "tier": 9,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-dc24aa6f-bc00-4769-a328-1d9ea03c5898.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-9.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-helmet-9.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-legs-6",
+    "gender": "female",
+    "type": "legs",
+    "tier": 6,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-91263337-7986-47c1-a2a5-4c4f37006440.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-6.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-legs-6.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-legs-7",
+    "gender": "female",
+    "type": "legs",
+    "tier": 7,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-fb687f3f-c4c4-4660-858f-5a7dffe23182.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-7.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-legs-7.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-legs-4",
+    "gender": "female",
+    "type": "legs",
+    "tier": 4,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-b4012125-b7fc-4a17-ae93-2d1d892bceb0.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-4.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-legs-4.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-helmet-10",
+    "gender": "female",
+    "type": "helmet",
+    "tier": 10,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-90fa2797-e594-4d02-bae5-de18cec15bd4.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-helmet-10.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-helmet-10.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-legs-8",
+    "gender": "female",
+    "type": "legs",
+    "tier": 8,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-68e45ce3-fdd6-4921-b9c0-6f73ba0bf8c6.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-8.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-legs-8.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-legs-9",
+    "gender": "female",
+    "type": "legs",
+    "tier": 9,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-b12e5c0e-fe26-4a0c-b59d-589855803c99.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-9.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-legs-9.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-boots-2",
+    "gender": "male",
+    "type": "boots",
+    "tier": 2,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-59226848-d506-4bfa-bd4b-f786831bf6be.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-2.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-boots-2.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-legs-1",
+    "gender": "female",
+    "type": "legs",
+    "tier": 1,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-1ea309b7-741d-4251-8baa-4a710fb57601.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-1.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-legs-1.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-female-legs-10",
+    "gender": "female",
+    "type": "legs",
+    "tier": 10,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-280a079b-0b04-4ef6-a94b-2148ffa2999f.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-female-legs-10.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-female-legs-10.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-boots-3",
+    "gender": "male",
+    "type": "boots",
+    "tier": 3,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-613d6835-95c8-4f66-a2f2-ebdc6509d1cc.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-3.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-boots-3.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-boots-6",
+    "gender": "male",
+    "type": "boots",
+    "tier": 6,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-3c2097c1-0079-4234-8783-ae458d63aecf.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-6.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-boots-6.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-boots-1",
+    "gender": "male",
+    "type": "boots",
+    "tier": 1,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-b791e1c5-edc2-4d8e-a827-20a6cba6d087.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-1.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-boots-1.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-boots-7",
+    "gender": "male",
+    "type": "boots",
+    "tier": 7,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-2b2013a7-3997-4b70-b7e5-322994f27f25.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-7.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-boots-7.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-boots-4",
+    "gender": "male",
+    "type": "boots",
+    "tier": 4,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-8b2d38f2-a67f-4b01-a9f6-341e20b306bc.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-4.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-boots-4.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-boots-9",
+    "gender": "male",
+    "type": "boots",
+    "tier": 9,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-8e55d741-21cf-4183-87a1-656ee8122260.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-9.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-boots-9.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-boots-10",
+    "gender": "male",
+    "type": "boots",
+    "tier": 10,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-323f1dfc-07a4-4313-867a-95262abb13e5.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-10.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-boots-10.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-boots-8",
+    "gender": "male",
+    "type": "boots",
+    "tier": 8,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-33fea78d-d9c0-41e5-96fd-686fea8ec225.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-8.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-boots-8.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-chest-2",
+    "gender": "male",
+    "type": "chest",
+    "tier": 2,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-ed8f9ea4-0376-45be-a231-ef5d1f10306d.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-2.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-chest-2.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-boots-5",
+    "gender": "male",
+    "type": "boots",
+    "tier": 5,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-00b00049-bd65-4d26-a011-7f3f5743bbfc.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-boots-5.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-boots-5.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-chest-3",
+    "gender": "male",
+    "type": "chest",
+    "tier": 3,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-30e40378-06d0-4f69-bca0-a4503cc4490f.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-3.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-chest-3.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-chest-4",
+    "gender": "male",
+    "type": "chest",
+    "tier": 4,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-e1f6d398-9d91-4523-8c73-7d052c8527db.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-4.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-chest-4.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-chest-1",
+    "gender": "male",
+    "type": "chest",
+    "tier": 1,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-c2a714f9-7244-4537-94fe-bc2355ca8336.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-1.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-chest-1.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-chest-8",
+    "gender": "male",
+    "type": "chest",
+    "tier": 8,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-8cfe9364-4078-4a39-8e48-6a36ae56279a.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-8.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-chest-8.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-chest-5",
+    "gender": "male",
+    "type": "chest",
+    "tier": 5,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-d0c9f386-3ebc-43e0-98cd-653964615b5a.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-5.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-chest-5.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-chest-9",
+    "gender": "male",
+    "type": "chest",
+    "tier": 9,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-541593db-d9d7-4a9b-bbfc-66ec85718579.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-9.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-chest-9.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-gloves-1",
+    "gender": "male",
+    "type": "gloves",
+    "tier": 1,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-dfd4a607-2bb9-42c7-909c-9b24e0dc2c6c.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-1.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-gloves-1.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-chest-6",
+    "gender": "male",
+    "type": "chest",
+    "tier": 6,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-4c347f4e-cb31-459a-816f-5a0cdaaf379d.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-6.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-chest-6.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-gloves-2",
+    "gender": "male",
+    "type": "gloves",
+    "tier": 2,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-377a3b3f-63d1-4d65-8e6d-f9be7fd3a0e0.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-2.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-gloves-2.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-gloves-4",
+    "gender": "male",
+    "type": "gloves",
+    "tier": 4,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-416dd32b-fbf0-4899-8ea7-678ceedf5b5d.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-4.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-gloves-4.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-gloves-3",
+    "gender": "male",
+    "type": "gloves",
+    "tier": 3,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-6c977c62-7211-4a02-84d2-ad803f5edbea.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-3.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-gloves-3.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-chest-7",
+    "gender": "male",
+    "type": "chest",
+    "tier": 7,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-f1b67771-c1d8-4ae4-9d0e-68d535ea1204.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-7.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-chest-7.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-chest-10",
+    "gender": "male",
+    "type": "chest",
+    "tier": 10,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-6e3d27af-d0b4-413a-a5ee-345fb032759a.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-chest-10.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-chest-10.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-gloves-7",
+    "gender": "male",
+    "type": "gloves",
+    "tier": 7,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-f101fb44-5afc-4542-85bb-11dc552c0169.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-7.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-gloves-7.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-gloves-5",
+    "gender": "male",
+    "type": "gloves",
+    "tier": 5,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-6e8ea5b0-5be4-4260-ad45-06e9b966d5e3.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-5.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-gloves-5.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-gloves-8",
+    "gender": "male",
+    "type": "gloves",
+    "tier": 8,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-35459d0a-ab14-490a-88d6-a19b6628440b.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-8.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-gloves-8.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-helmet-1",
+    "gender": "male",
+    "type": "helmet",
+    "tier": 1,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-e61bca58-048a-400a-b096-a3e0682dd6a7.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-1.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-helmet-1.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-helmet-2",
+    "gender": "male",
+    "type": "helmet",
+    "tier": 2,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-a60a8865-c833-4085-a8c6-e52bdbe038ae.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-2.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-helmet-2.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-gloves-6",
+    "gender": "male",
+    "type": "gloves",
+    "tier": 6,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-1d192eb1-adac-4263-b79c-bff0dca30ce3.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-6.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-gloves-6.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-gloves-9",
+    "gender": "male",
+    "type": "gloves",
+    "tier": 9,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-3d9da01e-3443-40e8-b1a9-efe8b72f29a3.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-9.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-gloves-9.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-helmet-4",
+    "gender": "male",
+    "type": "helmet",
+    "tier": 4,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-d3a98f94-c707-4df7-ab2c-424993287b59.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-4.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-helmet-4.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-helmet-3",
+    "gender": "male",
+    "type": "helmet",
+    "tier": 3,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-5f314a81-2a35-4158-a987-beefcb589534.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-3.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-helmet-3.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-gloves-10",
+    "gender": "male",
+    "type": "gloves",
+    "tier": 10,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-8f7373a5-706e-406d-9c01-0e85c4a2380a.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-gloves-10.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-gloves-10.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-helmet-7",
+    "gender": "male",
+    "type": "helmet",
+    "tier": 7,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-6c4fbff2-a92b-475e-9b1e-f75b73481230.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-7.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-helmet-7.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-helmet-5",
+    "gender": "male",
+    "type": "helmet",
+    "tier": 5,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-de3c7ec3-07c7-4bb5-ab3b-c1afd4cceb75.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-5.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-helmet-5.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-helmet-8",
+    "gender": "male",
+    "type": "helmet",
+    "tier": 8,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-f4ce0755-62f2-4e43-bfdd-4ee1fc1752b1.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-8.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-helmet-8.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-legs-2",
+    "gender": "male",
+    "type": "legs",
+    "tier": 2,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-e32a6ee1-b466-4b5e-8603-e967d502f166.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-2.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-legs-2.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-helmet-6",
+    "gender": "male",
+    "type": "helmet",
+    "tier": 6,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-d05d4a58-c1e4-400d-a907-ba0fd386287a.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-6.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-helmet-6.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-helmet-9",
+    "gender": "male",
+    "type": "helmet",
+    "tier": 9,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-07503ec6-503d-4ec6-8069-79dd2dd432f9.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-9.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-helmet-9.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-legs-3",
+    "gender": "male",
+    "type": "legs",
+    "tier": 3,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-c3f3f3fb-2c91-4130-980c-663c80b12db1.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-3.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-legs-3.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-legs-4",
+    "gender": "male",
+    "type": "legs",
+    "tier": 4,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-071b0a62-d961-439f-852b-604233e824be.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-4.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-legs-4.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-helmet-10",
+    "gender": "male",
+    "type": "helmet",
+    "tier": 10,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-558160bf-15ae-4673-8f70-42af59cad98c.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-helmet-10.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-helmet-10.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-legs-6",
+    "gender": "male",
+    "type": "legs",
+    "tier": 6,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-c5a361e9-4b3a-4104-a7ca-95635cee30d3.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-6.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-legs-6.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-legs-9",
+    "gender": "male",
+    "type": "legs",
+    "tier": 9,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-91a2ecaf-8030-40ee-8f1b-d423cea7d41a.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-9.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-legs-9.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-legs-7",
+    "gender": "male",
+    "type": "legs",
+    "tier": 7,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-c81b361e-d5dc-4203-8843-867bc0bf362b.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-7.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-legs-7.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-legs-5",
+    "gender": "male",
+    "type": "legs",
+    "tier": 5,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-d103a4f5-5433-4027-a6c5-08b29e91b758.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-5.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-legs-5.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-legs-1",
+    "gender": "male",
+    "type": "legs",
+    "tier": 1,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-399b292e-5c8f-400a-bb42-366b599d923b.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-1.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-legs-1.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-shared-weapon-2",
+    "gender": "shared",
+    "type": "weapon",
+    "tier": 2,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-bceeed81-7f06-452c-8b5e-93bfe8c98c5c.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-2.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-shared-weapon-2.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-shared-weapon-1",
+    "gender": "shared",
+    "type": "weapon",
+    "tier": 1,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-b09aec61-60a4-4511-a802-a503c5301671.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-1.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-shared-weapon-1.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-legs-8",
+    "gender": "male",
+    "type": "legs",
+    "tier": 8,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-520474c3-d35c-42d9-8f43-c1bf2b5c863e.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-8.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-legs-8.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-male-legs-10",
+    "gender": "male",
+    "type": "legs",
+    "tier": 10,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-3a0d2df7-ceb5-4d58-9e8c-2abfb2e7dcde.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-male-legs-10.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-male-legs-10.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-shared-weapon-4",
+    "gender": "shared",
+    "type": "weapon",
+    "tier": 4,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-4ba1401b-15d4-4b54-9abc-1cfb065dbbc6.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-4.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-shared-weapon-4.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-shared-weapon-3",
+    "gender": "shared",
+    "type": "weapon",
+    "tier": 3,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-b568fe56-384a-4a0b-bab5-0e71e92b08a2.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-3.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-shared-weapon-3.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-shared-weapon-5",
+    "gender": "shared",
+    "type": "weapon",
+    "tier": 5,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-58ffc6d4-eaf6-4e30-9ff5-8aaa7c3e3f81.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-5.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-shared-weapon-5.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-shared-weapon-7",
+    "gender": "shared",
+    "type": "weapon",
+    "tier": 7,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-5816cce2-f834-4ea8-89ba-0b9bd9b1a3ad.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-7.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-shared-weapon-7.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-shared-weapon-10",
+    "gender": "shared",
+    "type": "weapon",
+    "tier": 10,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-6f7c42bb-00eb-4cf9-bb13-dc2aebfe36bb.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-10.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-shared-weapon-10.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-shared-weapon-6",
+    "gender": "shared",
+    "type": "weapon",
+    "tier": 6,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-e14f8d30-9c3a-4b70-9f00-155f7680a2a0.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-6.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-shared-weapon-6.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-shared-weapon-8",
+    "gender": "shared",
+    "type": "weapon",
+    "tier": 8,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-ac69af40-3478-4a5b-96c0-ee6a4e5de831.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-8.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-shared-weapon-8.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "GearBox2",
+    "type": "chestbox",
+    "tier": 2,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-ddd711df-e233-42ea-87e2-ce3389a102a7.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/GearBox2.png",
+      "Assets/Resources/Mobile/UI/Portraits/GearBox2.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "GearBox3",
+    "type": "chestbox",
+    "tier": 3,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-79152e72-103d-4a9e-bedb-3b3c0a3ddd64.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/GearBox3.png",
+      "Assets/Resources/Mobile/UI/Portraits/GearBox3.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "GearBox",
+    "type": "chestbox",
+    "tier": 1,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-fd219b75-3df3-4cf0-b287-e5c2bd56f5a1.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/GearBox.png",
+      "Assets/Resources/Mobile/UI/Portraits/GearBox.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "Gear-shared-weapon-9",
+    "gender": "shared",
+    "type": "weapon",
+    "tier": 9,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-19a54e29-f9bc-44b9-bf5f-67a81c22679f.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/Gear-shared-weapon-9.png",
+      "Assets/Resources/Mobile/UI/Portraits/Gear-shared-weapon-9.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  },
+  {
+    "name": "EnhancementStone",
+    "type": "stone",
+    "tier": 1,
+    "path": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-01dd5ab0-81c7-4ce7-8c96-78bd2a6693c1.png",
+    "installed": [
+      "Assets/Resources/Shared/Cultivation/Equipment/EnhancementStone.png",
+      "Assets/Resources/Mobile/UI/Portraits/EnhancementStone.png"
+    ],
+    "dimensions": [
+      1254,
+      1254
+    ]
+  }
+]

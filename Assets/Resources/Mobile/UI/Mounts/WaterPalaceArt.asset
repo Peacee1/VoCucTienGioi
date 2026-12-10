@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2275bccfb02f3242aa3c2291669fec3, type: 3}
+  m_Name: WaterPalaceArt
+  m_EditorClassIdentifier:
+  members:
+  - {fileID: 2800000, guid: 38cb500c46c94c6a95a0fcad2ece6b02, type: 3}
+  - {fileID: 2800000, guid: e10c70fd8a624a1fb3a0af9cf4feabb5, type: 3}
+  - {fileID: 2800000, guid: 84f1a4a2c2d943658f0f9ccda20089e8, type: 3}
+  - {fileID: 2800000, guid: b12cb41798c048ef813e423f6252f564, type: 3}
+  ride: {fileID: 7152109935418368017, guid: 9c692dae41f314640976ca9b8f94662b, type: 3}

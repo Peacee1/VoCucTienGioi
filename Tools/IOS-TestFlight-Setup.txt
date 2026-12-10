@@ -1,0 +1,6 @@
+Vô Cực Tiên Giới — iOS / TestFlight
+
+Cấu hình Cloud Build và chứng chỉ đã được tạo.
+Quy trình chính thức: GAME_RULES.md, mục Quy trình build iOS và TestFlight.
+File riêng tư: C:/Users/Admin/.private/VoCucTienGioi-Build/
+Không lưu private key hoặc mật khẩu trong project.

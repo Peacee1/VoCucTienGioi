@@ -1,0 +1,30 @@
+Built-in image generation; one individual transparent paired-wing asset per call.
+Style reference: Assets/Resources/Shared/StyleReferences/Cultivation-Manhua-Style.png.
+Design reference: original Wing1-Wing25 contact sheet. Rendering reference for Wing2-Wing25: new Wing1.
+Common prompt: clean hand-drawn 2D xianxia manhua anime; thin dark ink outlines; restrained cel shading; clear color planes; simplify microscopic photo detail; preserve each original numbered wing theme. Matched symmetrical paired wings, front view, same scale and centered roots, true transparent background, complete tips, no character/text/numbers/frame/scene/particles, no photo texture or 3D render. One asset per image, never a sheet.
+
+Wing1: purple raven feather
+Wing2: midnight navy raven feather
+Wing3: deep crimson bat membrane with charcoal ribs
+Wing4: black phoenix feathers with orange ember edges
+Wing5: ice blue crystalline feather
+Wing6: jade green feather with antique gold roots
+Wing7: golden orange phoenix fire feather
+Wing8: silver white angel feather
+Wing9: black violet angular shadow feather
+Wing10: scarlet phoenix feather with gold roots
+Wing11: turquoise dragon membrane with gold filigree
+Wing12: orange autumn maple-leaf feather
+Wing13: lavender blue celestial light feather with gold roots
+Wing14: ivory cream feather with subtle gold roots
+Wing15: sapphire blue butterfly wings with delicate veins
+Wing16: emerald feather with antique gold filigree
+Wing17: soft pink peach blossom feather
+Wing18: smoky charcoal silver flowing feather
+Wing19: bronze gold metal feather with engraved gold roots
+Wing20: pearl white feather with pale gold roots
+Wing21: purple amethyst flame-shaped feather
+Wing22: white lotus-petal wings with tiny gold accents
+Wing23: burning red orange phoenix feather
+Wing24: deep violet feather with silver carved roots
+Wing25: midnight blue feather with cyan highlights

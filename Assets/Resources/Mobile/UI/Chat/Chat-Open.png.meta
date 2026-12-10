@@ -1,0 +1,4461 @@
+fileFormatVersion: 2
+guid: 9800a97a7b9b1cf489e7ce1c7f02e2dd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3367315153822651181
+    second: Chat-Open_0
+  - first:
+      213: 8089798630538809109
+    second: Chat-Open_1
+  - first:
+      213: 7665215182751390411
+    second: Chat-Open_2
+  - first:
+      213: -7417583508883431442
+    second: Chat-Open_3
+  - first:
+      213: 59140548083515669
+    second: Chat-Open_4
+  - first:
+      213: 632797175008585150
+    second: Chat-Open_5
+  - first:
+      213: 9048988918015075144
+    second: Chat-Open_6
+  - first:
+      213: -9144458109981635472
+    second: Chat-Open_7
+  - first:
+      213: -3126825149766119201
+    second: Chat-Open_8
+  - first:
+      213: 4120249720182497005
+    second: Chat-Open_9
+  - first:
+      213: -472216440267988814
+    second: Chat-Open_10
+  - first:
+      213: 3033283599159546418
+    second: Chat-Open_11
+  - first:
+      213: -7922372407274530237
+    second: Chat-Open_12
+  - first:
+      213: -511217699600906980
+    second: Chat-Open_13
+  - first:
+      213: -3469925012746395493
+    second: Chat-Open_14
+  - first:
+      213: 1281726350718782267
+    second: Chat-Open_15
+  - first:
+      213: 901010740372578674
+    second: Chat-Open_16
+  - first:
+      213: -8008922876807951825
+    second: Chat-Open_17
+  - first:
+      213: 5605450826588850245
+    second: Chat-Open_18
+  - first:
+      213: -8932114129586667170
+    second: Chat-Open_19
+  - first:
+      213: 60717215603009283
+    second: Chat-Open_20
+  - first:
+      213: -8371200040744910193
+    second: Chat-Open_21
+  - first:
+      213: -5650761649866029406
+    second: Chat-Open_22
+  - first:
+      213: -7744622941202245768
+    second: Chat-Open_23
+  - first:
+      213: 1017103208910949947
+    second: Chat-Open_24
+  - first:
+      213: -3559601471927055989
+    second: Chat-Open_25
+  - first:
+      213: -8649626464037673621
+    second: Chat-Open_26
+  - first:
+      213: 6825143985029405047
+    second: Chat-Open_27
+  - first:
+      213: 4695622846637093812
+    second: Chat-Open_28
+  - first:
+      213: 31821666449630427
+    second: Chat-Open_29
+  - first:
+      213: -8039889049401735836
+    second: Chat-Open_30
+  - first:
+      213: -8824307126853566314
+    second: Chat-Open_31
+  - first:
+      213: -4511286441180416580
+    second: Chat-Open_32
+  - first:
+      213: 3604915925599032109
+    second: Chat-Open_33
+  - first:
+      213: 320930991143326742
+    second: Chat-Open_34
+  - first:
+      213: -3791934946892034131
+    second: Chat-Open_35
+  - first:
+      213: 5725855349609496049
+    second: Chat-Open_36
+  - first:
+      213: 1693541947268003104
+    second: Chat-Open_37
+  - first:
+      213: -4117003387207186831
+    second: Chat-Open_38
+  - first:
+      213: -5417373077835934209
+    second: Chat-Open_39
+  - first:
+      213: 4427187148780527128
+    second: Chat-Open_40
+  - first:
+      213: 4210550712860762475
+    second: Chat-Open_41
+  - first:
+      213: 3287254790531825055
+    second: Chat-Open_42
+  - first:
+      213: 335612206353092689
+    second: Chat-Open_43
+  - first:
+      213: 1167098696164370785
+    second: Chat-Open_44
+  - first:
+      213: -251291337279301321
+    second: Chat-Open_45
+  - first:
+      213: 4135382092798327756
+    second: Chat-Open_46
+  - first:
+      213: 340104860583495578
+    second: Chat-Open_47
+  - first:
+      213: 4893940778357198378
+    second: Chat-Open_48
+  - first:
+      213: -3439541879442721959
+    second: Chat-Open_49
+  - first:
+      213: 6476887496985930184
+    second: Chat-Open_50
+  - first:
+      213: -6047358289341915366
+    second: Chat-Open_51
+  - first:
+      213: -50156288510198528
+    second: Chat-Open_52
+  - first:
+      213: -3029605755908373529
+    second: Chat-Open_53
+  - first:
+      213: 9053999091755044627
+    second: Chat-Open_54
+  - first:
+      213: -7766481223207334634
+    second: Chat-Open_55
+  - first:
+      213: -3099413205604195629
+    second: Chat-Open_56
+  - first:
+      213: 4631016251590784740
+    second: Chat-Open_57
+  - first:
+      213: 3171650070131826160
+    second: Chat-Open_58
+  - first:
+      213: -1884004262383321668
+    second: Chat-Open_59
+  - first:
+      213: -7588058018994354048
+    second: Chat-Open_60
+  - first:
+      213: 8758582689785193871
+    second: Chat-Open_61
+  - first:
+      213: 4689427252614662996
+    second: Chat-Open_62
+  - first:
+      213: -7518581897445704824
+    second: Chat-Open_63
+  - first:
+      213: -393812827130305574
+    second: Chat-Open_64
+  - first:
+      213: -9128955437646986780
+    second: Chat-Open_65
+  - first:
+      213: -5455780057521715572
+    second: Chat-Open_66
+  - first:
+      213: 4043139080782938806
+    second: Chat-Open_67
+  - first:
+      213: 7482387259893588780
+    second: Chat-Open_68
+  - first:
+      213: 860053787820685250
+    second: Chat-Open_69
+  - first:
+      213: 6269714509205403728
+    second: Chat-Open_70
+  - first:
+      213: -3668779824653051177
+    second: Chat-Open_71
+  - first:
+      213: 8971109444286950558
+    second: Chat-Open_72
+  - first:
+      213: -293221036531643461
+    second: Chat-Open_73
+  - first:
+      213: -1919934827318168294
+    second: Chat-Open_74
+  - first:
+      213: -5851933287856419107
+    second: Chat-Open_75
+  - first:
+      213: 7949120028430273582
+    second: Chat-Open_76
+  - first:
+      213: 3947750253886270686
+    second: Chat-Open_77
+  - first:
+      213: -7577361861969522256
+    second: Chat-Open_78
+  - first:
+      213: 1276441707853754513
+    second: Chat-Open_79
+  - first:
+      213: -2728742667123746748
+    second: Chat-Open_80
+  - first:
+      213: 2868697481559668977
+    second: Chat-Open_81
+  - first:
+      213: 7620317105152432860
+    second: Chat-Open_82
+  - first:
+      213: -3701324755836534872
+    second: Chat-Open_83
+  - first:
+      213: 8059986441672071265
+    second: Chat-Open_84
+  - first:
+      213: 2982439048248730457
+    second: Chat-Open_85
+  - first:
+      213: -8790007923671009966
+    second: Chat-Open_86
+  - first:
+      213: 6538155690810810772
+    second: Chat-Open_87
+  - first:
+      213: -7595554777955633362
+    second: Chat-Open_88
+  - first:
+      213: 970540128227401776
+    second: Chat-Open_89
+  - first:
+      213: -6401717523540253712
+    second: Chat-Open_90
+  - first:
+      213: 325486399070164284
+    second: Chat-Open_91
+  - first:
+      213: 5161246574658818347
+    second: Chat-Open_92
+  - first:
+      213: 4216662114666397287
+    second: Chat-Open_93
+  - first:
+      213: 6622087678151260256
+    second: Chat-Open_94
+  - first:
+      213: -624467726053261725
+    second: Chat-Open_95
+  - first:
+      213: -4408365544402665297
+    second: Chat-Open_96
+  - first:
+      213: -8113444458233093733
+    second: Chat-Open_97
+  - first:
+      213: 1528721802510071803
+    second: Chat-Open_98
+  - first:
+      213: 7819328471041647740
+    second: Chat-Open_99
+  - first:
+      213: -5679886244495046551
+    second: Chat-Open_100
+  - first:
+      213: 3392538144797697471
+    second: Chat-Open_101
+  - first:
+      213: 2990605772844702578
+    second: Chat-Open_102
+  - first:
+      213: -2747663775904861790
+    second: Chat-Open_103
+  - first:
+      213: 3546269302795961280
+    second: Chat-Open_104
+  - first:
+      213: 2381121271708184951
+    second: Chat-Open_105
+  - first:
+      213: -1013533638101683206
+    second: Chat-Open_106
+  - first:
+      213: -5239726704226269593
+    second: Chat-Open_107
+  - first:
+      213: 2807386897327912079
+    second: Chat-Open_108
+  - first:
+      213: 8325461643237568344
+    second: Chat-Open_109
+  - first:
+      213: 3116010982538123113
+    second: Chat-Open_110
+  - first:
+      213: 2736620886834160352
+    second: Chat-Open_111
+  - first:
+      213: -4108148568734062022
+    second: Chat-Open_112
+  - first:
+      213: 4248557523255508056
+    second: Chat-Open_113
+  - first:
+      213: -4351960682340570415
+    second: Chat-Open_114
+  - first:
+      213: -574961241718353696
+    second: Chat-Open_115
+  - first:
+      213: 4599072410354370208
+    second: Chat-Open_116
+  - first:
+      213: 4786942165127899546
+    second: Chat-Open_117
+  - first:
+      213: 3117675879386412604
+    second: Chat-Open_118
+  - first:
+      213: 6719829147089445818
+    second: Chat-Open_119
+  - first:
+      213: -6300221754819637558
+    second: Chat-Open_120
+  - first:
+      213: 5879818988349654910
+    second: Chat-Open_121
+  - first:
+      213: -2881639208176169796
+    second: Chat-Open_122
+  - first:
+      213: -1701691898708210601
+    second: Chat-Open_123
+  - first:
+      213: 1290040180872126691
+    second: Chat-Open_124
+  - first:
+      213: 4126278425684290536
+    second: Chat-Open_125
+  - first:
+      213: -3747141504570201710
+    second: Chat-Open_126
+  - first:
+      213: 257090066697794003
+    second: Chat-Open_127
+  - first:
+      213: -6017754492677216102
+    second: Chat-Open_128
+  - first:
+      213: -3108605815247010319
+    second: Chat-Open_129
+  - first:
+      213: -26777438663731875
+    second: Chat-Open_130
+  - first:
+      213: 966579699188865458
+    second: Chat-Open_131
+  - first:
+      213: 2570340007874937636
+    second: Chat-Open_132
+  - first:
+      213: -3217499325958146893
+    second: Chat-Open_133
+  - first:
+      213: 7804814047742580999
+    second: Chat-Open_134
+  - first:
+      213: 5941187832686908802
+    second: Chat-Open_135
+  - first:
+      213: -4149133919453018663
+    second: Chat-Open_136
+  - first:
+      213: 4583353717110628076
+    second: Chat-Open_137
+  - first:
+      213: 6125876093800400780
+    second: Chat-Open_138
+  - first:
+      213: 6131559397978934469
+    second: Chat-Open_139
+  - first:
+      213: -2604317494930748932
+    second: Chat-Open_140
+  - first:
+      213: -5135260362889308224
+    second: Chat-Open_141
+  - first:
+      213: -2236056374550493515
+    second: Chat-Open_142
+  - first:
+      213: 1450565452413255288
+    second: Chat-Open_143
+  - first:
+      213: -164050155465903932
+    second: Chat-Open_144
+  - first:
+      213: 5755730447344468655
+    second: Chat-Open_145
+  - first:
+      213: -1998498820617296712
+    second: Chat-Open_146
+  - first:
+      213: -386783639832415357
+    second: Chat-Open_147
+  - first:
+      213: 3413420899852638234
+    second: Chat-Open_148
+  - first:
+      213: 7641724938013868390
+    second: Chat-Open_149
+  - first:
+      213: 6187100836792665622
+    second: Chat-Open_150
+  - first:
+      213: 1676403130521747426
+    second: Chat-Open_151
+  - first:
+      213: 2123026136386866080
+    second: Chat-Open_152
+  - first:
+      213: -4044130359010000472
+    second: Chat-Open_153
+  - first:
+      213: 1220469856011208264
+    second: Chat-Open_154
+  - first:
+      213: -882872497413895959
+    second: Chat-Open_155
+  - first:
+      213: -1867920926150973981
+    second: Chat-Open_156
+  - first:
+      213: -5491968399198171619
+    second: Chat-Open_157
+  - first:
+      213: -1004193739121266205
+    second: Chat-Open_158
+  - first:
+      213: -1207397315091872464
+    second: Chat-Open_159
+  - first:
+      213: -3752975263810766292
+    second: Chat-Open_160
+  - first:
+      213: 7427807260992912753
+    second: Chat-Open_161
+  - first:
+      213: 4509358888146900444
+    second: Chat-Open_162
+  - first:
+      213: 8456829497554811638
+    second: Chat-Open_163
+  - first:
+      213: -7820706931917680499
+    second: Chat-Open_164
+  - first:
+      213: 6082179922168036608
+    second: Chat-Open_165
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 1
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Chat-Open_0
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 1223
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc6c9955b4e441d0800000000000000
+      internalID: -3367315153822651181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_1
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 1166
+        width: 105
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f05bd2efcb44070800000000000000
+      internalID: 8089798630538809109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_2
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 1227
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcad3deb890506a60800000000000000
+      internalID: 7665215182751390411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_3
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 1209
+        width: 45
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef153549137f0990800000000000000
+      internalID: -7417583508883431442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_4
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 1221
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5110750e30c12d000800000000000000
+      internalID: 59140548083515669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_5
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 1189
+        width: 60
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5e14f8da528c800800000000000000
+      internalID: 632797175008585150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_6
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 1157
+        width: 23
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8432cb23a77749d70800000000000000
+      internalID: 9048988918015075144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_7
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 1006
+        width: 263
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07cca136ccb581180800000000000000
+      internalID: -9144458109981635472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_8
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 1205
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd0de69c7194b94d0800000000000000
+      internalID: -3126825149766119201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1242
+        height: 1176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee516d5a411e2930800000000000000
+      internalID: 4120249720182497005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_10
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1148
+        width: 42
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b02ab446a95279f0800000000000000
+      internalID: -472216440267988814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_11
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 1164
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2325ce6cc53681a20800000000000000
+      internalID: 3033283599159546418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_12
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 1157
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34a9b0625441e0290800000000000000
+      internalID: -7922372407274530237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_13
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1163
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c154564f53ac7e8f0800000000000000
+      internalID: -511217699600906980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_14
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 1173
+        width: 45
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b90220ad59958dfc0800000000000000
+      internalID: -3469925012746395493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_15
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 1171
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3bc9d9335b99c110800000000000000
+      internalID: 1281726350718782267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_16
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 1157
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27128be9e78018c00800000000000000
+      internalID: 901010740372578674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_17
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 1150
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2acc5e93179ad090800000000000000
+      internalID: -8008922876807951825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_18
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 1157
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5488fbce3df8acd40800000000000000
+      internalID: 5605450826588850245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_19
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 1156
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e514db40681ca0480800000000000000
+      internalID: -8932114129586667170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_20
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 1156
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 307a4c36cf5b7d000800000000000000
+      internalID: 60717215603009283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_21
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 1099
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f820aab5ae583db80800000000000000
+      internalID: -8371200040744910193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_22
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 1124
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a6c55de7367491b0800000000000000
+      internalID: -5650761649866029406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_23
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 1116
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8779c4eb772958490800000000000000
+      internalID: -7744622941202245768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_24
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 1114
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3e0c0bcaf97d1e00800000000000000
+      internalID: 1017103208910949947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_25
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 1109
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8984d32251c99ec0800000000000000
+      internalID: -3559601471927055989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_26
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 1082
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6567330f8a56f780800000000000000
+      internalID: -8649626464037673621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_27
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 1090
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77952901b48c7be50800000000000000
+      internalID: 6825143985029405047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_28
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 1112
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b3330db9143a2140800000000000000
+      internalID: 4695622846637093812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_29
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 1104
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd424e413ad017000800000000000000
+      internalID: 31821666449630427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_30
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1064
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4654bd8b1839c6090800000000000000
+      internalID: -8039889049401735836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_31
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 1008
+        width: 60
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69002fadb63c98580800000000000000
+      internalID: -8824307126853566314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_32
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 1040
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5b76132e0b461c0800000000000000
+      internalID: -4511286441180416580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_33
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 1060
+        width: 47
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d239a764feb370230800000000000000
+      internalID: 3604915925599032109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_34
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 1068
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 614138c390d247400800000000000000
+      internalID: 320930991143326742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_35
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 1066
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf4c1f9147506bc0800000000000000
+      internalID: -3791934946892034131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_36
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 1054
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fd7eb48a13567f40800000000000000
+      internalID: 5725855349609496049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_37
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 1058
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025f123ad6ba08710800000000000000
+      internalID: 1693541947268003104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_38
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 1060
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1768f6e6b377dd6c0800000000000000
+      internalID: -4117003387207186831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_39
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 1044
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff513df53ef91d4b0800000000000000
+      internalID: -5417373077835934209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_40
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1028
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81edc3d6147807d30800000000000000
+      internalID: 4427187148780527128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_41
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 1040
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6165dc9091ee6a30800000000000000
+      internalID: 4210550712860762475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_42
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1046
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9db9dbb0dcae9d20800000000000000
+      internalID: 3287254790531825055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_43
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 1044
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15016f5068558a400800000000000000
+      internalID: 335612206353092689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_44
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 1026
+        width: 53
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 169e2b2a41e523010800000000000000
+      internalID: 1167098696164370785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_45
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 1036
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73995523cdb338cf0800000000000000
+      internalID: -251291337279301321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_46
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 1000
+        width: 48
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccb71cb6a14d36930800000000000000
+      internalID: 4135382092798327756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_47
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 972
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a978679919b48b400800000000000000
+      internalID: 340104860583495578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_48
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 939
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e87cd6535cae340800000000000000
+      internalID: 4893940778357198378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_49
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 943
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 953bcb552ea4440d0800000000000000
+      internalID: -3439541879442721959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_50
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 921
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c9e30cccd682e950800000000000000
+      internalID: 6476887496985930184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_51
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 923
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1fd2461da7731ca0800000000000000
+      internalID: -6047358289341915366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_52
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 915
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00df8101f1fcd4ff0800000000000000
+      internalID: -50156288510198528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_53
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 907
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e34a95dd9da4f5d0800000000000000
+      internalID: -3029605755908373529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_54
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 875
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31fc4cc243446ad70800000000000000
+      internalID: 9053999091755044627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_55
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 869
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61d4cffd97ae73490800000000000000
+      internalID: -7766481223207334634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_56
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 871
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d2aec36c1cacf4d0800000000000000
+      internalID: -3099413205604195629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_57
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 819
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e63121aebca44040800000000000000
+      internalID: 4631016251590784740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_58
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 847
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fddc064fe6f30c20800000000000000
+      internalID: 3171650070131826160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_59
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 806
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbdf151fa1caad5e0800000000000000
+      internalID: -1884004262383321668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_60
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 769
+        width: 29
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08889ca5f6dc1b690800000000000000
+      internalID: -7588058018994354048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_61
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 624
+        width: 33
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8528882d8cbc8970800000000000000
+      internalID: 8758582689785193871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_62
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 777
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b02289d31341140800000000000000
+      internalID: 4689427252614662996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_63
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 777
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88bf0147991a8a790800000000000000
+      internalID: -7518581897445704824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_64
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 778
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad3e7eaf155e88af0800000000000000
+      internalID: -393812827130305574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_65
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 761
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e14ea0956f6f4180800000000000000
+      internalID: -9128955437646986780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_66
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 751
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8602c291fc2944b0800000000000000
+      internalID: -5455780057521715572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_67
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 744
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b2019f829d1c1830800000000000000
+      internalID: 4043139080782938806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_68
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 751
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c23add9c197c6d760800000000000000
+      internalID: 7482387259893588780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_69
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 757
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c7f7cefc568feb00800000000000000
+      internalID: 860053787820685250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_70
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 753
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058fc44b020820750800000000000000
+      internalID: 6269714509205403728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_71
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 746
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da5f600030e51dc0800000000000000
+      internalID: -3668779824653051177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_72
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 747
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c20e33288cf7c70800000000000000
+      internalID: 8971109444286950558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_73
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 694
+        width: 46
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbb0cd455054eebf0800000000000000
+      internalID: -293221036531643461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_74
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 730
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a15bcc162750b55e0800000000000000
+      internalID: -1919934827318168294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_75
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 718
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddec808fda1c9cea0800000000000000
+      internalID: -5851933287856419107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_76
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 710
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c8783bc82f05e60800000000000000
+      internalID: 7949120028430273582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_77
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 705
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc69d890f939c630800000000000000
+      internalID: 3947750253886270686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_78
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 652
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b1d6ba788dc7d690800000000000000
+      internalID: -7577361861969522256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_79
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 650
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 190bd1d68f4d6b110800000000000000
+      internalID: 1276441707853754513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_80
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 681
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44813a2700f812ad0800000000000000
+      internalID: -2728742667123746748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_81
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 615
+        width: 27
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f8fb641929afc720800000000000000
+      internalID: 2868697481559668977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_82
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 658
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda9170780ec0c960800000000000000
+      internalID: 7620317105152432860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_83
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 648
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aff00abeb042acc0800000000000000
+      internalID: -3701324755836534872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_84
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 648
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 168145e07f2dadf60800000000000000
+      internalID: 8059986441672071265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_85
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 632
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 953ae134380c36920800000000000000
+      internalID: 2982439048248730457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_86
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 648
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25578b86d5e930680800000000000000
+      internalID: -8790007923671009966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_87
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 625
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4912afcc5f13cba50800000000000000
+      internalID: 6538155690810810772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_88
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 632
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e27fee32c2b279690800000000000000
+      internalID: -7595554777955633362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_89
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 626
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 030a14fba1d087d00800000000000000
+      internalID: 970540128227401776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_90
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 610
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f36df084d78827a0800000000000000
+      internalID: -6401717523540253712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_91
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 605
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c355ccbc72c548400800000000000000
+      internalID: 325486399070164284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_92
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 600
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b219db80a6e60a740800000000000000
+      internalID: 5161246574658818347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_93
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 582
+        width: 14
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76eb98a3ad7948a30800000000000000
+      internalID: 4216662114666397287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_94
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 582
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06872bf68a166eb50800000000000000
+      internalID: 6622087678151260256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_95
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 600
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e36e669e17557f0800000000000000
+      internalID: -624467726053261725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_96
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 544
+        width: 10
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0cec5d4e652d2c0800000000000000
+      internalID: -4408365544402665297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_97
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 578
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b91a72a8041476f80800000000000000
+      internalID: -8113444458233093733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_98
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 573
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf7f10f316c173510800000000000000
+      internalID: 1528721802510071803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_99
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 516
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c74298ad0d5d38c60800000000000000
+      internalID: 7819328471041647740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_100
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 552
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 968ce30dd8dfc21b0800000000000000
+      internalID: -5679886244495046551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_101
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 552
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb521afd777b41f20800000000000000
+      internalID: 3392538144797697471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_102
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 481
+        width: 49
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27b14a10b14c08920800000000000000
+      internalID: 2990605772844702578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_103
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 532
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a17bf28a565ed9d0800000000000000
+      internalID: -2747663775904861790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_104
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 531
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c386075421e63130800000000000000
+      internalID: 3546269302795961280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_105
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 500
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 771fa4f4e217b0120800000000000000
+      internalID: 2381121271708184951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_106
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 470
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af33a0da6843fe1f0800000000000000
+      internalID: -1013533638101683206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_107
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 465
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7660772e250c847b0800000000000000
+      internalID: -5239726704226269593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_108
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 433
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f84f05a4287d5f620800000000000000
+      internalID: 2807386897327912079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_109
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 390
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85fa05c114bf98370800000000000000
+      internalID: 8325461643237568344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_110
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 405
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9679662ba7b4e3b20800000000000000
+      internalID: 3116010982538123113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_111
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 393
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e22aa4823e6af520800000000000000
+      internalID: 2736620886834160352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_112
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 357
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3aa31484acecf6c0800000000000000
+      internalID: -4108148568734062022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_113
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 290
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c357dbe88e5fa30800000000000000
+      internalID: 4248557523255508056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_114
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 294
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1daaf9c21daba93c0800000000000000
+      internalID: -4351960682340570415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_115
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 146
+        width: 82
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e092c30cc35508f0800000000000000
+      internalID: -574961241718353696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_116
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 193
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6c8738dff23df30800000000000000
+      internalID: 4599072410354370208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_117
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 158
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a99a9c07982ae6240800000000000000
+      internalID: 4786942165127899546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_118
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 166
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3671a3b1b5344b20800000000000000
+      internalID: 3117675879386412604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_119
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 155
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3259f8101a14d50800000000000000
+      internalID: 6719829147089445818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_120
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 136
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace89c9a1bd1198a0800000000000000
+      internalID: -6300221754819637558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_121
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 111
+        width: 27
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e778d20a730599150800000000000000
+      internalID: 5879818988349654910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_122
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 134
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbc42d1686c5208d0800000000000000
+      internalID: -2881639208176169796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_123
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 144
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75c465ceb306268e0800000000000000
+      internalID: -1701691898708210601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_124
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 144
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e02dd6a5b427e110800000000000000
+      internalID: 1290040180872126691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_125
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 128
+        width: 45
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eb254fbd5c734930800000000000000
+      internalID: 4126278425684290536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_126
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 138
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29968f0a7aa7ffbc0800000000000000
+      internalID: -3747141504570201710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_127
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 136
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1bdc4bd0e519300800000000000000
+      internalID: 257090066697794003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_128
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 147
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98a67e1c24ac7ca0800000000000000
+      internalID: -6017754492677216102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_129
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 117
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f50d7b2b730cd4d0800000000000000
+      internalID: -3108605815247010319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_130
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 117
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d551478bf0ed0aff0800000000000000
+      internalID: -26777438663731875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_131
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 126
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b991418d1bf96d00800000000000000
+      internalID: 966579699188865458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_132
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 120
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4234c517e9eaba320800000000000000
+      internalID: 2570340007874937636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_133
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 119
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b4b43bf8652953d0800000000000000
+      internalID: -3217499325958146893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_134
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 117
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 709dca55605405c60800000000000000
+      internalID: 7804814047742580999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_135
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 119
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2851d272bd6537250800000000000000
+      internalID: 5941187832686908802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_136
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 109
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d58a7deea05b66c0800000000000000
+      internalID: -4149133919453018663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_137
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 77
+        width: 53
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cee585c0ce75b9f30800000000000000
+      internalID: 4583353717110628076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_138
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 109
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c87c70dd9db730550800000000000000
+      internalID: 6125876093800400780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_139
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 105
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc0ebb39cca71550800000000000000
+      internalID: 6131559397978934469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_140
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 101
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf94150690b9bdbd0800000000000000
+      internalID: -2604317494930748932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_141
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 95
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7d6d068e3ebb8b0800000000000000
+      internalID: -5135260362889308224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_142
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 103
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b68b21139ee7f0e0800000000000000
+      internalID: -2236056374550493515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_143
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 92
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ebb82f791712410800000000000000
+      internalID: 1450565452413255288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_144
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 94
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c07b16b04d29bdf0800000000000000
+      internalID: -164050155465903932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_145
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 79
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa20ed0c85670ef40800000000000000
+      internalID: 5755730447344468655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_146
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 87
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4a11149e7e344e0800000000000000
+      internalID: -1998498820617296712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_147
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 63
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3833bde245ed1aaf0800000000000000
+      internalID: -386783639832415357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_148
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 71
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a185c9c2938ee5f20800000000000000
+      internalID: 3413420899852638234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_149
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 55
+        width: 8
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6618f81f75cdc0a60800000000000000
+      internalID: 7641724938013868390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_150
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 63
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6168c8e2e6ffcd550800000000000000
+      internalID: 6187100836792665622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_151
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 73
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eff917e3c7c34710800000000000000
+      internalID: 1676403130521747426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_152
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 55
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab8534d501867d10800000000000000
+      internalID: 2123026136386866080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_153
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 55
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a106dd7ddc50e7c0800000000000000
+      internalID: -4044130359010000472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_154
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 47
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 846ce922edaffe010800000000000000
+      internalID: 1220469856011208264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_155
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 49
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8cea924286fb3f0800000000000000
+      internalID: -882872497413895959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_156
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 47
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e5a04870dfc316e0800000000000000
+      internalID: -1867920926150973981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_157
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 33
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1e4f10b6db98c3b0800000000000000
+      internalID: -5491968399198171619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_158
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 39
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1710e5d136012f0800000000000000
+      internalID: -1004193739121266205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_159
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 38
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 035403bf9867e3fe0800000000000000
+      internalID: -1207397315091872464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_160
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 37
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a3bb5b1e0caebc0800000000000000
+      internalID: -3752975263810766292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_161
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 23
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17dbc83895fd41760800000000000000
+      internalID: 7427807260992912753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_162
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 23
+        width: 45
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd51fb46406749e30800000000000000
+      internalID: 4509358888146900444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_163
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 30
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fabccf2f91bc5570800000000000000
+      internalID: 8456829497554811638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_164
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 21
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d809c963b74477390800000000000000
+      internalID: -7820706931917680499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chat-Open_165
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 23
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00db6d81a6e386450800000000000000
+      internalID: 6082179922168036608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Chat-Open_0: -3367315153822651181
+      Chat-Open_1: 8089798630538809109
+      Chat-Open_10: -472216440267988814
+      Chat-Open_100: -5679886244495046551
+      Chat-Open_101: 3392538144797697471
+      Chat-Open_102: 2990605772844702578
+      Chat-Open_103: -2747663775904861790
+      Chat-Open_104: 3546269302795961280
+      Chat-Open_105: 2381121271708184951
+      Chat-Open_106: -1013533638101683206
+      Chat-Open_107: -5239726704226269593
+      Chat-Open_108: 2807386897327912079
+      Chat-Open_109: 8325461643237568344
+      Chat-Open_11: 3033283599159546418
+      Chat-Open_110: 3116010982538123113
+      Chat-Open_111: 2736620886834160352
+      Chat-Open_112: -4108148568734062022
+      Chat-Open_113: 4248557523255508056
+      Chat-Open_114: -4351960682340570415
+      Chat-Open_115: -574961241718353696
+      Chat-Open_116: 4599072410354370208
+      Chat-Open_117: 4786942165127899546
+      Chat-Open_118: 3117675879386412604
+      Chat-Open_119: 6719829147089445818
+      Chat-Open_12: -7922372407274530237
+      Chat-Open_120: -6300221754819637558
+      Chat-Open_121: 5879818988349654910
+      Chat-Open_122: -2881639208176169796
+      Chat-Open_123: -1701691898708210601
+      Chat-Open_124: 1290040180872126691
+      Chat-Open_125: 4126278425684290536
+      Chat-Open_126: -3747141504570201710
+      Chat-Open_127: 257090066697794003
+      Chat-Open_128: -6017754492677216102
+      Chat-Open_129: -3108605815247010319
+      Chat-Open_13: -511217699600906980
+      Chat-Open_130: -26777438663731875
+      Chat-Open_131: 966579699188865458
+      Chat-Open_132: 2570340007874937636
+      Chat-Open_133: -3217499325958146893
+      Chat-Open_134: 7804814047742580999
+      Chat-Open_135: 5941187832686908802
+      Chat-Open_136: -4149133919453018663
+      Chat-Open_137: 4583353717110628076
+      Chat-Open_138: 6125876093800400780
+      Chat-Open_139: 6131559397978934469
+      Chat-Open_14: -3469925012746395493
+      Chat-Open_140: -2604317494930748932
+      Chat-Open_141: -5135260362889308224
+      Chat-Open_142: -2236056374550493515
+      Chat-Open_143: 1450565452413255288
+      Chat-Open_144: -164050155465903932
+      Chat-Open_145: 5755730447344468655
+      Chat-Open_146: -1998498820617296712
+      Chat-Open_147: -386783639832415357
+      Chat-Open_148: 3413420899852638234
+      Chat-Open_149: 7641724938013868390
+      Chat-Open_15: 1281726350718782267
+      Chat-Open_150: 6187100836792665622
+      Chat-Open_151: 1676403130521747426
+      Chat-Open_152: 2123026136386866080
+      Chat-Open_153: -4044130359010000472
+      Chat-Open_154: 1220469856011208264
+      Chat-Open_155: -882872497413895959
+      Chat-Open_156: -1867920926150973981
+      Chat-Open_157: -5491968399198171619
+      Chat-Open_158: -1004193739121266205
+      Chat-Open_159: -1207397315091872464
+      Chat-Open_16: 901010740372578674
+      Chat-Open_160: -3752975263810766292
+      Chat-Open_161: 7427807260992912753
+      Chat-Open_162: 4509358888146900444
+      Chat-Open_163: 8456829497554811638
+      Chat-Open_164: -7820706931917680499
+      Chat-Open_165: 6082179922168036608
+      Chat-Open_17: -8008922876807951825
+      Chat-Open_18: 5605450826588850245
+      Chat-Open_19: -8932114129586667170
+      Chat-Open_2: 7665215182751390411
+      Chat-Open_20: 60717215603009283
+      Chat-Open_21: -8371200040744910193
+      Chat-Open_22: -5650761649866029406
+      Chat-Open_23: -7744622941202245768
+      Chat-Open_24: 1017103208910949947
+      Chat-Open_25: -3559601471927055989
+      Chat-Open_26: -8649626464037673621
+      Chat-Open_27: 6825143985029405047
+      Chat-Open_28: 4695622846637093812
+      Chat-Open_29: 31821666449630427
+      Chat-Open_3: -7417583508883431442
+      Chat-Open_30: -8039889049401735836
+      Chat-Open_31: -8824307126853566314
+      Chat-Open_32: -4511286441180416580
+      Chat-Open_33: 3604915925599032109
+      Chat-Open_34: 320930991143326742
+      Chat-Open_35: -3791934946892034131
+      Chat-Open_36: 5725855349609496049
+      Chat-Open_37: 1693541947268003104
+      Chat-Open_38: -4117003387207186831
+      Chat-Open_39: -5417373077835934209
+      Chat-Open_4: 59140548083515669
+      Chat-Open_40: 4427187148780527128
+      Chat-Open_41: 4210550712860762475
+      Chat-Open_42: 3287254790531825055
+      Chat-Open_43: 335612206353092689
+      Chat-Open_44: 1167098696164370785
+      Chat-Open_45: -251291337279301321
+      Chat-Open_46: 4135382092798327756
+      Chat-Open_47: 340104860583495578
+      Chat-Open_48: 4893940778357198378
+      Chat-Open_49: -3439541879442721959
+      Chat-Open_5: 632797175008585150
+      Chat-Open_50: 6476887496985930184
+      Chat-Open_51: -6047358289341915366
+      Chat-Open_52: -50156288510198528
+      Chat-Open_53: -3029605755908373529
+      Chat-Open_54: 9053999091755044627
+      Chat-Open_55: -7766481223207334634
+      Chat-Open_56: -3099413205604195629
+      Chat-Open_57: 4631016251590784740
+      Chat-Open_58: 3171650070131826160
+      Chat-Open_59: -1884004262383321668
+      Chat-Open_6: 9048988918015075144
+      Chat-Open_60: -7588058018994354048
+      Chat-Open_61: 8758582689785193871
+      Chat-Open_62: 4689427252614662996
+      Chat-Open_63: -7518581897445704824
+      Chat-Open_64: -393812827130305574
+      Chat-Open_65: -9128955437646986780
+      Chat-Open_66: -5455780057521715572
+      Chat-Open_67: 4043139080782938806
+      Chat-Open_68: 7482387259893588780
+      Chat-Open_69: 860053787820685250
+      Chat-Open_7: -9144458109981635472
+      Chat-Open_70: 6269714509205403728
+      Chat-Open_71: -3668779824653051177
+      Chat-Open_72: 8971109444286950558
+      Chat-Open_73: -293221036531643461
+      Chat-Open_74: -1919934827318168294
+      Chat-Open_75: -5851933287856419107
+      Chat-Open_76: 7949120028430273582
+      Chat-Open_77: 3947750253886270686
+      Chat-Open_78: -7577361861969522256
+      Chat-Open_79: 1276441707853754513
+      Chat-Open_8: -3126825149766119201
+      Chat-Open_80: -2728742667123746748
+      Chat-Open_81: 2868697481559668977
+      Chat-Open_82: 7620317105152432860
+      Chat-Open_83: -3701324755836534872
+      Chat-Open_84: 8059986441672071265
+      Chat-Open_85: 2982439048248730457
+      Chat-Open_86: -8790007923671009966
+      Chat-Open_87: 6538155690810810772
+      Chat-Open_88: -7595554777955633362
+      Chat-Open_89: 970540128227401776
+      Chat-Open_9: 4120249720182497005
+      Chat-Open_90: -6401717523540253712
+      Chat-Open_91: 325486399070164284
+      Chat-Open_92: 5161246574658818347
+      Chat-Open_93: 4216662114666397287
+      Chat-Open_94: 6622087678151260256
+      Chat-Open_95: -624467726053261725
+      Chat-Open_96: -4408365544402665297
+      Chat-Open_97: -8113444458233093733
+      Chat-Open_98: 1528721802510071803
+      Chat-Open_99: 7819328471041647740
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,262 @@
+[
+  {
+    "path": "Assets/Editor/MobileBuildValidation.cs",
+    "beforeSha256": null,
+    "afterSha256": "52b75226de8f5b682dfa2d72d69bdc219d35a8fbafb7c544cec78df6df19de68"
+  },
+  {
+    "path": "Assets/Editor/MobileCaveInstaller.cs",
+    "beforeSha256": "b4919d66e982a4a21fda67191ac5024e37c446feaa52f7e1e6c7144fa7a48015",
+    "afterSha256": "fbf20ea5d99ff0ac11a946bd0a00b1148f26bec32a8b1a27dc4fdc64ffcc45c1"
+  },
+  {
+    "path": "Assets/Editor/MobileCaveMistInstaller.cs",
+    "beforeSha256": "75ab83d6db7743cf890abc4eb38b840dcf5d5c25054c22217dbbebb26b2dde60",
+    "afterSha256": "857463b6569c951a33afe3c6d69b32bc2f803d5396ae5fad71ec5171ba9ca8c7"
+  },
+  {
+    "path": "Assets/Editor/MobileCaveRaysInstaller.cs",
+    "beforeSha256": "309aa4025806fdb7d89a22f5da3fb8606cbfbaae1023983914d14f44836846b6",
+    "afterSha256": "d48991969f0cbe88348eb08c1ffe471e49884cdcaaa9815a3888fc492dbee488"
+  },
+  {
+    "path": "Assets/Editor/MobileCharacterHudInstaller.cs",
+    "beforeSha256": "6e8de9beae152e5739ad7dcb9fb86f05684a10bb4c2af6906b559808c1e939a4",
+    "afterSha256": "39fd8fd0a5468b1ee69efe075993224e8f609cfafd1791657652d094c9d0691a"
+  },
+  {
+    "path": "Assets/Editor/MobileCharacterTabsInstall.cs",
+    "beforeSha256": "1d2f08f88bcdde7ef32366aedb2c87fee4633384ed69d5fea9c3b35d01ddba7b",
+    "afterSha256": "125e84d25f078c19a156024dc38247a71e1af4fa4b0715a07b98b5c0c59c387c"
+  },
+  {
+    "path": "Assets/Editor/MobileChatPositionFix.cs",
+    "beforeSha256": "f3297717aed6c625023e2cf6e4d1daf697c281e7dbe443fb523e943b90384647",
+    "afterSha256": "e7c5761cafaa737943703e051db273266f5cf9c7cc4841fa668adea52f94cc4e"
+  },
+  {
+    "path": "Assets/Editor/MobileChatSceneInstall.cs",
+    "beforeSha256": "c95a4aa5340f7608fb9435762aae03f4167ee09b154f461eed2351909be22215",
+    "afterSha256": "66f886c6da1099d633f4a2d6bf7a8fa199ca268ebbdedd5d607a2357ac55ef1e"
+  },
+  {
+    "path": "Assets/Editor/MobileCollectionScrollInstall.cs",
+    "beforeSha256": "d90f0b346f39ae6adff0cef94fe7499336fb980ebe1e2b1075366803f9de9773",
+    "afterSha256": "8e2a97c101b1e4006b07742a7b704e3e03364335dd26a0eea69cdb13673ad991"
+  },
+  {
+    "path": "Assets/Editor/MobileCombatPowerInstaller.cs",
+    "beforeSha256": "e6706f33f29b7d5757371a99c427ebbf079e2cffca86a58e226742682fa2262e",
+    "afterSha256": "3822897ebc216701d4c39a4f7a2e4058c9bc8301135cd045d73cb862117daeeb"
+  },
+  {
+    "path": "Assets/Editor/MobileCourtyardGrassBuilder.cs",
+    "beforeSha256": "cdd9552d11b0e6de36390eff9f18784acfde14f68f27512f6e20699f0018d907",
+    "afterSha256": "07e7f0cb1c09130a4b498d679796a4ce5234d40486e160fa0c80b5aaac7b8cce"
+  },
+  {
+    "path": "Assets/Editor/MobileCrystalArraySceneInstall.cs",
+    "beforeSha256": "fd488f2ff6c27f40b3ac2250e6005aeb6e708f51b83f65f5f2bd0ca88e3bdeae",
+    "afterSha256": "8b402d913f0b1b3573a7c6bc9a24381d559711aac5d5b4065fb89e79b0564600"
+  },
+  {
+    "path": "Assets/Editor/MobileEditorMigrations.cs",
+    "beforeSha256": null,
+    "afterSha256": "960b8b37823d415516c181f23faf529a2700baddb6f3bc426514a0c7bae3ea65"
+  },
+  {
+    "path": "Assets/Editor/MobileEnhancementCardsInstall.cs",
+    "beforeSha256": "aaa8e29e0e6370dd79d3303283f4d6604089be6635957b10ad1d4ac0af2ea495",
+    "afterSha256": "db5199658166b8dea59bc60a45f93ce52420ccf8391628d17d8b6e6ad890ccf5"
+  },
+  {
+    "path": "Assets/Editor/MobileEquipmentBagInstall.cs",
+    "beforeSha256": "fd776b9e899b9dba70825756c170a5d5b27922d58ee82767930012618c6643f3",
+    "afterSha256": "5790bb8626ce2c8b8d3d67b6e136eb138143b42b12210f199dd6a8e1b941f0d8"
+  },
+  {
+    "path": "Assets/Editor/MobileEquipmentStarsInstall.cs",
+    "beforeSha256": "75eb36ba24459173553378b0fdfb2c24f2da45e3331f928613920b49f01ca3ac",
+    "afterSha256": "fd398249ad62139806ae32353e4a06e5f88157edcec1abc8d6d9be6dab2151d9"
+  },
+  {
+    "path": "Assets/Editor/MobileGearIconCenterFix.cs",
+    "beforeSha256": "6efd8cd7c05c9c2edc15e630c1cbdf7a850b443ea7a331a683c1f3ac4bd680f7",
+    "afterSha256": "6a33ee07e18fb7a20f39278d4d632ddae3c4793f4d3dd8a4062bc99ea5ac329f"
+  },
+  {
+    "path": "Assets/Editor/MobileHomeSideIconsInstall.cs",
+    "beforeSha256": "be262323d99510755b1b26e3c1603005e2548349003d8e7abc19c4d28c0f97dd",
+    "afterSha256": "36f287909bf7a11abb56ea2723557454b4b96488d6fa022a8252bdb7cf2be3ca"
+  },
+  {
+    "path": "Assets/Editor/MobileHomeUtilityButtonsInstall.cs",
+    "beforeSha256": "bddec7419e87a203176e724bb4008d1eea324304a326be236dc60bf6731b2861",
+    "afterSha256": "8d8ac2d990a25e5cdd15406b61b341194ce4412c211df4a3ffd2f9ad31bd7430"
+  },
+  {
+    "path": "Assets/Editor/MobileInlineItemDetailsFix.cs",
+    "beforeSha256": "c13e159e6f288144393689f4d260da2016bfb021ef99b3f9d60322c800e43592",
+    "afterSha256": "795fab8d67ff72866e4b4b05beb7a83488d032d27bf3f95c4e9aae6e01e9e162"
+  },
+  {
+    "path": "Assets/Editor/MobileMailboxNativeInstall.cs",
+    "beforeSha256": "07270535c0ad23b33a60c49b719044748fca7581fd34d8c9db7c7fc3fcdde4de",
+    "afterSha256": "de2d528add56fed59e73d040174557f5703a7fcb52fcf860033b5e9d522a3ec9"
+  },
+  {
+    "path": "Assets/Editor/MobileMentorshipInstall.cs",
+    "beforeSha256": "fb67c4b21f45c718352e1a287879669bb19b51c77f17efb9f3088bf1f3b5fe69",
+    "afterSha256": "445d330e5e96831bddac68f1490042325290d5b09f5c1d2c20dc352922a98f81"
+  },
+  {
+    "path": "Assets/Editor/MobileMountBrowserInstall.cs",
+    "beforeSha256": "a56909d9b307bec362a04c19e2677752d5ded6e8667f45ca949f4b24818352e3",
+    "afterSha256": "fb43e8bfbb5292581f055ef1d11a5d3b121bb4eb19fab16ea77626e51c2df74a"
+  },
+  {
+    "path": "Assets/Editor/MobilePageHeaderInstall.cs",
+    "beforeSha256": "885fad9ed8e4a2e36ea6b3f3a44268da1fafe123e4a1552c602a22deba95c418",
+    "afterSha256": "78e49ac58e87bee9ea7815ca0ad18b267f0ee3cfc0019543bb24b11b97dd6c2e"
+  },
+  {
+    "path": "Assets/Editor/MobileQuestBoardInstall.cs",
+    "beforeSha256": "934546f70667b798db3f851d2cab4e85dd2e542cd50eb1279cb7841ef53f6652",
+    "afterSha256": "859a21d449ddb7986bd225ea89212e777064e42e9a93e886147de4c968d888b2"
+  },
+  {
+    "path": "Assets/Editor/MobileQuestInteractionInstall.cs",
+    "beforeSha256": "71f4051094e83b4383dd279f1a565be0675c6e6b48a5a35fa60f639aa37afcc0",
+    "afterSha256": "5c925dce4efb88e6e56195cfb7733e5978e0aa8bcf573f46ba8d182d9464825a"
+  },
+  {
+    "path": "Assets/Editor/MobileQuestPanelInstall.cs",
+    "beforeSha256": "1241c1dce6d98521e2f215b0e0170bed381f86d8ae31ca869a59484e7ab4409a",
+    "afterSha256": "0a45781b89fac72bf22d134ae410ebd25346758bbde890f73fd677de745a8864"
+  },
+  {
+    "path": "Assets/Editor/MobileRelicCardBackgroundInstall.cs",
+    "beforeSha256": "651cb3a6f3b4dcd5b334e86f1d5c3290302600bf23d86778b9a2510b08d78080",
+    "afterSha256": "01794984dc56bb0de33d57b9487e158635e422544a587b099cc60156223c913d"
+  },
+  {
+    "path": "Assets/Editor/MobileScenePolishInstall.cs",
+    "beforeSha256": "818f4dfae455d7dac0a20eb9afbbfc135ffda7aec87af06c30939528cd090613",
+    "afterSha256": "2779b6012ecb9b9e17ee5053826fb01e1ab1734115050cad4488a45013da8bb7"
+  },
+  {
+    "path": "Assets/Editor/MobileSettingsSceneInstall.cs",
+    "beforeSha256": "083176247ab4150dbdc1def16f079f9fc04c1d5fcf1474290be6ae0daad744f1",
+    "afterSha256": "362fda31df4a2ee6c4cc1fa5533b0fe4b7c0501415baa536b5fe1fffa9474510"
+  },
+  {
+    "path": "Assets/Editor/MobileShopNativeInstall.cs",
+    "beforeSha256": "9668eee3070bcc0297d2397c351d8ca33918a71dd2220412f42924cb6f5b8991",
+    "afterSha256": "4f8d01ced2dcf1fe4d8047413a8cbeccf29e071130eb326d0fa31fdb5c9f0d41"
+  },
+  {
+    "path": "Assets/Editor/MobileTitleCardsInstall.cs",
+    "beforeSha256": "32b213606890a4cd911aea6601f0bfeab7abc1c99e0329c81e358569273ca7aa",
+    "afterSha256": "9cbbcc9c83668ff9fb2bf410b0624979116148ebee989203e3ffc2fd270f8c24"
+  },
+  {
+    "path": "Assets/Editor/MobileTitlePrefabInstaller.cs",
+    "beforeSha256": "5b7746f81cbf4dae11c8d0e02283ca9b27e250df60b6b14adc64c46f4fec3bfe",
+    "afterSha256": "fadff9aad48c69f6b781d0067cd2b3ed2ecd6d8d96f75c38d907d6de64b91557"
+  },
+  {
+    "path": "Assets/Editor/MobileUIAnimationInstall.cs",
+    "beforeSha256": "689a2753fd768a101186ed20a54a605b4c95adc5f98b69f1f1037a93767ccb5c",
+    "afterSha256": "57ed0f4fc8b526649ba4f242e7933950212a1d1ff6db9276030671afdfd54adb"
+  },
+  {
+    "path": "Assets/Editor/MobileWingCardsInstall.cs",
+    "beforeSha256": "42bce19ca11ec3d62f2ebe9b1393d2f15ca62d6ff54c49d1a5252ba7eff35172",
+    "afterSha256": "2571da15a587b0d1e72b2935a6660cd09e7285fb546decb08c302feb00229c10"
+  },
+  {
+    "path": "Assets/Editor/RepairMobileEntryArt.cs",
+    "beforeSha256": "16e80ea862185ae9c3b61f37fa29aa501f7bca26b8c6183dc20899bbdfce349d",
+    "afterSha256": "ec55f0c150854e500e16ff74e1310b501f36eb4ba6c3cfb68c96b7ba3707ea2a"
+  },
+  {
+    "path": "Assets/Editor/RepairSettingsVisuals.cs",
+    "beforeSha256": "f2412783ec580d9e636be602fd8d75a01e52700f97af0ff7ff1dbf0435e930b4",
+    "afterSha256": "ff9d2967bc3648da667b9f42ff68522f9c103b556ba6a17c5c9ee6a50e4edae1"
+  },
+  {
+    "path": "Assets/Cultivation/Editor/HuntBeastImporter.cs",
+    "beforeSha256": "8d5221ad432735bd268aa970e85fb7e292b3ed2b4a2c6aedacee6455c9230383",
+    "afterSha256": "8dce8535035679aa180f60fd8da1c74565f01aa5c0429f16f39cd9c2c926d675"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileEntry.cs",
+    "beforeSha256": "79bcc20c4839e31f2fc5c2521f5c7681054a80a6f4414af08b751e8e6e3e1b47",
+    "afterSha256": "3031b79b6594dcbddc3060bb854d0e7a72408b0d3a7f50ea6f6765a662252881"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileServantArea.cs",
+    "beforeSha256": "3c47c996248efebe10901695cab5e8dc1a5e1d95d1095251cc5050f3dae8f2c4",
+    "afterSha256": "49467db32a4058d89cbbc80342e226db9e05b6a390972b6361d9c402f8a6f852"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileXpPresentation.cs",
+    "beforeSha256": null,
+    "afterSha256": "08abeafd0ddb6a5b22fbdf19bbd385f9eeb9bf48637c0652011a977326730739"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileApiPayload.cs",
+    "beforeSha256": null,
+    "afterSha256": "e1e1692c7c12e0a401d4cfd979764581a8ed027d7a9058f590cb936ae3da693b"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileBagSnapshot.cs",
+    "beforeSha256": null,
+    "afterSha256": "94a2570315c8fa9d2247f96d05187a030bcdd3fb4cded07e60f83e27a2a497d5"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileGameMenus.cs",
+    "beforeSha256": "5c915d0b262708a37d671a8f10a00833711a6ee6456398a6cc124d01b3297524",
+    "afterSha256": "759a93886bd7a3651b78edb7250b19f6cf06da038c9c7065cf714f5233fbf638"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileGameMenus.Mail.cs",
+    "beforeSha256": "90cf80f4b7952152a1e63a27d2c35490e6588df40d3d5d4b8600ebb1f54fa21a",
+    "afterSha256": "6fd1e7bbd48ba3d7a1259497cb26b39ec48534fc86f5843cf24e643273509463"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileGameMenus.Mentorship.cs",
+    "beforeSha256": "9c3733083621b69e7d762d6ca2555970775cd36dcff988242c22d5ae5204f6f6",
+    "afterSha256": "f0d0875bc8b0bb42a356e815f89eea4a7062b5bed0f70c44f5e886b717a80924"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileGameMenus.NativeInventory.cs",
+    "beforeSha256": "0ee13120bc24f0eb988ad7931170609aff33aab3025ec0f457daed0ce163a684",
+    "afterSha256": "bb92433b0d07c3d2dd3e1063af89a497baa253aaec829e6265b5697d5d95f468"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileGameMenus.Shop.cs",
+    "beforeSha256": "c5e7dcd3b41f54660c55b13303955b830f56098b6d6a1939931ff73e297175a0",
+    "afterSha256": "1a962c93fc6a84a7d33cf008c1684678896035c3de9f0f00ccb41eb4d39f053b"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileQuestBoard.cs",
+    "beforeSha256": "e3cf290fa1f3d5c8118147c3e98959c59562d7ed9ae5fd822410d8018ce26cde",
+    "afterSha256": "8402736169c0335ebf48c34952b2fd4d67ed0e7db8da9e7bdaf1c27242dc95e3"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileRemoteTextureCache.cs",
+    "beforeSha256": null,
+    "afterSha256": "9bb4e4c3c87d214fa4b59b6c238b4917f8e08fa9d0d5d8436619878941cdb2e3"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileRequestJournal.cs",
+    "beforeSha256": null,
+    "afterSha256": "dabd8f806d919a314af380a19a09ae4d695f8814db9f1ec8599a41ceac5b70d9"
+  },
+  {
+    "path": "GAME_RULES.md",
+    "beforeSha256": "5b8138bd4d0f4abffc1fdb9b947befde908f1a01ab84c64008eb1706f4975aaf",
+    "afterSha256": "a45e4368ed61bb52db936f9b9478d31e277748de3f9ea5e990b30f6be126efcb"
+  }
+]

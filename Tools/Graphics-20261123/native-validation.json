@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "uiRectsUnchanged": true,
+  "exclusiveToggles": true,
+  "colour": {
+    "saturation": 12,
+    "contrast": 3,
+    "exposure": 0
+  },
+  "pipelines": 3,
+  "shaderBudgets": {
+    "Low": [
+      5,
+      10
+    ],
+    "Medium": [
+      8,
+      18
+    ],
+    "High": [
+      16,
+      40
+    ]
+  }
+}

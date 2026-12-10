@@ -1,0 +1,5 @@
+Thiết kế preview Sư Đồ, dữ liệu minh họa (không phải trạng thái tài khoản thật).
+Màn dọc: Quay lại + header; thẻ sư phụ; thẻ đệ tử; buff EXP do server; nhập @TikTok; Bái sư/Nhận đệ tử; lời mời Chấp nhận/Từ chối/Hủy.
+Nguồn dữ liệu thật khi triển khai: GET /api/mentorship; POST /api/mentorship action=request/invite/accept/reject/cancel/leave/release.
+Được có đồng thời 1 sư phụ và 1 đệ tử; cấm chu kỳ; sư phụ cao ít nhất 1 tiểu cảnh giới; buff 10% mỗi quan hệ cùng tông, tối đa 20%, lấy bonusPercent server.
+Không tự dựng giả số liệu vào scene runtime. Preview chỉ chốt thiết kế. Props sẽ tách riêng, UI tác giả sẵn trong scene/prefab, nút giữ nguyên tỷ lệ hình.

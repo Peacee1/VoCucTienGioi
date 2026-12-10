@@ -1,0 +1,520 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Mobile Download Art
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Mobile Download Art
+  m_GUID: 6ee723ceca88dac4dafb562ee834d652
+  m_SerializeEntries:
+  - m_GUID: 06256cf89f2244cfb1aea5aab534f893
+    m_Address: LamDamThiem
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 06b8f9074a0c2cc4e8b3f81c348507a1
+    m_Address: ChuTuoc-ThienHoa
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 0fa07f148dbd4299af65cbc25f1eb49d
+    m_Address: Wing23
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 0fed0e969eab4a7e88291e189bb00057
+    m_Address: Wing3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 121cd1c989c241e3a861076424cf0edf
+    m_Address: TinhViHo
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 12b6b229a7828ba48994a6f528b24ba3
+    m_Address: BacDauKyLan
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 135f39a19b4544f3b3b916ec7a21667f
+    m_Address: Wing22
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 161d545ab17f420a8a5e0a60a46b5774
+    m_Address: Wing7
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 1671beb070264f05badba69cb64caade
+    m_Address: VayTrai
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 1723ee98a42d4ef9bcbec58209595f5b
+    m_Address: NgocKyLan
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 18744998ac2148669defe7f71ef6f45c
+    m_Address: LoiUng
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 1b6e4712dda546d3993f05f5e03464e2
+    m_Address: Wing13
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 2142188341f64f7caa4a352dc134f58f
+    m_Address: HuyenVu
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 21596e5a04604e66958bfdeda36763e3
+    m_Address: HuKhongKinh
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 2a2bcf59b9fe4202b035975c8623bdb8
+    m_Address: Wing8
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 2e64642a66c742be8ae63435ea012b0a
+    m_Address: Wing17
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 311e977ccc01b774597683adf2529b33
+    m_Address: HonDonKyLan
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 38591daa492a80242838f983493eb9dc
+    m_Address: TinhVanKinh
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 38cb500c46c94c6a95a0fcad2ece6b02
+    m_Address: BichThuyGiao
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 3ad52c1650294457bd070812241cdc6e
+    m_Address: Wing25
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 3cf4f8861fe92c04987f17dcd00c0578
+    m_Address: HonCotLoc
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 43c9c8de794c44128a89b66ae4e5e17a
+    m_Address: Wing6
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 47ca3984d5fa4d53907dc68962071cb8
+    m_Address: Wing12
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 488e7cad09c347ed895295710604e145
+    m_Address: Wing5
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 4932610c6e574179939a50ae18e55b07
+    m_Address: ThienHaDieu
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 4b7d68eb64864bdf9d548ae6fa421798
+    m_Address: Wing1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 4e4346dcf25ebb54ea80a4db693d006a
+    m_Address: CanKhonPhuong
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 591633c9de51042409487912e4ad6383
+    m_Address: UDaHo
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 6a491a9b53fd4ec4b77eacaf223592ab
+    m_Address: CuuViHo
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 6a97c1ff672889b4fb62b8c340483861
+    m_Address: HuyenVu-ThienHoa
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 75c1f302d62248eeaaa55ea04fb07450
+    m_Address: HuyetGiao-v4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 76bcce8b290d43a286a8587bcea0ac27
+    m_Address: MountStar
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 7d494332842d45a39d42fd331f3cc491
+    m_Address: ChuTuoc
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 7e8e30f26ee54cbbab4d377580c5ab17
+    m_Address: Wing16
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 7e920c2c12534bf2873dc6aa974c1731
+    m_Address: Wing24
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 80107fcda9e04a66a479ada54fdd257c
+    m_Address: Wing4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 84f1a4a2c2d943658f0f9ccda20089e8
+    m_Address: HuyenGiapGiai
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 897a784a9bb14751b2c6f2416d28c960
+    m_Address: Wing10
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 9024f8e5b7384d4c95b62898bea43c58
+    m_Address: HuyenGiapHat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 93070ba2ff4848da8bc13751fa8d5088
+    m_Address: Wing20
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 939d1ba65b7b85741903dca888dcf6b3
+    m_Address: TrucNguyetLoc
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 93c5cef1856d44219902a75bbd9266d9
+    m_Address: LuuSaSu
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 9964dd4ea5beb4143b2587d3363c5011
+    m_Address: ThanhLong-ThienHoa
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: 9cfaf83cb9d640d7b1167491a6a9ddd4
+    m_Address: Wing14
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: a10c0c8000bb4d81a6b94692133ff609
+    m_Address: Duoi
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: a4c62eceaf5a444e8511a526dd743e25
+    m_Address: Wing9
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: a718c50dd6ca40faab9e76e3986ae5cb
+    m_Address: NguyetGiacLoc
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: ac70a127bc644dbfa7ac41181050de70
+    m_Address: ThucNhatLang
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: b096d30367674a8fa8945acc274e7977
+    m_Address: Wing21
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: b12cb41798c048ef813e423f6252f564
+    m_Address: NgocTraiVanXa
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: bf4ce8ebd64c4f4b9fad429423547fc7
+    m_Address: ThanhLong
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: bfd91e997c944c7c8a097947a7955f34
+    m_Address: BachNguyetLoc
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: c43e30f88e574693a07eef9297c432f0
+    m_Address: Wing15
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: c80b6d87034f4dd1aef739e6f52414af
+    m_Address: VayPhai
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: ca54d8e9a458438e812466f30040e130
+    m_Address: ThanVaBeNgoi
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: cfb789fa3556ce94196eb514ef71a6b2
+    m_Address: ThaiSoLong
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: d20ccb1522b94f20b2681b74ca9944fa
+    m_Address: Wing18
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: d5cd245e0d5e36a4784f625bfbd3912b
+    m_Address: QuyDienDieu
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: d62d222565d8462aa133e04038ac0621
+    m_Address: Wing11
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: df40abcdc07e4fd6bc5ae7dea89c3ad0
+    m_Address: Wing19
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: e10c70fd8a624a1fb3a0af9cf4feabb5
+    m_Address: KimLanNgu
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: e14329dcecb04b3fa97bc4e31ad654e0
+    m_Address: ThanhNhamTuong
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: e29217f248ae47c429b4063a2df24ef6
+    m_Address: MinhHaGiao
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: e32d31cef272ea9408569cadc373138e
+    m_Address: VoCucHuyenQuy
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: ea6a165c607543d43982dfcea8f56da9
+    m_Address: LuuQuangUng
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: ec054df998cb461d8bd0db56916cc877
+    m_Address: HuyenQuangDiep
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: eee52d7f514e5454eb04e715445dcf2b
+    m_Address: BachHo-ThienHoa
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: ef8d95aa423f4ef588c1f51b838008ab
+    m_Address: XichNhaTru
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: f16aeb31fd974ff6b6fdebd3966c8d60
+    m_Address: Wing2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  - m_GUID: f382c14228444ee28caa0a2f8ddabe03
+    m_Address: BachHo
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - mobile-login-art
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 96f85341e103e9e4ca4414e41393e0fe, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 6e465f9a970b6f4418412848db830459, type: 2}
+    - {fileID: 11400000, guid: 2ea9f5796eb6fb14e99d0a942a83b42e, type: 2}
+    - {fileID: 11400000, guid: f7f64e3a9778d91479fde4f0ee105c92, type: 2}
+    m_SchemaDisplayOrder:
+    - Mobile Download Art_BundledAssetGroupSchema
+    - Mobile Download Art_ContentUpdateGroupSchema
+    - Mobile Download Art_PlayAssetDeliverySchema
+  m_IncludeInBuild: 1
+  m_IncludeInBuildMigrated: 1

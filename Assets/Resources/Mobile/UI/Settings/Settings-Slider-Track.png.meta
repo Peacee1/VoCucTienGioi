@@ -1,0 +1,3135 @@
+fileFormatVersion: 2
+guid: 2226c5b8737ca4f478982ef7a2b35793
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7246582746009325582
+    second: Settings-Slider-Track_0
+  - first:
+      213: -8000507979367895026
+    second: Settings-Slider-Track_1
+  - first:
+      213: -5858937724338026141
+    second: Settings-Slider-Track_2
+  - first:
+      213: -2408166634104171362
+    second: Settings-Slider-Track_3
+  - first:
+      213: 4373104688119666749
+    second: Settings-Slider-Track_4
+  - first:
+      213: 6775123246661368574
+    second: Settings-Slider-Track_5
+  - first:
+      213: 9214428951589972974
+    second: Settings-Slider-Track_6
+  - first:
+      213: -5977855003039480115
+    second: Settings-Slider-Track_7
+  - first:
+      213: 4951761216098731887
+    second: Settings-Slider-Track_8
+  - first:
+      213: 8823347541758066840
+    second: Settings-Slider-Track_9
+  - first:
+      213: 723132427582092177
+    second: Settings-Slider-Track_10
+  - first:
+      213: 6176052029189819387
+    second: Settings-Slider-Track_11
+  - first:
+      213: 2716391986472476494
+    second: Settings-Slider-Track_12
+  - first:
+      213: -7471988689186791296
+    second: Settings-Slider-Track_13
+  - first:
+      213: -4712357588245318805
+    second: Settings-Slider-Track_14
+  - first:
+      213: -3716838480492742399
+    second: Settings-Slider-Track_15
+  - first:
+      213: -8553320148676378898
+    second: Settings-Slider-Track_16
+  - first:
+      213: -7410391025158078933
+    second: Settings-Slider-Track_17
+  - first:
+      213: -3454530300094846399
+    second: Settings-Slider-Track_18
+  - first:
+      213: -3759521849197981009
+    second: Settings-Slider-Track_19
+  - first:
+      213: -2553337048174698369
+    second: Settings-Slider-Track_20
+  - first:
+      213: -9038768529609016083
+    second: Settings-Slider-Track_21
+  - first:
+      213: -2834639333233708718
+    second: Settings-Slider-Track_22
+  - first:
+      213: -1585623978034435817
+    second: Settings-Slider-Track_23
+  - first:
+      213: 8840810844497954981
+    second: Settings-Slider-Track_24
+  - first:
+      213: -5925149121781281123
+    second: Settings-Slider-Track_25
+  - first:
+      213: -8596207527896796472
+    second: Settings-Slider-Track_26
+  - first:
+      213: -7688752461131806288
+    second: Settings-Slider-Track_27
+  - first:
+      213: 4705348700589885871
+    second: Settings-Slider-Track_28
+  - first:
+      213: 4983888893908537067
+    second: Settings-Slider-Track_29
+  - first:
+      213: -5468534300679681558
+    second: Settings-Slider-Track_30
+  - first:
+      213: -9020280882601979874
+    second: Settings-Slider-Track_31
+  - first:
+      213: -7898328105177661608
+    second: Settings-Slider-Track_32
+  - first:
+      213: -3809989097805224515
+    second: Settings-Slider-Track_33
+  - first:
+      213: 3935855123898581765
+    second: Settings-Slider-Track_34
+  - first:
+      213: 5453071890792520587
+    second: Settings-Slider-Track_35
+  - first:
+      213: -2871441742764530292
+    second: Settings-Slider-Track_36
+  - first:
+      213: 7469566842711685035
+    second: Settings-Slider-Track_37
+  - first:
+      213: 6761658557370805275
+    second: Settings-Slider-Track_38
+  - first:
+      213: -5735083591114740150
+    second: Settings-Slider-Track_39
+  - first:
+      213: -2513988173472150092
+    second: Settings-Slider-Track_40
+  - first:
+      213: 1552386931327010333
+    second: Settings-Slider-Track_41
+  - first:
+      213: -6802505224950024532
+    second: Settings-Slider-Track_42
+  - first:
+      213: -7612433657794913146
+    second: Settings-Slider-Track_43
+  - first:
+      213: -5660042747257911353
+    second: Settings-Slider-Track_44
+  - first:
+      213: -7519914220269846340
+    second: Settings-Slider-Track_45
+  - first:
+      213: -2245136399188560834
+    second: Settings-Slider-Track_46
+  - first:
+      213: 1417596091787337321
+    second: Settings-Slider-Track_47
+  - first:
+      213: 5552788605751784883
+    second: Settings-Slider-Track_48
+  - first:
+      213: 5037966651954496093
+    second: Settings-Slider-Track_49
+  - first:
+      213: -6915017593229703357
+    second: Settings-Slider-Track_50
+  - first:
+      213: -3087779164671132212
+    second: Settings-Slider-Track_51
+  - first:
+      213: 3426401365492764395
+    second: Settings-Slider-Track_52
+  - first:
+      213: -3018000569646032144
+    second: Settings-Slider-Track_53
+  - first:
+      213: 995722661943274529
+    second: Settings-Slider-Track_54
+  - first:
+      213: -8347723064307654334
+    second: Settings-Slider-Track_55
+  - first:
+      213: 1170561542795016495
+    second: Settings-Slider-Track_56
+  - first:
+      213: -6830784141604294024
+    second: Settings-Slider-Track_57
+  - first:
+      213: -1792647479117779302
+    second: Settings-Slider-Track_58
+  - first:
+      213: -6110234711515828952
+    second: Settings-Slider-Track_59
+  - first:
+      213: -6177300642850218500
+    second: Settings-Slider-Track_60
+  - first:
+      213: -6920034151089576215
+    second: Settings-Slider-Track_61
+  - first:
+      213: 8572928956253776868
+    second: Settings-Slider-Track_62
+  - first:
+      213: 2636925773585719439
+    second: Settings-Slider-Track_63
+  - first:
+      213: 6736257122264009823
+    second: Settings-Slider-Track_64
+  - first:
+      213: 8350156977674497389
+    second: Settings-Slider-Track_65
+  - first:
+      213: 6329204421667883995
+    second: Settings-Slider-Track_66
+  - first:
+      213: -1086713657676462478
+    second: Settings-Slider-Track_67
+  - first:
+      213: -7184136950977829409
+    second: Settings-Slider-Track_68
+  - first:
+      213: 942000425168798413
+    second: Settings-Slider-Track_69
+  - first:
+      213: 6513704178651199315
+    second: Settings-Slider-Track_70
+  - first:
+      213: 2792673474119361365
+    second: Settings-Slider-Track_71
+  - first:
+      213: 2310331597148200028
+    second: Settings-Slider-Track_72
+  - first:
+      213: -1161052125492371741
+    second: Settings-Slider-Track_73
+  - first:
+      213: -3131814741107830506
+    second: Settings-Slider-Track_74
+  - first:
+      213: -8649254575921850436
+    second: Settings-Slider-Track_75
+  - first:
+      213: -380145980768214682
+    second: Settings-Slider-Track_76
+  - first:
+      213: -7255652277116386040
+    second: Settings-Slider-Track_77
+  - first:
+      213: -557020605900287262
+    second: Settings-Slider-Track_78
+  - first:
+      213: 2218020530702950691
+    second: Settings-Slider-Track_79
+  - first:
+      213: -6973222213613327606
+    second: Settings-Slider-Track_80
+  - first:
+      213: -4817295286162185892
+    second: Settings-Slider-Track_81
+  - first:
+      213: -1055690525050421522
+    second: Settings-Slider-Track_82
+  - first:
+      213: -7299298230232647474
+    second: Settings-Slider-Track_83
+  - first:
+      213: -3592391678671496957
+    second: Settings-Slider-Track_84
+  - first:
+      213: -1692654686800788934
+    second: Settings-Slider-Track_85
+  - first:
+      213: 3425249252352911640
+    second: Settings-Slider-Track_86
+  - first:
+      213: -5693521343763947082
+    second: Settings-Slider-Track_87
+  - first:
+      213: 982953901756356594
+    second: Settings-Slider-Track_88
+  - first:
+      213: 5114448780179273611
+    second: Settings-Slider-Track_89
+  - first:
+      213: 1846223066973394521
+    second: Settings-Slider-Track_90
+  - first:
+      213: -6492140959900655964
+    second: Settings-Slider-Track_91
+  - first:
+      213: -1194738678056964175
+    second: Settings-Slider-Track_92
+  - first:
+      213: -8023115125266687970
+    second: Settings-Slider-Track_93
+  - first:
+      213: -8175127154951052932
+    second: Settings-Slider-Track_94
+  - first:
+      213: -9075931455861703848
+    second: Settings-Slider-Track_95
+  - first:
+      213: 9007230350333304053
+    second: Settings-Slider-Track_96
+  - first:
+      213: 8335318106880305391
+    second: Settings-Slider-Track_97
+  - first:
+      213: -1068733573833557394
+    second: Settings-Slider-Track_98
+  - first:
+      213: 5272504462527123780
+    second: Settings-Slider-Track_99
+  - first:
+      213: -7799861942549818010
+    second: Settings-Slider-Track_100
+  - first:
+      213: -2618224490488206416
+    second: Settings-Slider-Track_101
+  - first:
+      213: 5798852792378122739
+    second: Settings-Slider-Track_102
+  - first:
+      213: 243872475566904684
+    second: Settings-Slider-Track_103
+  - first:
+      213: 2329543482453142361
+    second: Settings-Slider-Track_104
+  - first:
+      213: 4318165560652245088
+    second: Settings-Slider-Track_105
+  - first:
+      213: -6874621112042629924
+    second: Settings-Slider-Track_106
+  - first:
+      213: 4409585815208543677
+    second: Settings-Slider-Track_107
+  - first:
+      213: 273952868128761007
+    second: Settings-Slider-Track_108
+  - first:
+      213: 4763965610255468576
+    second: Settings-Slider-Track_109
+  - first:
+      213: -7093544497614769698
+    second: Settings-Slider-Track_110
+  - first:
+      213: -2859136658277392880
+    second: Settings-Slider-Track_111
+  - first:
+      213: -8848372851405841831
+    second: Settings-Slider-Track_112
+  - first:
+      213: 4747957814126977572
+    second: Settings-Slider-Track_113
+  - first:
+      213: -6027826127427362254
+    second: Settings-Slider-Track_114
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 1
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Settings-Slider-Track_0
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 594
+        width: 62
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ffa3a4f267fe6b90800000000000000
+      internalID: -7246582746009325582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_1
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 586
+        width: 45
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00391b916c78f090800000000000000
+      internalID: -8000507979367895026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_2
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 638
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36942b38e2fd0bea0800000000000000
+      internalID: -5858937724338026141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_3
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 498
+        width: 133
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e94d54e8439749ed0800000000000000
+      internalID: -2408166634104171362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_4
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 570
+        width: 50
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d38d7fc4b8360bc30800000000000000
+      internalID: 4373104688119666749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_5
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 498
+        width: 132
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efafdba52b2160e50800000000000000
+      internalID: 6775123246661368574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_6
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 618
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb6893bf4a30ef70800000000000000
+      internalID: 9214428951589972974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_7
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 537
+        width: 122
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc64a09fb846a0da0800000000000000
+      internalID: -5977855003039480115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_8
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 562
+        width: 60
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f670f1a279038b440800000000000000
+      internalID: 4951761216098731887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_9
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 498
+        width: 185
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8904e4457d3d27a70800000000000000
+      internalID: 8823347541758066840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_10
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 498
+        width: 139
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 193b89f8c15190a00800000000000000
+      internalID: 723132427582092177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_11
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 575
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfb8032399eb5b550800000000000000
+      internalID: 6176052029189819387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_12
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 498
+        width: 108
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4fd860ae1092b520800000000000000
+      internalID: 2716391986472476494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_13
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 576
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 080e84f10e92e4890800000000000000
+      internalID: -7471988689186791296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_14
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 500
+        width: 95
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b63750a9db75a9eb0800000000000000
+      internalID: -4712357588245318805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_15
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 606
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1093aba38132b6cc0800000000000000
+      internalID: -3716838480492742399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_16
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 601
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeef3f764a08c4980800000000000000
+      internalID: -8553320148676378898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_17
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 600
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2eb5b2ef90092990800000000000000
+      internalID: -7410391025158078933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_18
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 578
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ae505befa0f00d0800000000000000
+      internalID: -3454530300094846399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_19
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 495
+        width: 270
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa21c350cce73dbc0800000000000000
+      internalID: -3759521849197981009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_20
+      rect:
+        serializedVersion: 2
+        x: 1858
+        y: 524
+        width: 156
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f70e3bb9b79b09cd0800000000000000
+      internalID: -2553337048174698369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_21
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 577
+        width: 54
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: decbca969e7df8280800000000000000
+      internalID: -9038768529609016083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_22
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 597
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25131448b8659a8d0800000000000000
+      internalID: -2834639333233708718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_23
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 578
+        width: 48
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7196ae9946bbef9e0800000000000000
+      internalID: -1585623978034435817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_24
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 498
+        width: 93
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a8c8b85f9ed0ba70800000000000000
+      internalID: 8840810844497954981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_25
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 580
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9e420b3444a5cda0800000000000000
+      internalID: -5925149121781281123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_26
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 560
+        width: 56
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c23c2c4cc224b880800000000000000
+      internalID: -8596207527896796472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_27
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 508
+        width: 68
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b904549f501c4590800000000000000
+      internalID: -7688752461131806288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_28
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 494
+        width: 67
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9810396b1cc4140800000000000000
+      internalID: 4705348700589885871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_29
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 566
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beece611b845a2540800000000000000
+      internalID: 4983888893908537067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_30
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 512
+        width: 39
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9c2fde60ddb14b0800000000000000
+      internalID: -5468534300679681558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_31
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 560
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10134a245681d280800000000000000
+      internalID: -9020280882601979874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_32
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 530
+        width: 48
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85fb66b7f60836290800000000000000
+      internalID: -7898328105177661608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_33
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 561
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db5653b0a13302bc0800000000000000
+      internalID: -3809989097805224515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_34
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 562
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5034063d167fe9630800000000000000
+      internalID: 3935855123898581765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_35
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 580
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b1b593ef33dab40800000000000000
+      internalID: 5453071890792520587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_36
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 578
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85aa41d2f69628d0800000000000000
+      internalID: -2871441742764530292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_37
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 577
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba7bdddc77b39a760800000000000000
+      internalID: 7469566842711685035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_38
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 566
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c219412ac36dd50800000000000000
+      internalID: 6761658557370805275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_39
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 566
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4e2f621cd3e860b0800000000000000
+      internalID: -5735083591114740150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_40
+      rect:
+        serializedVersion: 2
+        x: 2045
+        y: 577
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bdc8ae63158c1dd0800000000000000
+      internalID: -2513988173472150092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_41
+      rect:
+        serializedVersion: 2
+        x: 2073
+        y: 528
+        width: 68
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1684bb60bf2b8510800000000000000
+      internalID: 1552386931327010333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_42
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 558
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca67d140a85a891a0800000000000000
+      internalID: -6802505224950024532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_43
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 560
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c18eeabe33b5690800000000000000
+      internalID: -7612433657794913146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_44
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 566
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c78a2c0c1d7371b0800000000000000
+      internalID: -5660042747257911353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_45
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 568
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb0486fdbd5e3a790800000000000000
+      internalID: -7519914220269846340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_46
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 502
+        width: 58
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e34f016175ca7d0e0800000000000000
+      internalID: -2245136399188560834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_47
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 528
+        width: 51
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e57fd72205ca310800000000000000
+      internalID: 1417596091787337321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_48
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 554
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b5fba621d77f0d40800000000000000
+      internalID: 5552788605751784883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_49
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 562
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5203084af37ae540800000000000000
+      internalID: 5037966651954496093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_50
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 548
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34787f3e22ce800a0800000000000000
+      internalID: -6915017593229703357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_51
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 551
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccdbce0a5310625d0800000000000000
+      internalID: -3087779164671132212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_52
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 546
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee0c1853e50d8f20800000000000000
+      internalID: 3426401365492764395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_53
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 529
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa5252d878ed16d0800000000000000
+      internalID: -3018000569646032144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_54
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 554
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c6fe74c7481dd00800000000000000
+      internalID: 995722661943274529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_55
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 506
+        width: 55
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2416b94e91ee62c80800000000000000
+      internalID: -8347723064307654334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_56
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 530
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f29b702758bae3010800000000000000
+      internalID: 1170561542795016495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_57
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 542
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 872fd46a30e2431a0800000000000000
+      internalID: -6830784141604294024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_58
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 552
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e6fa79d9c3f17e0800000000000000
+      internalID: -1792647479117779302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_59
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 528
+        width: 56
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d66dd37e5143ba0800000000000000
+      internalID: -6110234711515828952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_60
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 544
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfdde184bc1d54aa0800000000000000
+      internalID: -6177300642850218500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_61
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 542
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e6ebbe7a9917ff90800000000000000
+      internalID: -6920034151089576215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_62
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 498
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ebaa22e67929f670800000000000000
+      internalID: 8572928956253776868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_63
+      rect:
+        serializedVersion: 2
+        x: 2073
+        y: 536
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8026a1250e389420800000000000000
+      internalID: 2636925773585719439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_64
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 514
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ccd38992efb7d50800000000000000
+      internalID: 6736257122264009823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_65
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 538
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6da909b787b1e370800000000000000
+      internalID: 8350156977674497389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_66
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 538
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb885053e9d5d750800000000000000
+      internalID: 6329204421667883995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_67
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 540
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27601ad9fa73be0f0800000000000000
+      internalID: -1086713657676462478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_68
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 532
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5653b9181dc4c90800000000000000
+      internalID: -7184136950977829409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_69
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 519
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc204705568a21d00800000000000000
+      internalID: 942000425168798413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_70
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 532
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3577b7c7073556a50800000000000000
+      internalID: 6513704178651199315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_71
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 529
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5536a8e7ab191c620800000000000000
+      internalID: 2792673474119361365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_72
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 530
+        width: 37
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c1161d852ff0020800000000000000
+      internalID: 2310331597148200028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_73
+      rect:
+        serializedVersion: 2
+        x: 1565
+        y: 528
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ee905e4e3d13efe0800000000000000
+      internalID: -1161052125492371741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_74
+      rect:
+        serializedVersion: 2
+        x: 2063
+        y: 536
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6119fe5061f8984d0800000000000000
+      internalID: -3131814741107830506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_75
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 516
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb79146f9cca7f780800000000000000
+      internalID: -8649254575921850436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_76
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 532
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661a48d9e3379baf0800000000000000
+      internalID: -380145980768214682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_77
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 515
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80549b032bebe4b90800000000000000
+      internalID: -7255652277116386040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_78
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 530
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e29dbcc5b01548f0800000000000000
+      internalID: -557020605900287262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_79
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 512
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 321a21dcbedf7ce10800000000000000
+      internalID: 2218020530702950691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_80
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 530
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0be6b9a7532a3f90800000000000000
+      internalID: -6973222213613327606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_81
+      rect:
+        serializedVersion: 2
+        x: 2043
+        y: 506
+        width: 44
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c51a32ad577852db0800000000000000
+      internalID: -4817295286162185892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_82
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 504
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeebf9d8f0f6951f0800000000000000
+      internalID: -1055690525050421522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_83
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 482
+        width: 47
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec87855deeea3ba90800000000000000
+      internalID: -7299298230232647474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_84
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 502
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30957b23dc2452ec0800000000000000
+      internalID: -3592391678671496957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_85
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 516
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32c6d9c78b7288e0800000000000000
+      internalID: -1692654686800788934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_86
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 504
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 819eaa91c0ee88f20800000000000000
+      internalID: 3425249252352911640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_87
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 498
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b168dfd08c8cf0b0800000000000000
+      internalID: -5693521343763947082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_88
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 514
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f795c0ad5724ad00800000000000000
+      internalID: 982953901756356594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_89
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 500
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b87f38c611c2af640800000000000000
+      internalID: 5114448780179273611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_90
+      rect:
+        serializedVersion: 2
+        x: 2083
+        y: 514
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956d413091a1f9910800000000000000
+      internalID: 1846223066973394521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_91
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 31
+        width: 2158
+        height: 471
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae9b5d913847e5a0800000000000000
+      internalID: -6492140959900655964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_92
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 498
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bfaef6908f6b6fe0800000000000000
+      internalID: -1194738678056964175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_93
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 498
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e185a664d4b28a090800000000000000
+      internalID: -8023115125266687970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_94
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 489
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c712e7f8a2d1c8e80800000000000000
+      internalID: -8175127154951052932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_95
+      rect:
+        serializedVersion: 2
+        x: 1808
+        y: 463
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85bb19f5d60db0280800000000000000
+      internalID: -9075931455861703848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_96
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fcdbb1084c100d70800000000000000
+      internalID: 9007230350333304053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_97
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 246
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe86b72e7affca370800000000000000
+      internalID: 8335318106880305391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_98
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 248
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6afd1c1a781b21f0800000000000000
+      internalID: -1068733573833557394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_99
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 210
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 441579dafd2bb2940800000000000000
+      internalID: 5272504462527123780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_100
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 216
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 665da3183e251c390800000000000000
+      internalID: -7799861942549818010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_101
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 224
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bbe836a2b23aabd0800000000000000
+      internalID: -2618224490488206416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_102
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 206
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f1ea7a14e9a97050800000000000000
+      internalID: 5798852792378122739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_103
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 210
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6519a479b8626300800000000000000
+      internalID: 243872475566904684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_104
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 210
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b22707473345020800000000000000
+      internalID: 2329543482453142361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_105
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 200
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 068a004e2b43deb30800000000000000
+      internalID: 4318165560652245088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_106
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 200
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd45c4b95807890a0800000000000000
+      internalID: -6874621112042629924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_107
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 181
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db54b1a9feef13d30800000000000000
+      internalID: 4409585815208543677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_108
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 170
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4a30e9ea64dc300800000000000000
+      internalID: 273952868128761007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_109
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 166
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02844716b710d1240800000000000000
+      internalID: 4763965610255468576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_110
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 166
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed1be35dcdaae8d90800000000000000
+      internalID: -7093544497614769698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_111
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 176
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01e141f8b5e4258d0800000000000000
+      internalID: -2859136658277392880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_112
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 172
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a9eb7b5c3443580800000000000000
+      internalID: -8848372851405841831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_113
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 166
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4222497e97224e140800000000000000
+      internalID: 4747957814126977572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Track_114
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 144
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232afdae21cd85ca0800000000000000
+      internalID: -6027826127427362254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Settings-Slider-Track_0: -7246582746009325582
+      Settings-Slider-Track_1: -8000507979367895026
+      Settings-Slider-Track_10: 723132427582092177
+      Settings-Slider-Track_100: -7799861942549818010
+      Settings-Slider-Track_101: -2618224490488206416
+      Settings-Slider-Track_102: 5798852792378122739
+      Settings-Slider-Track_103: 243872475566904684
+      Settings-Slider-Track_104: 2329543482453142361
+      Settings-Slider-Track_105: 4318165560652245088
+      Settings-Slider-Track_106: -6874621112042629924
+      Settings-Slider-Track_107: 4409585815208543677
+      Settings-Slider-Track_108: 273952868128761007
+      Settings-Slider-Track_109: 4763965610255468576
+      Settings-Slider-Track_11: 6176052029189819387
+      Settings-Slider-Track_110: -7093544497614769698
+      Settings-Slider-Track_111: -2859136658277392880
+      Settings-Slider-Track_112: -8848372851405841831
+      Settings-Slider-Track_113: 4747957814126977572
+      Settings-Slider-Track_114: -6027826127427362254
+      Settings-Slider-Track_12: 2716391986472476494
+      Settings-Slider-Track_13: -7471988689186791296
+      Settings-Slider-Track_14: -4712357588245318805
+      Settings-Slider-Track_15: -3716838480492742399
+      Settings-Slider-Track_16: -8553320148676378898
+      Settings-Slider-Track_17: -7410391025158078933
+      Settings-Slider-Track_18: -3454530300094846399
+      Settings-Slider-Track_19: -3759521849197981009
+      Settings-Slider-Track_2: -5858937724338026141
+      Settings-Slider-Track_20: -2553337048174698369
+      Settings-Slider-Track_21: -9038768529609016083
+      Settings-Slider-Track_22: -2834639333233708718
+      Settings-Slider-Track_23: -1585623978034435817
+      Settings-Slider-Track_24: 8840810844497954981
+      Settings-Slider-Track_25: -5925149121781281123
+      Settings-Slider-Track_26: -8596207527896796472
+      Settings-Slider-Track_27: -7688752461131806288
+      Settings-Slider-Track_28: 4705348700589885871
+      Settings-Slider-Track_29: 4983888893908537067
+      Settings-Slider-Track_3: -2408166634104171362
+      Settings-Slider-Track_30: -5468534300679681558
+      Settings-Slider-Track_31: -9020280882601979874
+      Settings-Slider-Track_32: -7898328105177661608
+      Settings-Slider-Track_33: -3809989097805224515
+      Settings-Slider-Track_34: 3935855123898581765
+      Settings-Slider-Track_35: 5453071890792520587
+      Settings-Slider-Track_36: -2871441742764530292
+      Settings-Slider-Track_37: 7469566842711685035
+      Settings-Slider-Track_38: 6761658557370805275
+      Settings-Slider-Track_39: -5735083591114740150
+      Settings-Slider-Track_4: 4373104688119666749
+      Settings-Slider-Track_40: -2513988173472150092
+      Settings-Slider-Track_41: 1552386931327010333
+      Settings-Slider-Track_42: -6802505224950024532
+      Settings-Slider-Track_43: -7612433657794913146
+      Settings-Slider-Track_44: -5660042747257911353
+      Settings-Slider-Track_45: -7519914220269846340
+      Settings-Slider-Track_46: -2245136399188560834
+      Settings-Slider-Track_47: 1417596091787337321
+      Settings-Slider-Track_48: 5552788605751784883
+      Settings-Slider-Track_49: 5037966651954496093
+      Settings-Slider-Track_5: 6775123246661368574
+      Settings-Slider-Track_50: -6915017593229703357
+      Settings-Slider-Track_51: -3087779164671132212
+      Settings-Slider-Track_52: 3426401365492764395
+      Settings-Slider-Track_53: -3018000569646032144
+      Settings-Slider-Track_54: 995722661943274529
+      Settings-Slider-Track_55: -8347723064307654334
+      Settings-Slider-Track_56: 1170561542795016495
+      Settings-Slider-Track_57: -6830784141604294024
+      Settings-Slider-Track_58: -1792647479117779302
+      Settings-Slider-Track_59: -6110234711515828952
+      Settings-Slider-Track_6: 9214428951589972974
+      Settings-Slider-Track_60: -6177300642850218500
+      Settings-Slider-Track_61: -6920034151089576215
+      Settings-Slider-Track_62: 8572928956253776868
+      Settings-Slider-Track_63: 2636925773585719439
+      Settings-Slider-Track_64: 6736257122264009823
+      Settings-Slider-Track_65: 8350156977674497389
+      Settings-Slider-Track_66: 6329204421667883995
+      Settings-Slider-Track_67: -1086713657676462478
+      Settings-Slider-Track_68: -7184136950977829409
+      Settings-Slider-Track_69: 942000425168798413
+      Settings-Slider-Track_7: -5977855003039480115
+      Settings-Slider-Track_70: 6513704178651199315
+      Settings-Slider-Track_71: 2792673474119361365
+      Settings-Slider-Track_72: 2310331597148200028
+      Settings-Slider-Track_73: -1161052125492371741
+      Settings-Slider-Track_74: -3131814741107830506
+      Settings-Slider-Track_75: -8649254575921850436
+      Settings-Slider-Track_76: -380145980768214682
+      Settings-Slider-Track_77: -7255652277116386040
+      Settings-Slider-Track_78: -557020605900287262
+      Settings-Slider-Track_79: 2218020530702950691
+      Settings-Slider-Track_8: 4951761216098731887
+      Settings-Slider-Track_80: -6973222213613327606
+      Settings-Slider-Track_81: -4817295286162185892
+      Settings-Slider-Track_82: -1055690525050421522
+      Settings-Slider-Track_83: -7299298230232647474
+      Settings-Slider-Track_84: -3592391678671496957
+      Settings-Slider-Track_85: -1692654686800788934
+      Settings-Slider-Track_86: 3425249252352911640
+      Settings-Slider-Track_87: -5693521343763947082
+      Settings-Slider-Track_88: 982953901756356594
+      Settings-Slider-Track_89: 5114448780179273611
+      Settings-Slider-Track_9: 8823347541758066840
+      Settings-Slider-Track_90: 1846223066973394521
+      Settings-Slider-Track_91: -6492140959900655964
+      Settings-Slider-Track_92: -1194738678056964175
+      Settings-Slider-Track_93: -8023115125266687970
+      Settings-Slider-Track_94: -8175127154951052932
+      Settings-Slider-Track_95: -9075931455861703848
+      Settings-Slider-Track_96: 9007230350333304053
+      Settings-Slider-Track_97: 8335318106880305391
+      Settings-Slider-Track_98: -1068733573833557394
+      Settings-Slider-Track_99: 5272504462527123780
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

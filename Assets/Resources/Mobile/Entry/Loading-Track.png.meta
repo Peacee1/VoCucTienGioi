@@ -1,0 +1,1783 @@
+fileFormatVersion: 2
+guid: 6b7bd248514f99f4a9eb8b765ae73105
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5262003190399644022
+    second: Loading-Track_0
+  - first:
+      213: 4815204604163358111
+    second: Loading-Track_1
+  - first:
+      213: -2435082416604001418
+    second: Loading-Track_2
+  - first:
+      213: 7601629502117401037
+    second: Loading-Track_3
+  - first:
+      213: -630551509437827609
+    second: Loading-Track_4
+  - first:
+      213: -5474305948234633245
+    second: Loading-Track_5
+  - first:
+      213: 5846277301659006487
+    second: Loading-Track_6
+  - first:
+      213: 8461690402005500625
+    second: Loading-Track_7
+  - first:
+      213: -7691867112121702775
+    second: Loading-Track_8
+  - first:
+      213: 3422414827269458163
+    second: Loading-Track_9
+  - first:
+      213: -9214306736656299721
+    second: Loading-Track_10
+  - first:
+      213: 1851558920172295133
+    second: Loading-Track_11
+  - first:
+      213: -5071862064357321665
+    second: Loading-Track_12
+  - first:
+      213: -3931530780953113811
+    second: Loading-Track_13
+  - first:
+      213: -1863418680675305349
+    second: Loading-Track_14
+  - first:
+      213: -2920347585725111846
+    second: Loading-Track_15
+  - first:
+      213: -9100248149480830488
+    second: Loading-Track_16
+  - first:
+      213: 5235725957434239022
+    second: Loading-Track_17
+  - first:
+      213: 955483285460765887
+    second: Loading-Track_18
+  - first:
+      213: 2245996558384043151
+    second: Loading-Track_19
+  - first:
+      213: -6000260343395000569
+    second: Loading-Track_20
+  - first:
+      213: -8462670151690080275
+    second: Loading-Track_21
+  - first:
+      213: -6581673761445918907
+    second: Loading-Track_22
+  - first:
+      213: 2221121372260550984
+    second: Loading-Track_23
+  - first:
+      213: 9091107393658963717
+    second: Loading-Track_24
+  - first:
+      213: -367686264984739458
+    second: Loading-Track_25
+  - first:
+      213: -8936870555494758506
+    second: Loading-Track_26
+  - first:
+      213: -4992418888513771754
+    second: Loading-Track_27
+  - first:
+      213: -254072012547022375
+    second: Loading-Track_28
+  - first:
+      213: 4174926179417680514
+    second: Loading-Track_29
+  - first:
+      213: 6947630219281256226
+    second: Loading-Track_30
+  - first:
+      213: 6022452535818593560
+    second: Loading-Track_31
+  - first:
+      213: -6148453002509319774
+    second: Loading-Track_32
+  - first:
+      213: -9095500391383671636
+    second: Loading-Track_33
+  - first:
+      213: -7295114644173440813
+    second: Loading-Track_34
+  - first:
+      213: 8417830526012877512
+    second: Loading-Track_35
+  - first:
+      213: -4117414008647231332
+    second: Loading-Track_36
+  - first:
+      213: 4267703541959639308
+    second: Loading-Track_37
+  - first:
+      213: 8989752432222167759
+    second: Loading-Track_38
+  - first:
+      213: 4129622877038362855
+    second: Loading-Track_39
+  - first:
+      213: -5441026676577892950
+    second: Loading-Track_40
+  - first:
+      213: 3846538421936511171
+    second: Loading-Track_41
+  - first:
+      213: 7319551664238730031
+    second: Loading-Track_42
+  - first:
+      213: 3485752079509629807
+    second: Loading-Track_43
+  - first:
+      213: -2198884363030873941
+    second: Loading-Track_44
+  - first:
+      213: 3417365663991469771
+    second: Loading-Track_45
+  - first:
+      213: 4653715934015556376
+    second: Loading-Track_46
+  - first:
+      213: 3082563759029096363
+    second: Loading-Track_47
+  - first:
+      213: 5809403365985320096
+    second: Loading-Track_48
+  - first:
+      213: -7380210498951399472
+    second: Loading-Track_49
+  - first:
+      213: -6780402731031013477
+    second: Loading-Track_50
+  - first:
+      213: -3806532351172332717
+    second: Loading-Track_51
+  - first:
+      213: -1050035626436259400
+    second: Loading-Track_52
+  - first:
+      213: 1667456189009852750
+    second: Loading-Track_53
+  - first:
+      213: 9051869796002986653
+    second: Loading-Track_54
+  - first:
+      213: -3016665200601545566
+    second: Loading-Track_55
+  - first:
+      213: 1561345982481118568
+    second: Loading-Track_56
+  - first:
+      213: -1013368518741198857
+    second: Loading-Track_57
+  - first:
+      213: 7779337589529178771
+    second: Loading-Track_58
+  - first:
+      213: 5480372053832913077
+    second: Loading-Track_59
+  - first:
+      213: -2310425736007288457
+    second: Loading-Track_60
+  - first:
+      213: 1850568885649767941
+    second: Loading-Track_61
+  - first:
+      213: 213910001
+    second: Loading-Track-BarCrop
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 1024
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 1
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Loading-Track_0
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 628
+        width: 25
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ec1454afb99f6b0800000000000000
+      internalID: -5262003190399644022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_1
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 628
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9d7bff431b03d240800000000000000
+      internalID: 4815204604163358111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_2
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 562
+        width: 28
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67bc4879179d43ed0800000000000000
+      internalID: -2435082416604001418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_3
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 552
+        width: 113
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc156dbc1c96e7960800000000000000
+      internalID: 7601629502117401037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_4
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 544
+        width: 43
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e53f533eb4df37f0800000000000000
+      internalID: -630551509437827609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_5
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 577
+        width: 46
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3efaaa38ebb5704b0800000000000000
+      internalID: -5474305948234633245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_6
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 618
+        width: 62
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71670df1b36222150800000000000000
+      internalID: 5846277301659006487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_7
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 626
+        width: 54
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d2ced2b696fd6570800000000000000
+      internalID: 8461690402005500625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_8
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 72
+        width: 2122
+        height: 535
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 986e9726d9ff04590800000000000000
+      internalID: -7691867112121702775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_9
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 544
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f80d65172cde7f20800000000000000
+      internalID: 3422414827269458163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_10
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 568
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 739cc1ea7d4302080800000000000000
+      internalID: -9214306736656299721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_11
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 542
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd35395270f02b910800000000000000
+      internalID: 1851558920172295133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_12
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 569
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f34d33803502d99b0800000000000000
+      internalID: -5071862064357321665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_13
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 546
+        width: 14
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b86c9b5956079c0800000000000000
+      internalID: -3931530780953113811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_14
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 562
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b78758e259ec326e0800000000000000
+      internalID: -1863418680675305349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_15
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 570
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad16f2ce757d877d0800000000000000
+      internalID: -2920347585725111846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_16
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 547
+        width: 37
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e90a42f58c65b180800000000000000
+      internalID: -9100248149480830488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_17
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 569
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28e82aa40909a840800000000000000
+      internalID: 5235725957434239022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_18
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 548
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbc46ba5cfe824d00800000000000000
+      internalID: 955483285460765887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_19
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 564
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f841b3558f16b2f10800000000000000
+      internalID: 2245996558384043151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_20
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 562
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70fd318220bcabca0800000000000000
+      internalID: -6000260343395000569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_21
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 576
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: def263d855e8e8a80800000000000000
+      internalID: -8462670151690080275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_22
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 565
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 547c18dc59239a4a0800000000000000
+      internalID: -6581673761445918907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_23
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 538
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8494e9cbe1203de10800000000000000
+      internalID: 2221121372260550984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_24
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 560
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50748fdf10a1a2e70800000000000000
+      internalID: 9091107393658963717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_25
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 538
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e716bc24a47b5eaf0800000000000000
+      internalID: -367686264984739458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_26
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 536
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6974610549bd9f380800000000000000
+      internalID: -8936870555494758506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_27
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 562
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 617af2cc87d57bab0800000000000000
+      internalID: -4992418888513771754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_28
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 548
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d124c8c9da597cf0800000000000000
+      internalID: -254072012547022375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_29
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 564
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a6baf8d3150f930800000000000000
+      internalID: 4174926179417680514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_30
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 538
+        width: 39
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22f4703dfd0fa6060800000000000000
+      internalID: 6947630219281256226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_31
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 548
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8152e1a4cac049350800000000000000
+      internalID: 6022452535818593560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_32
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 562
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a18f33f19e4caaa0800000000000000
+      internalID: -6148453002509319774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_33
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 560
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac5625859a46c180800000000000000
+      internalID: -9095500391383671636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_34
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 545
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d8ba4ed1eb82ca90800000000000000
+      internalID: -7295114644173440813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_35
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 562
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8caef6a834422d470800000000000000
+      internalID: 8417830526012877512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_36
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 564
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c985d5d26c10cd6c0800000000000000
+      internalID: -4117414008647231332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_37
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 543
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c014e2992cde93b30800000000000000
+      internalID: 4267703541959639308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_38
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 531
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc26e45153402cc70800000000000000
+      internalID: 8989752432222167759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_39
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 545
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0c232802e5f4930800000000000000
+      internalID: 4129622877038362855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_40
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 546
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa58621c0179d74b0800000000000000
+      internalID: -5441026676577892950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_41
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 546
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8da6e9056a16530800000000000000
+      internalID: 3846538421936511171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_42
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 554
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b911e3575449560800000000000000
+      internalID: 7319551664238730031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_43
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 540
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b204a4c01ef5030800000000000000
+      internalID: 3485752079509629807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_44
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 538
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba8326f625efb71e0800000000000000
+      internalID: -2198884363030873941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_45
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 538
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc614d527fbec6f20800000000000000
+      internalID: 3417365663991469771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_46
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 533
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b829c4cf1559040800000000000000
+      internalID: 4653715934015556376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_47
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 537
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baf0c6e186777ca20800000000000000
+      internalID: 3082563759029096363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_48
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 538
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac7382f4952f9050800000000000000
+      internalID: 5809403365985320096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_49
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 528
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d7b46a37a9349990800000000000000
+      internalID: -7380210498951399472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_50
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 522
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97dec6e3ab27e1a0800000000000000
+      internalID: -6780402731031013477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_51
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 518
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35337569efa7c2bc0800000000000000
+      internalID: -3806532351172332717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_52
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 506
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b113cc39268d61f0800000000000000
+      internalID: -1050035626436259400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_53
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 514
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e497570c19ef32710800000000000000
+      internalID: 1667456189009852750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_54
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 514
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a78dfde93be9d70800000000000000
+      internalID: 9051869796002986653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_55
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 508
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4ccd7abf6a226d0800000000000000
+      internalID: -3016665200601545566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_56
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 498
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 865354116e30ba510800000000000000
+      internalID: 1561345982481118568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_57
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 501
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f7fdd583bacfe1f0800000000000000
+      internalID: -1013368518741198857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_58
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 498
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 392fabb2252c5fb60800000000000000
+      internalID: 7779337589529178771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_59
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 441
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b050b1c8513e0c40800000000000000
+      internalID: 5480372053832913077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_60
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 256
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7797d55c808bfefd0800000000000000
+      internalID: -2310425736007288457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track_61
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 170
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50e7b85c89a8ea910800000000000000
+      internalID: 1850568885649767941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Loading-Track-BarCrop
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 288
+        width: 2108
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3878f80e3dde4fe295046d742adcd734
+      internalID: 213910001
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Loading-Track-BarCrop: 213910001
+      Loading-Track_0: -5262003190399644022
+      Loading-Track_1: 4815204604163358111
+      Loading-Track_10: -9214306736656299721
+      Loading-Track_11: 1851558920172295133
+      Loading-Track_12: -5071862064357321665
+      Loading-Track_13: -3931530780953113811
+      Loading-Track_14: -1863418680675305349
+      Loading-Track_15: -2920347585725111846
+      Loading-Track_16: -9100248149480830488
+      Loading-Track_17: 5235725957434239022
+      Loading-Track_18: 955483285460765887
+      Loading-Track_19: 2245996558384043151
+      Loading-Track_2: -2435082416604001418
+      Loading-Track_20: -6000260343395000569
+      Loading-Track_21: -8462670151690080275
+      Loading-Track_22: -6581673761445918907
+      Loading-Track_23: 2221121372260550984
+      Loading-Track_24: 9091107393658963717
+      Loading-Track_25: -367686264984739458
+      Loading-Track_26: -8936870555494758506
+      Loading-Track_27: -4992418888513771754
+      Loading-Track_28: -254072012547022375
+      Loading-Track_29: 4174926179417680514
+      Loading-Track_3: 7601629502117401037
+      Loading-Track_30: 6947630219281256226
+      Loading-Track_31: 6022452535818593560
+      Loading-Track_32: -6148453002509319774
+      Loading-Track_33: -9095500391383671636
+      Loading-Track_34: -7295114644173440813
+      Loading-Track_35: 8417830526012877512
+      Loading-Track_36: -4117414008647231332
+      Loading-Track_37: 4267703541959639308
+      Loading-Track_38: 8989752432222167759
+      Loading-Track_39: 4129622877038362855
+      Loading-Track_4: -630551509437827609
+      Loading-Track_40: -5441026676577892950
+      Loading-Track_41: 3846538421936511171
+      Loading-Track_42: 7319551664238730031
+      Loading-Track_43: 3485752079509629807
+      Loading-Track_44: -2198884363030873941
+      Loading-Track_45: 3417365663991469771
+      Loading-Track_46: 4653715934015556376
+      Loading-Track_47: 3082563759029096363
+      Loading-Track_48: 5809403365985320096
+      Loading-Track_49: -7380210498951399472
+      Loading-Track_5: -5474305948234633245
+      Loading-Track_50: -6780402731031013477
+      Loading-Track_51: -3806532351172332717
+      Loading-Track_52: -1050035626436259400
+      Loading-Track_53: 1667456189009852750
+      Loading-Track_54: 9051869796002986653
+      Loading-Track_55: -3016665200601545566
+      Loading-Track_56: 1561345982481118568
+      Loading-Track_57: -1013368518741198857
+      Loading-Track_58: 7779337589529178771
+      Loading-Track_59: 5480372053832913077
+      Loading-Track_6: 5846277301659006487
+      Loading-Track_60: -2310425736007288457
+      Loading-Track_61: 1850568885649767941
+      Loading-Track_7: 8461690402005500625
+      Loading-Track_8: -7691867112121702775
+      Loading-Track_9: 3422414827269458163
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

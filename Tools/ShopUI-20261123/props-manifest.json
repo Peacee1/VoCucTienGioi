@@ -1,0 +1,192 @@
+{
+  "generator": "built-in image_gen",
+  "assets": [
+    {
+      "name": "Shop-Title",
+      "prompt": "Use the supplied approved shop UI design as the strict style reference. Generate ONE separate production game UI sprite only, never a screen mockup or sprite sheet. Match the approved dark navy jade panels, fine antique gold lines, subtle manhua cloud motifs and clean 2D hand-painted style. Actual transparent exterior, crisp alpha contour, no fake checkerboard. Front view, no camera perspective. Preserve fine legibility at mobile sizes. Isolated horizontal title logo: exact Vietnamese text 'Cửa Hàng' in elegant substantial gold fantasy calligraphic serif, correctly spelled diacritics, a SMALL red-gold drawstring coin pouch and two copper coins to the right, a restrained thin gold swash underneath. Match the approved title closely. No panel, no tabs, no back button, no background.",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-c7cd0ff6-dc1d-4353-b065-0b33b39211b3.png",
+      "destination": "C:\\Users\\Admin\\Ghep doi tik tok\\Assets\\Resources\\Mobile\\UI\\Shop\\Shop-Title.png",
+      "size": [
+        2172,
+        724
+      ],
+      "alphaBounds": [
+        73,
+        155,
+        2103,
+        524
+      ],
+      "uv": {
+        "serializedVersion": 2,
+        "x": 0.03360957642725598,
+        "y": 0.2762430939226519,
+        "width": 0.934622467771639,
+        "height": 0.5096685082872928
+      }
+    },
+    {
+      "name": "Shop-Item-Card",
+      "prompt": "Use the supplied approved shop UI design as the strict style reference. Generate ONE separate production game UI sprite only, never a screen mockup or sprite sheet. Match the approved dark navy jade panels, fine antique gold lines, subtle manhua cloud motifs and clean 2D hand-painted style. Actual transparent exterior, crisp alpha contour, no fake checkerboard. Front view, no camera perspective. Preserve fine legibility at mobile sizes. One EMPTY product-card background, nearly square approximately width:height 1:1.05. Opaque dark jade teal softly shaded interior, thin antique-gold single border with tiny tasteful geometric folded-corner ornaments, faint cloud strokes confined to the bottom. NO item image, lettering, price, coin, quantity or glow. Straight edges suitable for nine-slice; corners unchanged when resized. Outside the gold border completely transparent, interior fully opaque.",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-7ffc1575-5524-4711-8c9c-d24ab768f64a.png",
+      "destination": "C:\\Users\\Admin\\Ghep doi tik tok\\Assets\\Resources\\Mobile\\UI\\Shop\\Shop-Item-Card.png",
+      "size": [
+        1226,
+        1283
+      ],
+      "alphaBounds": [
+        43,
+        58,
+        1183,
+        1214
+      ],
+      "uv": {
+        "serializedVersion": 2,
+        "x": 0.03507340946166395,
+        "y": 0.05378020265003902,
+        "width": 0.9298531810766721,
+        "height": 0.9010132501948558
+      },
+      "centerAlpha": 253
+    },
+    {
+      "name": "Shop-Tab-Normal",
+      "prompt": "Use the supplied approved shop UI design as the strict style reference. Generate ONE separate production game UI sprite only, never a screen mockup or sprite sheet. Match the approved dark navy jade panels, fine antique gold lines, subtle manhua cloud motifs and clean 2D hand-painted style. Actual transparent exterior, crisp alpha contour, no fake checkerboard. Front view, no camera perspective. Preserve fine legibility at mobile sizes. One EMPTY horizontal unselected tab button, width:height about 3:1. Opaque dark jade inner panel, thin antique gold rim with small softly chamfered corners and modest corner curls, matching the approved top tabs. No word, no symbol, no glow, no big ornaments. Tight framing. Straight center edges suitable for nine-slice.",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-b989f74c-b15a-4045-8b2d-44865568326d.png",
+      "destination": "C:\\Users\\Admin\\Ghep doi tik tok\\Assets\\Resources\\Mobile\\UI\\Shop\\Shop-Tab-Normal.png",
+      "size": [
+        2172,
+        724
+      ],
+      "alphaBounds": [
+        97,
+        132,
+        2075,
+        592
+      ],
+      "uv": {
+        "serializedVersion": 2,
+        "x": 0.04465930018416206,
+        "y": 0.18232044198895025,
+        "width": 0.9106813996316758,
+        "height": 0.6353591160220995
+      },
+      "centerAlpha": 253
+    },
+    {
+      "name": "Shop-Tab-Selected",
+      "prompt": "Use the supplied approved shop UI design as the strict style reference. Generate ONE separate production game UI sprite only, never a screen mockup or sprite sheet. Match the approved dark navy jade panels, fine antique gold lines, subtle manhua cloud motifs and clean 2D hand-painted style. Actual transparent exterior, crisp alpha contour, no fake checkerboard. Front view, no camera perspective. Preserve fine legibility at mobile sizes. One EMPTY horizontal SELECTED tab button, width:height about 3:1, same shape as the normal tab in the approved reference. Opaque pale warm gold center with very subtle cloud engraving, thin bright antique gold rim with small softly chamfered corners, gentle soft golden outer highlight. No word or symbol, no extra objects. Tight framing, straight center edges suitable for nine-slice.",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-fddb0d01-d357-4853-987c-0c71757dd504.png",
+      "destination": "C:\\Users\\Admin\\Ghep doi tik tok\\Assets\\Resources\\Mobile\\UI\\Shop\\Shop-Tab-Selected.png",
+      "size": [
+        2172,
+        724
+      ],
+      "alphaBounds": [
+        73,
+        83,
+        2097,
+        633
+      ],
+      "uv": {
+        "serializedVersion": 2,
+        "x": 0.03360957642725598,
+        "y": 0.12569060773480667,
+        "width": 0.9318600368324125,
+        "height": 0.7596685082872928
+      },
+      "centerAlpha": 253
+    },
+    {
+      "name": "Currency-Copper",
+      "prompt": "Use the supplied approved shop UI design as the strict style reference. Generate ONE separate production game UI sprite only, never a screen mockup or sprite sheet. Match the approved dark navy jade panels, fine antique gold lines, subtle manhua cloud motifs and clean 2D hand-painted style. Actual transparent exterior, crisp alpha contour, no fake checkerboard. Front view, no camera perspective. Preserve fine legibility at mobile sizes. One circular gold copper coin currency icon with a square hole in its center, thin raised rim, warm amber cel-shaded highlights, simple classic Chinese cultivation-game currency, readable at 20px. No label, number, plaque, wallet or extra coins. Square canvas, circle face-on, transparent outside and through square hole.",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-df34697d-3a40-4c3c-bc85-84d29785027a.png",
+      "destination": "C:\\Users\\Admin\\Ghep doi tik tok\\Assets\\Resources\\Mobile\\UI\\Shop\\Currency-Copper.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "alphaBounds": [
+        119,
+        110,
+        1120,
+        1132
+      ],
+      "uv": {
+        "serializedVersion": 2,
+        "x": 0.094896331738437,
+        "y": 0.09728867623604465,
+        "width": 0.7982456140350878,
+        "height": 0.8149920255183413
+      }
+    },
+    {
+      "name": "Currency-SpiritStone",
+      "prompt": "Use the supplied approved shop UI design as the strict style reference. Generate ONE separate production game UI sprite only, never a screen mockup or sprite sheet. Match the approved dark navy jade panels, fine antique gold lines, subtle manhua cloud motifs and clean 2D hand-painted style. Actual transparent exterior, crisp alpha contour, no fake checkerboard. Front view, no camera perspective. Preserve fine legibility at mobile sizes. One small cluster of THREE luminous azure and cyan faceted spirit-stone crystals, largest in middle, compact elegant silhouette, subtle controlled magical sheen, clean hand-painted 2D cel shading, readable at 24px. No rock base, no text, no frame, no pouch, no large glow cloud. Transparent exterior.",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-3b002aeb-232f-4aba-b9d8-25086abb6737.png",
+      "destination": "C:\\Users\\Admin\\Ghep doi tik tok\\Assets\\Resources\\Mobile\\UI\\Shop\\Currency-SpiritStone.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "alphaBounds": [
+        460,
+        186,
+        1066,
+        806
+      ],
+      "uv": {
+        "serializedVersion": 2,
+        "x": 0.2994791666666667,
+        "y": 0.212890625,
+        "width": 0.39453125,
+        "height": 0.60546875
+      }
+    },
+    {
+      "name": "Currency-Contribution",
+      "prompt": "Use the supplied approved shop UI design as the strict style reference. Generate ONE separate production game UI sprite only, never a screen mockup or sprite sheet. Match the approved dark navy jade panels, fine antique gold lines, subtle manhua cloud motifs and clean 2D hand-painted style. Actual transparent exterior, crisp alpha contour, no fake checkerboard. Front view, no camera perspective. Preserve fine legibility at mobile sizes. One small jade-green sect contribution token, upright rectangular jade plaque with a gold rim, a simple gold lotus/flame sect seal in the center, a very short gold knot at the top, clear compact shape readable at 24px. No lettering or numbers, no long tassels, no frame outside token. 2D manhua gold-jade UI style, transparent exterior.",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-3f951684-29fc-421f-8c7d-4e19051bc749.png",
+      "destination": "C:\\Users\\Admin\\Ghep doi tik tok\\Assets\\Resources\\Mobile\\UI\\Shop\\Currency-Contribution.png",
+      "size": [
+        1109,
+        1419
+      ],
+      "alphaBounds": [
+        371,
+        357,
+        736,
+        963
+      ],
+      "uv": {
+        "serializedVersion": 2,
+        "x": 0.3345356176735798,
+        "y": 0.321353065539112,
+        "width": 0.3291253381424707,
+        "height": 0.427061310782241
+      }
+    },
+    {
+      "name": "Currency-Honor",
+      "prompt": "Use the supplied approved shop UI design as the strict style reference. Generate ONE separate production game UI sprite only, never a screen mockup or sprite sheet. Match the approved dark navy jade panels, fine antique gold lines, subtle manhua cloud motifs and clean 2D hand-painted style. Actual transparent exterior, crisp alpha contour, no fake checkerboard. Front view, no camera perspective. Preserve fine legibility at mobile sizes. One compact gold honor medal currency icon: two small crossed swords inside a restrained gold laurel wreath with a tiny muted crimson ribbon at bottom, strong clean silhouette readable at 24px, 2D hand-painted manhua gold highlights. No text, no numbers, no extra circular background panel. Transparent exterior.",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-7e52e129-1e55-4afc-907f-e1fee001a1bf.png",
+      "destination": "C:\\Users\\Admin\\Ghep doi tik tok\\Assets\\Resources\\Mobile\\UI\\Shop\\Currency-Honor.png",
+      "size": [
+        1312,
+        1199
+      ],
+      "alphaBounds": [
+        192,
+        189,
+        1111,
+        1012
+      ],
+      "uv": {
+        "serializedVersion": 2,
+        "x": 0.14634146341463414,
+        "y": 0.15596330275229353,
+        "width": 0.7004573170731707,
+        "height": 0.6864053377814846
+      }
+    }
+  ]
+}

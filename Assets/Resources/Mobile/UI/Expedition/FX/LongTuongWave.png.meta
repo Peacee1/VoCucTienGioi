@@ -1,0 +1,3057 @@
+fileFormatVersion: 2
+guid: ed21801a7e6e5cb46aa70f995750ebcb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7370219880482237692
+    second: LongTuongWave_0
+  - first:
+      213: -5997905431303015134
+    second: LongTuongWave_1
+  - first:
+      213: 6276327874654031025
+    second: LongTuongWave_2
+  - first:
+      213: 2287430359072410025
+    second: LongTuongWave_3
+  - first:
+      213: 7503564239196867827
+    second: LongTuongWave_4
+  - first:
+      213: 4944574943263333169
+    second: LongTuongWave_5
+  - first:
+      213: 2657818070077549563
+    second: LongTuongWave_6
+  - first:
+      213: -5264446937536906900
+    second: LongTuongWave_7
+  - first:
+      213: 4001033680899188437
+    second: LongTuongWave_8
+  - first:
+      213: 7865921190655010252
+    second: LongTuongWave_9
+  - first:
+      213: -4817029498113561030
+    second: LongTuongWave_10
+  - first:
+      213: -2679357730067584721
+    second: LongTuongWave_11
+  - first:
+      213: 8972547158668291446
+    second: LongTuongWave_12
+  - first:
+      213: -4805498583262518773
+    second: LongTuongWave_13
+  - first:
+      213: 3815537929812480225
+    second: LongTuongWave_14
+  - first:
+      213: -2133255123368019724
+    second: LongTuongWave_15
+  - first:
+      213: 6480422555629738698
+    second: LongTuongWave_16
+  - first:
+      213: -584326204673685130
+    second: LongTuongWave_17
+  - first:
+      213: -2625645962532130874
+    second: LongTuongWave_18
+  - first:
+      213: 5777707350501730109
+    second: LongTuongWave_19
+  - first:
+      213: 3382501487652122380
+    second: LongTuongWave_20
+  - first:
+      213: -3690769743282842724
+    second: LongTuongWave_21
+  - first:
+      213: 4660315737175534578
+    second: LongTuongWave_22
+  - first:
+      213: 1609496926565607830
+    second: LongTuongWave_23
+  - first:
+      213: 7762751719472392323
+    second: LongTuongWave_24
+  - first:
+      213: -7253347994140463351
+    second: LongTuongWave_25
+  - first:
+      213: -3213223329359546644
+    second: LongTuongWave_26
+  - first:
+      213: -145105881203824260
+    second: LongTuongWave_27
+  - first:
+      213: -2736015842578351346
+    second: LongTuongWave_28
+  - first:
+      213: 3896620653763174120
+    second: LongTuongWave_29
+  - first:
+      213: -1387874757456586292
+    second: LongTuongWave_30
+  - first:
+      213: -6845789193861856883
+    second: LongTuongWave_31
+  - first:
+      213: 3674415135492005979
+    second: LongTuongWave_32
+  - first:
+      213: 373596055630972530
+    second: LongTuongWave_33
+  - first:
+      213: 493721473903125710
+    second: LongTuongWave_34
+  - first:
+      213: -1720119205641538301
+    second: LongTuongWave_35
+  - first:
+      213: 145152729987810761
+    second: LongTuongWave_36
+  - first:
+      213: 6840689458422943615
+    second: LongTuongWave_37
+  - first:
+      213: -2841065722946593397
+    second: LongTuongWave_38
+  - first:
+      213: -1387205792539227687
+    second: LongTuongWave_39
+  - first:
+      213: -1226167374634159323
+    second: LongTuongWave_40
+  - first:
+      213: 5863771777589355299
+    second: LongTuongWave_41
+  - first:
+      213: 2759686853857863599
+    second: LongTuongWave_42
+  - first:
+      213: -1185005145103115234
+    second: LongTuongWave_43
+  - first:
+      213: 7712052228019720344
+    second: LongTuongWave_44
+  - first:
+      213: -5047766815750109931
+    second: LongTuongWave_45
+  - first:
+      213: -1358585285017111710
+    second: LongTuongWave_46
+  - first:
+      213: 1887507179802953987
+    second: LongTuongWave_47
+  - first:
+      213: 7720363508454567613
+    second: LongTuongWave_48
+  - first:
+      213: -2039281151549087995
+    second: LongTuongWave_49
+  - first:
+      213: 3644311375885395657
+    second: LongTuongWave_50
+  - first:
+      213: 8918517858324875706
+    second: LongTuongWave_51
+  - first:
+      213: 798971065780007774
+    second: LongTuongWave_52
+  - first:
+      213: 4544532570723589597
+    second: LongTuongWave_53
+  - first:
+      213: 883473826613561162
+    second: LongTuongWave_54
+  - first:
+      213: -2970202036891637386
+    second: LongTuongWave_55
+  - first:
+      213: -6076908460413175429
+    second: LongTuongWave_56
+  - first:
+      213: -4501398766552837255
+    second: LongTuongWave_57
+  - first:
+      213: 9081567972402486036
+    second: LongTuongWave_58
+  - first:
+      213: 6290611652350937441
+    second: LongTuongWave_59
+  - first:
+      213: -6847844241797933734
+    second: LongTuongWave_60
+  - first:
+      213: -5418722077573368479
+    second: LongTuongWave_61
+  - first:
+      213: 3446086127199057347
+    second: LongTuongWave_62
+  - first:
+      213: -3385309678009620285
+    second: LongTuongWave_63
+  - first:
+      213: 3789954252531926507
+    second: LongTuongWave_64
+  - first:
+      213: -3920798305170964844
+    second: LongTuongWave_65
+  - first:
+      213: -1620805635369791741
+    second: LongTuongWave_66
+  - first:
+      213: 865645299912908656
+    second: LongTuongWave_67
+  - first:
+      213: -2453509980559406548
+    second: LongTuongWave_68
+  - first:
+      213: 920420850213150199
+    second: LongTuongWave_69
+  - first:
+      213: 5878460445217777324
+    second: LongTuongWave_70
+  - first:
+      213: -4564378508796506109
+    second: LongTuongWave_71
+  - first:
+      213: 8388698994225737413
+    second: LongTuongWave_72
+  - first:
+      213: -4896023090273902245
+    second: LongTuongWave_73
+  - first:
+      213: -1627232662192125274
+    second: LongTuongWave_74
+  - first:
+      213: -7694842181018598752
+    second: LongTuongWave_75
+  - first:
+      213: 1218128413224262941
+    second: LongTuongWave_76
+  - first:
+      213: 8181906364655949551
+    second: LongTuongWave_77
+  - first:
+      213: -7804854348314622033
+    second: LongTuongWave_78
+  - first:
+      213: -2145486796917350450
+    second: LongTuongWave_79
+  - first:
+      213: 5197820705619938120
+    second: LongTuongWave_80
+  - first:
+      213: 2572108712280374920
+    second: LongTuongWave_81
+  - first:
+      213: -121501849290106453
+    second: LongTuongWave_82
+  - first:
+      213: 7335232121167177679
+    second: LongTuongWave_83
+  - first:
+      213: 4935358635349512100
+    second: LongTuongWave_84
+  - first:
+      213: 1967796550022886668
+    second: LongTuongWave_85
+  - first:
+      213: -862499898797039797
+    second: LongTuongWave_86
+  - first:
+      213: -4783290459940250926
+    second: LongTuongWave_87
+  - first:
+      213: -5416976016136087824
+    second: LongTuongWave_88
+  - first:
+      213: 8081952685357418067
+    second: LongTuongWave_89
+  - first:
+      213: 6000439031501633256
+    second: LongTuongWave_90
+  - first:
+      213: 7053520486425882761
+    second: LongTuongWave_91
+  - first:
+      213: -3255951189139658828
+    second: LongTuongWave_92
+  - first:
+      213: -430790286946070751
+    second: LongTuongWave_93
+  - first:
+      213: 4328719803230426180
+    second: LongTuongWave_94
+  - first:
+      213: -4547651523116706951
+    second: LongTuongWave_95
+  - first:
+      213: 1816060622999531893
+    second: LongTuongWave_96
+  - first:
+      213: 8192295200170506366
+    second: LongTuongWave_97
+  - first:
+      213: 587462312411453353
+    second: LongTuongWave_98
+  - first:
+      213: 2808613193982824433
+    second: LongTuongWave_99
+  - first:
+      213: 4010947123821814990
+    second: LongTuongWave_100
+  - first:
+      213: 5847141985279650723
+    second: LongTuongWave_101
+  - first:
+      213: -4131741343447659429
+    second: LongTuongWave_102
+  - first:
+      213: -5139805353278472537
+    second: LongTuongWave_103
+  - first:
+      213: -838137151564945536
+    second: LongTuongWave_104
+  - first:
+      213: -6136354812733492790
+    second: LongTuongWave_105
+  - first:
+      213: -7853926625045581750
+    second: LongTuongWave_106
+  - first:
+      213: -490597824822287459
+    second: LongTuongWave_107
+  - first:
+      213: 3809373200448445248
+    second: LongTuongWave_108
+  - first:
+      213: -6108819014734496149
+    second: LongTuongWave_109
+  - first:
+      213: -6173319429918868966
+    second: LongTuongWave_110
+  - first:
+      213: -8747560009189383337
+    second: LongTuongWave_111
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 1
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LongTuongWave_0
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 205
+        width: 1368
+        height: 677
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc6aa4aee7484660800000000000000
+      internalID: 7370219880482237692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_1
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 870
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2253ccad9c823cca0800000000000000
+      internalID: -5997905431303015134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_2
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 878
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bcc2a6d2fef91750800000000000000
+      internalID: 6276327874654031025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_3
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 834
+        width: 62
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a984f0dac59ebf10800000000000000
+      internalID: 2287430359072410025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_4
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 860
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc47a28be3022860800000000000000
+      internalID: 7503564239196867827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_5
+      rect:
+        serializedVersion: 2
+        x: 1651
+        y: 852
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13b1282a6b8ae9440800000000000000
+      internalID: 4944574943263333169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_6
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 819
+        width: 72
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfb2698f37772e420800000000000000
+      internalID: 2657818070077549563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_7
+      rect:
+        serializedVersion: 2
+        x: 1709
+        y: 875
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c69383d076de0f6b0800000000000000
+      internalID: -5264446937536906900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_8
+      rect:
+        serializedVersion: 2
+        x: 1714
+        y: 874
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6ae543fe6868730800000000000000
+      internalID: 4001033680899188437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_9
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 856
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc5a530c5ad592d60800000000000000
+      internalID: 7865921190655010252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_10
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 856
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3eec547139762db0800000000000000
+      internalID: -4817029498113561030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_11
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 840
+        width: 13
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f29ef11275201dad0800000000000000
+      internalID: -2679357730067584721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_12
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 862
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d2dda2a14e48c70800000000000000
+      internalID: 8972547158668291446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_13
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 858
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02aef7cf707f4db0800000000000000
+      internalID: -4805498583262518773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_14
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 853
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e09085188383f430800000000000000
+      internalID: 3815537929812480225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_15
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 854
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f8fd5c84c72562e0800000000000000
+      internalID: -2133255123368019724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_16
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 856
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca5db6caf51fe950800000000000000
+      internalID: 6480422555629738698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_17
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 854
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6790979a96e04e7f0800000000000000
+      internalID: -584326204673685130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_18
+      rect:
+        serializedVersion: 2
+        x: 1447
+        y: 860
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf655988e4df8bd0800000000000000
+      internalID: -2625645962532130874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_19
+      rect:
+        serializedVersion: 2
+        x: 1748
+        y: 860
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d37a1d2493a8e2050800000000000000
+      internalID: 5777707350501730109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 666
+        width: 178
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f2cb78e2f01fe20800000000000000
+      internalID: 3382501487652122380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_21
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 797
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c93ddd71970c7ccc0800000000000000
+      internalID: -3690769743282842724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_22
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 845
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fba287b874cca040800000000000000
+      internalID: 4660315737175534578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_23
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 838
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 699a60f5de4165610800000000000000
+      internalID: 1609496926565607830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_24
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 843
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38864be5f85dabb60800000000000000
+      internalID: 7762751719472392323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_25
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 840
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90f27f0ed6ee65b90800000000000000
+      internalID: -7253347994140463351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_26
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 845
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6b68508665863d0800000000000000
+      internalID: -3213223329359546644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_27
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 850
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79a60848fa7cfdf0800000000000000
+      internalID: -145105881203824260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_28
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 838
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0bb6435618b70ad0800000000000000
+      internalID: -2736015842578351346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_29
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 840
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ee1104e6d3931630800000000000000
+      internalID: 3896620653763174120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_30
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 848
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc99119e2474dbce0800000000000000
+      internalID: -1387874757456586292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_31
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 844
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8108acaffedef0a0800000000000000
+      internalID: -6845789193861856883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_32
+      rect:
+        serializedVersion: 2
+        x: 1588
+        y: 821
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50e15c09152ef230800000000000000
+      internalID: 3674415135492005979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_33
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 838
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2760f5912a74f2500800000000000000
+      internalID: 373596055630972530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_34
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 840
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec46afd801d0ad600800000000000000
+      internalID: 493721473903125710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_35
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 840
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 305b86032b8e028e0800000000000000
+      internalID: -1720119205641538301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_36
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 485
+        width: 398
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c50a1d83afa30200800000000000000
+      internalID: 145152729987810761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_37
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 697
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f0f04a1d20fee50800000000000000
+      internalID: 6840689458422943615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_38
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 709
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8dda3017c18298d0800000000000000
+      internalID: -2841065722946593397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_39
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 661
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9c5517ea7afbce0800000000000000
+      internalID: -1387205792539227687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_40
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 666
+        width: 119
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 523f1cfe447cbfee0800000000000000
+      internalID: -1226167374634159323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_41
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 709
+        width: 44
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323ac273d5d406150800000000000000
+      internalID: 5863771777589355299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_42
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 749
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa7638772906c4620800000000000000
+      internalID: 2759686853857863599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_43
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 682
+        width: 63
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1c5e1559140e8fe0800000000000000
+      internalID: -1185005145103115234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_44
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 741
+        width: 61
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 890106424a6b60b60800000000000000
+      internalID: 7712052228019720344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_45
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 672
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 515c53643dab2f9b0800000000000000
+      internalID: -5047766815750109931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_46
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 731
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2637b71a1e5552de0800000000000000
+      internalID: -1358585285017111710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_47
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 725
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309872397c5c13a10800000000000000
+      internalID: 1887507179802953987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_48
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 682
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbea25ae4bd342b60800000000000000
+      internalID: 7720363508454567613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_49
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 651
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50f54c4e89403b3e0800000000000000
+      internalID: -2039281151549087995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_50
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 649
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c6609253e1339230800000000000000
+      internalID: 3644311375885395657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_51
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1336
+        height: 492
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab98e646db0f4cb70800000000000000
+      internalID: 8918517858324875706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_52
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 447
+        width: 35
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e53f1a183f3861b00800000000000000
+      internalID: 798971065780007774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_53
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 455
+        width: 41
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddd1c2c8b4c611f30800000000000000
+      internalID: 4544532570723589597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_54
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 480
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4708a3b3cab24c00800000000000000
+      internalID: 883473826613561162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_55
+      rect:
+        serializedVersion: 2
+        x: 1621
+        y: 467
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679aee7fbf8b7c6d0800000000000000
+      internalID: -2970202036891637386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_56
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 452
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b79b18cb3fb7aaba0800000000000000
+      internalID: -6076908460413175429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_57
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 424
+        width: 11
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9739c37dba1d781c0800000000000000
+      internalID: -4501398766552837255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_58
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 406
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b5d9664f5380e70800000000000000
+      internalID: 9081567972402486036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_59
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 404
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1698f4ef7fdbc4750800000000000000
+      internalID: 6290611652350937441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_60
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 394
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a551e6a81f197f0a0800000000000000
+      internalID: -6847844241797933734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_61
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 384
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1653ca5eaf4dcc4b0800000000000000
+      internalID: -5418722077573368479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_62
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 394
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5f9151315f2df20800000000000000
+      internalID: 3446086127199057347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_63
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 372
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c86b83b8c6f401d0800000000000000
+      internalID: -3385309678009620285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_64
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 360
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be58529005f989430800000000000000
+      internalID: 3789954252531926507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_65
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 366
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49eb458f6b68699c0800000000000000
+      internalID: -3920798305170964844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_66
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 309
+        width: 49
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f05ddacddb189e0800000000000000
+      internalID: -1620805635369791741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_67
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 356
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07f9bca50d3630c00800000000000000
+      internalID: 865645299912908656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_68
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 336
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a81e30ca163fdd0800000000000000
+      internalID: -2453509980559406548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_69
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 346
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd51dcf2edf5cc00800000000000000
+      internalID: 920420850213150199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_70
+      rect:
+        serializedVersion: 2
+        x: 1588
+        y: 358
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca6e36721ac749150800000000000000
+      internalID: 5878460445217777324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_71
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 331
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300d1caede118a0c0800000000000000
+      internalID: -4564378508796506109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_72
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 342
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce608e3a45aa6470800000000000000
+      internalID: 8388698994225737413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_73
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 303
+        width: 87
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b512d1c80f4dd0cb0800000000000000
+      internalID: -4896023090273902245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_74
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 346
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa0023e388ea69e0800000000000000
+      internalID: -1627232662192125274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_75
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 338
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a2c1bd2ecd663590800000000000000
+      internalID: -7694842181018598752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_76
+      rect:
+        serializedVersion: 2
+        x: 1578
+        y: 325
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1dda018659a7e010800000000000000
+      internalID: 1218128413224262941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_77
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 319
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe653d23d78fb8170800000000000000
+      internalID: 8181906364655949551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_78
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 245
+        width: 102
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa74b0572569fa390800000000000000
+      internalID: -7804854348314622033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_79
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 303
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf537f1023b932e0800000000000000
+      internalID: -2145486796917350450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_80
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 304
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84b85ac746e522840800000000000000
+      internalID: 5197820705619938120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_81
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 319
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88eb8270f37f1b320800000000000000
+      internalID: 2572108712280374920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_82
+      rect:
+        serializedVersion: 2
+        x: 1613
+        y: 303
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba9928936b6505ef0800000000000000
+      internalID: -121501849290106453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_83
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 303
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc7643f10cafbc560800000000000000
+      internalID: 7335232121167177679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_84
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 303
+        width: 46
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4af0a2bb78aed7440800000000000000
+      internalID: 4935358635349512100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_85
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 321
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c057a5259840f4b10800000000000000
+      internalID: 1967796550022886668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_86
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 311
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4f546969e8c704f0800000000000000
+      internalID: -862499898797039797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_87
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 288
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da1fbd6ba65e9db0800000000000000
+      internalID: -4783290459940250926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_88
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 295
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f6d561830903d4b0800000000000000
+      internalID: -5416976016136087824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_89
+      rect:
+        serializedVersion: 2
+        x: 1731
+        y: 289
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3564e36b52dd82070800000000000000
+      internalID: 8081952685357418067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_90
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 275
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e63b09e187d54350800000000000000
+      internalID: 6000439031501633256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_91
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 289
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 980fa51e28323e160800000000000000
+      internalID: 7053520486425882761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_92
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 281
+        width: 11
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b7e15de4a980d2d0800000000000000
+      internalID: -3255951189139658828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_93
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 281
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f04e53486850af0800000000000000
+      internalID: -430790286946070751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_94
+      rect:
+        serializedVersion: 2
+        x: 1697
+        y: 292
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4449fbbf9b3b21c30800000000000000
+      internalID: 4328719803230426180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_95
+      rect:
+        serializedVersion: 2
+        x: 1701
+        y: 289
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9735d52c80f73e0c0800000000000000
+      internalID: -4547651523116706951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_96
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 275
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5713674c381f33910800000000000000
+      internalID: 1816060622999531893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_97
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 223
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e78fc457411e0b170800000000000000
+      internalID: 8192295200170506366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_98
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 219
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a7d6325cd5172800800000000000000
+      internalID: 587462312411453353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_99
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 209
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ff42dab1d23af620800000000000000
+      internalID: 2808613193982824433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_100
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 201
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec42640882fb9a730800000000000000
+      internalID: 4010947123821814990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_101
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 209
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3abadd7f7a8352150800000000000000
+      internalID: 5847141985279650723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_102
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 0
+        width: 446
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5cc108932b19a6c0800000000000000
+      internalID: -4131741343447659429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_103
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 183
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ae7f27534ebba8b0800000000000000
+      internalID: -5139805353278472537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_104
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 195
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 087e9e783b65e54f0800000000000000
+      internalID: -838137151564945536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_105
+      rect:
+        serializedVersion: 2
+        x: 1576
+        y: 188
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac1f2434fc947daa0800000000000000
+      internalID: -6136354812733492790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_106
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 128
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a40fc2ea85f310390800000000000000
+      internalID: -7853926625045581750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_107
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 112
+        width: 16
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9363eba0eb0139f0800000000000000
+      internalID: -490597824822287459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_108
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 114
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b5f9d2ebc9dd430800000000000000
+      internalID: 3809373200448445248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_109
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 23
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e3995d87d193ba0800000000000000
+      internalID: -6108819014734496149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_110
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 29
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a3ba6afa6f35aa0800000000000000
+      internalID: -6173319429918868966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LongTuongWave_111
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 15
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 753aad8a48c6a9680800000000000000
+      internalID: -8747560009189383337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LongTuongWave_0: 7370219880482237692
+      LongTuongWave_1: -5997905431303015134
+      LongTuongWave_10: -4817029498113561030
+      LongTuongWave_100: 4010947123821814990
+      LongTuongWave_101: 5847141985279650723
+      LongTuongWave_102: -4131741343447659429
+      LongTuongWave_103: -5139805353278472537
+      LongTuongWave_104: -838137151564945536
+      LongTuongWave_105: -6136354812733492790
+      LongTuongWave_106: -7853926625045581750
+      LongTuongWave_107: -490597824822287459
+      LongTuongWave_108: 3809373200448445248
+      LongTuongWave_109: -6108819014734496149
+      LongTuongWave_11: -2679357730067584721
+      LongTuongWave_110: -6173319429918868966
+      LongTuongWave_111: -8747560009189383337
+      LongTuongWave_12: 8972547158668291446
+      LongTuongWave_13: -4805498583262518773
+      LongTuongWave_14: 3815537929812480225
+      LongTuongWave_15: -2133255123368019724
+      LongTuongWave_16: 6480422555629738698
+      LongTuongWave_17: -584326204673685130
+      LongTuongWave_18: -2625645962532130874
+      LongTuongWave_19: 5777707350501730109
+      LongTuongWave_2: 6276327874654031025
+      LongTuongWave_20: 3382501487652122380
+      LongTuongWave_21: -3690769743282842724
+      LongTuongWave_22: 4660315737175534578
+      LongTuongWave_23: 1609496926565607830
+      LongTuongWave_24: 7762751719472392323
+      LongTuongWave_25: -7253347994140463351
+      LongTuongWave_26: -3213223329359546644
+      LongTuongWave_27: -145105881203824260
+      LongTuongWave_28: -2736015842578351346
+      LongTuongWave_29: 3896620653763174120
+      LongTuongWave_3: 2287430359072410025
+      LongTuongWave_30: -1387874757456586292
+      LongTuongWave_31: -6845789193861856883
+      LongTuongWave_32: 3674415135492005979
+      LongTuongWave_33: 373596055630972530
+      LongTuongWave_34: 493721473903125710
+      LongTuongWave_35: -1720119205641538301
+      LongTuongWave_36: 145152729987810761
+      LongTuongWave_37: 6840689458422943615
+      LongTuongWave_38: -2841065722946593397
+      LongTuongWave_39: -1387205792539227687
+      LongTuongWave_4: 7503564239196867827
+      LongTuongWave_40: -1226167374634159323
+      LongTuongWave_41: 5863771777589355299
+      LongTuongWave_42: 2759686853857863599
+      LongTuongWave_43: -1185005145103115234
+      LongTuongWave_44: 7712052228019720344
+      LongTuongWave_45: -5047766815750109931
+      LongTuongWave_46: -1358585285017111710
+      LongTuongWave_47: 1887507179802953987
+      LongTuongWave_48: 7720363508454567613
+      LongTuongWave_49: -2039281151549087995
+      LongTuongWave_5: 4944574943263333169
+      LongTuongWave_50: 3644311375885395657
+      LongTuongWave_51: 8918517858324875706
+      LongTuongWave_52: 798971065780007774
+      LongTuongWave_53: 4544532570723589597
+      LongTuongWave_54: 883473826613561162
+      LongTuongWave_55: -2970202036891637386
+      LongTuongWave_56: -6076908460413175429
+      LongTuongWave_57: -4501398766552837255
+      LongTuongWave_58: 9081567972402486036
+      LongTuongWave_59: 6290611652350937441
+      LongTuongWave_6: 2657818070077549563
+      LongTuongWave_60: -6847844241797933734
+      LongTuongWave_61: -5418722077573368479
+      LongTuongWave_62: 3446086127199057347
+      LongTuongWave_63: -3385309678009620285
+      LongTuongWave_64: 3789954252531926507
+      LongTuongWave_65: -3920798305170964844
+      LongTuongWave_66: -1620805635369791741
+      LongTuongWave_67: 865645299912908656
+      LongTuongWave_68: -2453509980559406548
+      LongTuongWave_69: 920420850213150199
+      LongTuongWave_7: -5264446937536906900
+      LongTuongWave_70: 5878460445217777324
+      LongTuongWave_71: -4564378508796506109
+      LongTuongWave_72: 8388698994225737413
+      LongTuongWave_73: -4896023090273902245
+      LongTuongWave_74: -1627232662192125274
+      LongTuongWave_75: -7694842181018598752
+      LongTuongWave_76: 1218128413224262941
+      LongTuongWave_77: 8181906364655949551
+      LongTuongWave_78: -7804854348314622033
+      LongTuongWave_79: -2145486796917350450
+      LongTuongWave_8: 4001033680899188437
+      LongTuongWave_80: 5197820705619938120
+      LongTuongWave_81: 2572108712280374920
+      LongTuongWave_82: -121501849290106453
+      LongTuongWave_83: 7335232121167177679
+      LongTuongWave_84: 4935358635349512100
+      LongTuongWave_85: 1967796550022886668
+      LongTuongWave_86: -862499898797039797
+      LongTuongWave_87: -4783290459940250926
+      LongTuongWave_88: -5416976016136087824
+      LongTuongWave_89: 8081952685357418067
+      LongTuongWave_9: 7865921190655010252
+      LongTuongWave_90: 6000439031501633256
+      LongTuongWave_91: 7053520486425882761
+      LongTuongWave_92: -3255951189139658828
+      LongTuongWave_93: -430790286946070751
+      LongTuongWave_94: 4328719803230426180
+      LongTuongWave_95: -4547651523116706951
+      LongTuongWave_96: 1816060622999531893
+      LongTuongWave_97: 8192295200170506366
+      LongTuongWave_98: 587462312411453353
+      LongTuongWave_99: 2808613193982824433
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

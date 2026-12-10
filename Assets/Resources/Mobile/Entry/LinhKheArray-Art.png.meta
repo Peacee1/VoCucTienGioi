@@ -1,0 +1,2849 @@
+fileFormatVersion: 2
+guid: bd2ee60f41bcd374f99a7b738c1ac67c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3582831617688575962
+    second: LinhKheArray-Art_0
+  - first:
+      213: -7860071102949938542
+    second: LinhKheArray-Art_1
+  - first:
+      213: 2130408032512274193
+    second: LinhKheArray-Art_2
+  - first:
+      213: 4648375669174658249
+    second: LinhKheArray-Art_3
+  - first:
+      213: -9189939344067769545
+    second: LinhKheArray-Art_4
+  - first:
+      213: -3465514582580300334
+    second: LinhKheArray-Art_5
+  - first:
+      213: -7674705710987466693
+    second: LinhKheArray-Art_6
+  - first:
+      213: -9203168120225272373
+    second: LinhKheArray-Art_7
+  - first:
+      213: 8875263562971106482
+    second: LinhKheArray-Art_8
+  - first:
+      213: 7323946206683614680
+    second: LinhKheArray-Art_9
+  - first:
+      213: 8453689594514265212
+    second: LinhKheArray-Art_10
+  - first:
+      213: 6227291356800210002
+    second: LinhKheArray-Art_11
+  - first:
+      213: -4459541209332016399
+    second: LinhKheArray-Art_12
+  - first:
+      213: 8377796178781458053
+    second: LinhKheArray-Art_13
+  - first:
+      213: 7912114449518621953
+    second: LinhKheArray-Art_14
+  - first:
+      213: -5383794441673455459
+    second: LinhKheArray-Art_15
+  - first:
+      213: 6855518101028975767
+    second: LinhKheArray-Art_16
+  - first:
+      213: 8528144850356751830
+    second: LinhKheArray-Art_17
+  - first:
+      213: 1965802620496936682
+    second: LinhKheArray-Art_18
+  - first:
+      213: 8336857786344494288
+    second: LinhKheArray-Art_19
+  - first:
+      213: 1379770533500170312
+    second: LinhKheArray-Art_20
+  - first:
+      213: -1482253875785856418
+    second: LinhKheArray-Art_21
+  - first:
+      213: 1141122550930558782
+    second: LinhKheArray-Art_22
+  - first:
+      213: -5975131359575961900
+    second: LinhKheArray-Art_23
+  - first:
+      213: -111120817535642909
+    second: LinhKheArray-Art_24
+  - first:
+      213: 3633642191594089374
+    second: LinhKheArray-Art_25
+  - first:
+      213: 8810163849072207170
+    second: LinhKheArray-Art_26
+  - first:
+      213: -432078946446084095
+    second: LinhKheArray-Art_27
+  - first:
+      213: 7298959670337547202
+    second: LinhKheArray-Art_28
+  - first:
+      213: 7443525485135445185
+    second: LinhKheArray-Art_29
+  - first:
+      213: -4052613936844216510
+    second: LinhKheArray-Art_30
+  - first:
+      213: 4652166779011408015
+    second: LinhKheArray-Art_31
+  - first:
+      213: -7055550602301090590
+    second: LinhKheArray-Art_32
+  - first:
+      213: -7437806434324422825
+    second: LinhKheArray-Art_33
+  - first:
+      213: -8720395662768596816
+    second: LinhKheArray-Art_34
+  - first:
+      213: -4327928024235250527
+    second: LinhKheArray-Art_35
+  - first:
+      213: 631293038294798325
+    second: LinhKheArray-Art_36
+  - first:
+      213: -2113189491810583469
+    second: LinhKheArray-Art_37
+  - first:
+      213: 5453805587719105401
+    second: LinhKheArray-Art_38
+  - first:
+      213: -8659848111943790624
+    second: LinhKheArray-Art_39
+  - first:
+      213: 3405273014194921801
+    second: LinhKheArray-Art_40
+  - first:
+      213: -4596628203149863560
+    second: LinhKheArray-Art_41
+  - first:
+      213: -8282191208002508560
+    second: LinhKheArray-Art_42
+  - first:
+      213: 4395618815416489377
+    second: LinhKheArray-Art_43
+  - first:
+      213: -7410448409997518020
+    second: LinhKheArray-Art_44
+  - first:
+      213: 4559513319888809731
+    second: LinhKheArray-Art_45
+  - first:
+      213: -476574351045170461
+    second: LinhKheArray-Art_46
+  - first:
+      213: -8556650304804921865
+    second: LinhKheArray-Art_47
+  - first:
+      213: 71430392043610403
+    second: LinhKheArray-Art_48
+  - first:
+      213: -4542521477812198982
+    second: LinhKheArray-Art_49
+  - first:
+      213: 6306917372145710169
+    second: LinhKheArray-Art_50
+  - first:
+      213: -2863587616920458894
+    second: LinhKheArray-Art_51
+  - first:
+      213: -6164133749932617951
+    second: LinhKheArray-Art_52
+  - first:
+      213: 3996100441827434797
+    second: LinhKheArray-Art_53
+  - first:
+      213: 9129732519003539613
+    second: LinhKheArray-Art_54
+  - first:
+      213: 7485842665149073692
+    second: LinhKheArray-Art_55
+  - first:
+      213: -8568674030981035872
+    second: LinhKheArray-Art_56
+  - first:
+      213: 7226450575210250290
+    second: LinhKheArray-Art_57
+  - first:
+      213: -8118430703754636988
+    second: LinhKheArray-Art_58
+  - first:
+      213: 4524228791216410353
+    second: LinhKheArray-Art_59
+  - first:
+      213: -7865437470932787876
+    second: LinhKheArray-Art_60
+  - first:
+      213: -3914831241386309011
+    second: LinhKheArray-Art_61
+  - first:
+      213: 8095481527443213779
+    second: LinhKheArray-Art_62
+  - first:
+      213: 5729621417820249546
+    second: LinhKheArray-Art_63
+  - first:
+      213: 793051584540466504
+    second: LinhKheArray-Art_64
+  - first:
+      213: -3998372071634523683
+    second: LinhKheArray-Art_65
+  - first:
+      213: -6670607122102959044
+    second: LinhKheArray-Art_66
+  - first:
+      213: 6842907928010710639
+    second: LinhKheArray-Art_67
+  - first:
+      213: 6976716322413544092
+    second: LinhKheArray-Art_68
+  - first:
+      213: 3848206973031168107
+    second: LinhKheArray-Art_69
+  - first:
+      213: 2854993728634332393
+    second: LinhKheArray-Art_70
+  - first:
+      213: 846338582871523777
+    second: LinhKheArray-Art_71
+  - first:
+      213: 3580258484234048080
+    second: LinhKheArray-Art_72
+  - first:
+      213: 5779033716806640997
+    second: LinhKheArray-Art_73
+  - first:
+      213: -6337125007443486505
+    second: LinhKheArray-Art_74
+  - first:
+      213: 4661705367326668813
+    second: LinhKheArray-Art_75
+  - first:
+      213: -7971854597695515613
+    second: LinhKheArray-Art_76
+  - first:
+      213: 6120153269954758725
+    second: LinhKheArray-Art_77
+  - first:
+      213: -6605429582591161877
+    second: LinhKheArray-Art_78
+  - first:
+      213: 6862766091818739913
+    second: LinhKheArray-Art_79
+  - first:
+      213: 4901683888207088415
+    second: LinhKheArray-Art_80
+  - first:
+      213: -7742806023579462715
+    second: LinhKheArray-Art_81
+  - first:
+      213: -7114664282215625780
+    second: LinhKheArray-Art_82
+  - first:
+      213: 2055140717596712486
+    second: LinhKheArray-Art_83
+  - first:
+      213: -8685929105599011667
+    second: LinhKheArray-Art_84
+  - first:
+      213: -3806762127330808142
+    second: LinhKheArray-Art_85
+  - first:
+      213: 8962721363363962977
+    second: LinhKheArray-Art_86
+  - first:
+      213: -6159268205134804787
+    second: LinhKheArray-Art_87
+  - first:
+      213: -1427326178961258300
+    second: LinhKheArray-Art_88
+  - first:
+      213: -3859814404514750420
+    second: LinhKheArray-Art_89
+  - first:
+      213: -2275858593482485701
+    second: LinhKheArray-Art_90
+  - first:
+      213: -8064082168556224465
+    second: LinhKheArray-Art_91
+  - first:
+      213: 363637887864591929
+    second: LinhKheArray-Art_92
+  - first:
+      213: 4161291210730425973
+    second: LinhKheArray-Art_93
+  - first:
+      213: 4264289273109772638
+    second: LinhKheArray-Art_94
+  - first:
+      213: 5520538713222188411
+    second: LinhKheArray-Art_95
+  - first:
+      213: -8023013862622922517
+    second: LinhKheArray-Art_96
+  - first:
+      213: 7170162512903982152
+    second: LinhKheArray-Art_97
+  - first:
+      213: -2394847915808369206
+    second: LinhKheArray-Art_98
+  - first:
+      213: 7383607749578137409
+    second: LinhKheArray-Art_99
+  - first:
+      213: 6620825552095221695
+    second: LinhKheArray-Art_100
+  - first:
+      213: 2026846730025289265
+    second: LinhKheArray-Art_101
+  - first:
+      213: -267952931236204170
+    second: LinhKheArray-Art_102
+  - first:
+      213: 1060307813207422303
+    second: LinhKheArray-Art_103
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 1
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LinhKheArray-Art_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 801
+        width: 201
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62062a950a9374ec0800000000000000
+      internalID: -3582831617688575962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_1
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 0
+        width: 1227
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29a2b5fe9fa6be290800000000000000
+      internalID: -7860071102949938542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_2
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 959
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f688471dab09d10800000000000000
+      internalID: 2130408032512274193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_3
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 802
+        width: 117
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c469bffa09528040800000000000000
+      internalID: 4648375669174658249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_4
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 611
+        width: 115
+        height: 358
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73b44716bd6c67080800000000000000
+      internalID: -9189939344067769545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_5
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 911
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d57d5529d408efc0800000000000000
+      internalID: -3465514582580300334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_6
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 899
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b382ee471d7fd7590800000000000000
+      internalID: -7674705710987466693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_7
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 815
+        width: 81
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcde5c9ea57c74080800000000000000
+      internalID: -9203168120225272373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_8
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 875
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc4cd6ff254b2b70800000000000000
+      internalID: 8875263562971106482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_9
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 875
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd42736542e3a560800000000000000
+      internalID: 7323946206683614680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_10
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 829
+        width: 25
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c74507a85e9815570800000000000000
+      internalID: 8453689594514265212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_11
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 855
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254dfe2de78cb6650800000000000000
+      internalID: 6227291356800210002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_12
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 834
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa9c84d5e68c12c0800000000000000
+      internalID: -4459541209332016399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_13
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 807
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ec4e4bc39e34470800000000000000
+      internalID: 8377796178781458053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_14
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 815
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105fac1fb2a7dcd60800000000000000
+      internalID: 7912114449518621953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_15
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 775
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d98c458da7be845b0800000000000000
+      internalID: -5383794441673455459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_16
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 811
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 794b71b0461b32f50800000000000000
+      internalID: 6855518101028975767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_17
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 809
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd479eae8e0a5670800000000000000
+      internalID: 8528144850356751830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_18
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 813
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee704d611fe74b10800000000000000
+      internalID: 1965802620496936682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_19
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 741
+        width: 77
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d453027cf772b370800000000000000
+      internalID: 8336857786344494288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_20
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 765
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84034d86dfde52310800000000000000
+      internalID: 1379770533500170312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_21
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 787
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a86da04f9fd6be0800000000000000
+      internalID: -1482253875785856418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_22
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 765
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f47650ae416df00800000000000000
+      internalID: 1141122550930558782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_23
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 789
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4de8d22afa1141da0800000000000000
+      internalID: -5975131359575961900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_24
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 787
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e213a78438357ef0800000000000000
+      internalID: -111120817535642909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_25
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 767
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b66d6425a4d6230800000000000000
+      internalID: 3633642191594089374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_26
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 762
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 245efeca75df34a70800000000000000
+      internalID: 8810163849072207170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_27
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 770
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 108f72acc72f00af0800000000000000
+      internalID: -432078946446084095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_28
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 729
+        width: 59
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb2f5c062d1b4560800000000000000
+      internalID: 7298959670337547202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_29
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 773
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ccb012cdf6bc4760800000000000000
+      internalID: 7443525485135445185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_30
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 679
+        width: 55
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2476a9a981932c7c0800000000000000
+      internalID: -4052613936844216510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_31
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 699
+        width: 15
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8029da8901df8040800000000000000
+      internalID: 4652166779011408015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_32
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 729
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4dc0feb16a51e90800000000000000
+      internalID: -7055550602301090590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_33
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 709
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75f5af5847a97c890800000000000000
+      internalID: -7437806434324422825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_34
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 715
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b812dbe85eeaf680800000000000000
+      internalID: -8720395662768596816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_35
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 667
+        width: 51
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aceffd646c10f3c0800000000000000
+      internalID: -4327928024235250527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_36
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 751
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff0db07cadc2c800800000000000000
+      internalID: 631293038294798325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_37
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 715
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35cba857a517ca2e0800000000000000
+      internalID: -2113189491810583469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_38
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 717
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ba90a594fcfab40800000000000000
+      internalID: 5453805587719105401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_39
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 677
+        width: 53
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0efc0c6260a02d780800000000000000
+      internalID: -8659848111943790624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_40
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 687
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 941ef46b3c5f14f20800000000000000
+      internalID: 3405273014194921801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_41
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 705
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 875d5b2d00f7530c0800000000000000
+      internalID: -4596628203149863560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_42
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 687
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f8a52d2afebf0d80800000000000000
+      internalID: -8282191208002508560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_43
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 627
+        width: 81
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a55cec0600600d30800000000000000
+      internalID: 4395618815416489377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_44
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 547
+        width: 93
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b5dbfee6cc82990800000000000000
+      internalID: -7410448409997518020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_45
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 676
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f62a40535a64f30800000000000000
+      internalID: 4559513319888809731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_46
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 669
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eae3e8172ed269f0800000000000000
+      internalID: -476574351045170461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_47
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 554
+        width: 87
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd5dd202eba04980800000000000000
+      internalID: -8556650304804921865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_48
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 657
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3212de72095cdf000800000000000000
+      internalID: 71430392043610403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_49
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 663
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab1eb6288c8b5f0c0800000000000000
+      internalID: -4542521477812198982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_50
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 657
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9543c7a3feba68750800000000000000
+      internalID: 6306917372145710169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_51
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 655
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279af3efb3e7248d0800000000000000
+      internalID: -2863587616920458894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_52
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 101
+        width: 187
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f054f6309947aa0800000000000000
+      internalID: -6164133749932617951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_53
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 414
+        width: 99
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d21e7e9fd20057730800000000000000
+      internalID: 3996100441827434797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_54
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 537
+        width: 27
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d98c989ca5353be70800000000000000
+      internalID: 9129732519003539613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_55
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 545
+        width: 57
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c198ca40e3e03e760800000000000000
+      internalID: 7485842665149073692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_56
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 401
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a8c24b1e54f51980800000000000000
+      internalID: -8568674030981035872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_57
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 565
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2300352c282894460800000000000000
+      internalID: 7226450575210250290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_58
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 482
+        width: 37
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4419419c94a855f80800000000000000
+      internalID: -8118430703754636988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_59
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 547
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe8c0f7d1a49ce30800000000000000
+      internalID: 4524228791216410353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_60
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 371
+        width: 149
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5d11060b4a58d290800000000000000
+      internalID: -7865437470932787876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_61
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 361
+        width: 45
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a41954ab9bba9c0800000000000000
+      internalID: -3914831241386309011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_62
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 471
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd4df8be8de85070800000000000000
+      internalID: 8095481527443213779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_63
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 439
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acd55aa9254b38f40800000000000000
+      internalID: 5729621417820249546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_64
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 567
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84d5811e63c710b00800000000000000
+      internalID: 793051584540466504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_65
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 341
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd9a16ef8cde288c0800000000000000
+      internalID: -3998372071634523683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_66
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 325
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34ccd23a2e3d63a0800000000000000
+      internalID: -6670607122102959044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_67
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 341
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e58c75184e6fe50800000000000000
+      internalID: 6842907928010710639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_68
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 71
+        width: 141
+        height: 283
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c920120f78642d060800000000000000
+      internalID: 6976716322413544092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_69
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 289
+        width: 47
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6834b17ad3976530800000000000000
+      internalID: 3848206973031168107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_70
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 319
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e4a7377ba9fe9720800000000000000
+      internalID: 2854993728634332393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_71
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 305
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c1c3cff47ccebb00800000000000000
+      internalID: 846338582871523777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_72
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 303
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05259d45f12afa130800000000000000
+      internalID: 3580258484234048080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_73
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 279
+        width: 27
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 565e34bfb80433050800000000000000
+      internalID: 5779033716806640997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_74
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 305
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d8161a91620e08a0800000000000000
+      internalID: -6337125007443486505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_75
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 295
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d08b9033554b1b040800000000000000
+      internalID: 4661705367326668813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_76
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 255
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3245b47ea784e5190800000000000000
+      internalID: -7971854597695515613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_77
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 263
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 548499a19f62fe450800000000000000
+      internalID: 6120153269954758725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_78
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 271
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be90cccaaccc454a0800000000000000
+      internalID: -6605429582591161877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_79
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 261
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c8a37766617d3f50800000000000000
+      internalID: 6862766091818739913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_80
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 239
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1bc6dda687460440800000000000000
+      internalID: 4901683888207088415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_81
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 221
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c39ac7d1f60c8490800000000000000
+      internalID: -7742806023579462715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_82
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 215
+        width: 37
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccbc06ac782a34d90800000000000000
+      internalID: -7114664282215625780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_83
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 239
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e1bc31893558c10800000000000000
+      internalID: 2055140717596712486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_84
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 0
+        width: 257
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da46b8c9f71657780800000000000000
+      internalID: -8685929105599011667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_85
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 121
+        width: 87
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2be6908a30aab2bc0800000000000000
+      internalID: -3806762127330808142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_86
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 197
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1602d1ce79bf16c70800000000000000
+      internalID: 8962721363363962977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_87
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 191
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc8059c5332e58aa0800000000000000
+      internalID: -6159268205134804787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_88
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 179
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c8066c076e113ce0800000000000000
+      internalID: -1427326178961258300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_89
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 159
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2066ffcf3f2f6ac0800000000000000
+      internalID: -3859814404514750420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_90
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 103
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b30d470daa68a60e0800000000000000
+      internalID: -2275858593482485701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_91
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 115
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2005a73eff961090800000000000000
+      internalID: -8064082168556224465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_92
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 19
+        width: 91
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936da0d7bb6eb0500800000000000000
+      internalID: 363637887864591929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_93
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 23
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57eca860f40efb930800000000000000
+      internalID: 4161291210730425973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_94
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 23
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e59773f208ccd2b30800000000000000
+      internalID: 4264289273109772638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_95
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 279
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d866ae5b4ec9c40800000000000000
+      internalID: 5520538713222188411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_96
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 21
+        width: 14
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be87352566788a090800000000000000
+      internalID: -8023013862622922517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_97
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 23
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84cc67bf0d8818360800000000000000
+      internalID: 7170162512903982152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_98
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 0
+        width: 72
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac5582f428ac3ced0800000000000000
+      internalID: -2394847915808369206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_99
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 0
+        width: 122
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f1d62d028d77660800000000000000
+      internalID: 7383607749578137409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_100
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 7
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb71770d2c5e1eb50800000000000000
+      internalID: 6620825552095221695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_101
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 5
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 136c15dbc5ec02c10800000000000000
+      internalID: 2026846730025289265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_102
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 6
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 671342d8a3a084cf0800000000000000
+      internalID: -267952931236204170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LinhKheArray-Art_103
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 0
+        width: 54
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f55bcce9658f6be00800000000000000
+      internalID: 1060307813207422303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LinhKheArray-Art_0: -3582831617688575962
+      LinhKheArray-Art_1: -7860071102949938542
+      LinhKheArray-Art_10: 8453689594514265212
+      LinhKheArray-Art_100: 6620825552095221695
+      LinhKheArray-Art_101: 2026846730025289265
+      LinhKheArray-Art_102: -267952931236204170
+      LinhKheArray-Art_103: 1060307813207422303
+      LinhKheArray-Art_11: 6227291356800210002
+      LinhKheArray-Art_12: -4459541209332016399
+      LinhKheArray-Art_13: 8377796178781458053
+      LinhKheArray-Art_14: 7912114449518621953
+      LinhKheArray-Art_15: -5383794441673455459
+      LinhKheArray-Art_16: 6855518101028975767
+      LinhKheArray-Art_17: 8528144850356751830
+      LinhKheArray-Art_18: 1965802620496936682
+      LinhKheArray-Art_19: 8336857786344494288
+      LinhKheArray-Art_2: 2130408032512274193
+      LinhKheArray-Art_20: 1379770533500170312
+      LinhKheArray-Art_21: -1482253875785856418
+      LinhKheArray-Art_22: 1141122550930558782
+      LinhKheArray-Art_23: -5975131359575961900
+      LinhKheArray-Art_24: -111120817535642909
+      LinhKheArray-Art_25: 3633642191594089374
+      LinhKheArray-Art_26: 8810163849072207170
+      LinhKheArray-Art_27: -432078946446084095
+      LinhKheArray-Art_28: 7298959670337547202
+      LinhKheArray-Art_29: 7443525485135445185
+      LinhKheArray-Art_3: 4648375669174658249
+      LinhKheArray-Art_30: -4052613936844216510
+      LinhKheArray-Art_31: 4652166779011408015
+      LinhKheArray-Art_32: -7055550602301090590
+      LinhKheArray-Art_33: -7437806434324422825
+      LinhKheArray-Art_34: -8720395662768596816
+      LinhKheArray-Art_35: -4327928024235250527
+      LinhKheArray-Art_36: 631293038294798325
+      LinhKheArray-Art_37: -2113189491810583469
+      LinhKheArray-Art_38: 5453805587719105401
+      LinhKheArray-Art_39: -8659848111943790624
+      LinhKheArray-Art_4: -9189939344067769545
+      LinhKheArray-Art_40: 3405273014194921801
+      LinhKheArray-Art_41: -4596628203149863560
+      LinhKheArray-Art_42: -8282191208002508560
+      LinhKheArray-Art_43: 4395618815416489377
+      LinhKheArray-Art_44: -7410448409997518020
+      LinhKheArray-Art_45: 4559513319888809731
+      LinhKheArray-Art_46: -476574351045170461
+      LinhKheArray-Art_47: -8556650304804921865
+      LinhKheArray-Art_48: 71430392043610403
+      LinhKheArray-Art_49: -4542521477812198982
+      LinhKheArray-Art_5: -3465514582580300334
+      LinhKheArray-Art_50: 6306917372145710169
+      LinhKheArray-Art_51: -2863587616920458894
+      LinhKheArray-Art_52: -6164133749932617951
+      LinhKheArray-Art_53: 3996100441827434797
+      LinhKheArray-Art_54: 9129732519003539613
+      LinhKheArray-Art_55: 7485842665149073692
+      LinhKheArray-Art_56: -8568674030981035872
+      LinhKheArray-Art_57: 7226450575210250290
+      LinhKheArray-Art_58: -8118430703754636988
+      LinhKheArray-Art_59: 4524228791216410353
+      LinhKheArray-Art_6: -7674705710987466693
+      LinhKheArray-Art_60: -7865437470932787876
+      LinhKheArray-Art_61: -3914831241386309011
+      LinhKheArray-Art_62: 8095481527443213779
+      LinhKheArray-Art_63: 5729621417820249546
+      LinhKheArray-Art_64: 793051584540466504
+      LinhKheArray-Art_65: -3998372071634523683
+      LinhKheArray-Art_66: -6670607122102959044
+      LinhKheArray-Art_67: 6842907928010710639
+      LinhKheArray-Art_68: 6976716322413544092
+      LinhKheArray-Art_69: 3848206973031168107
+      LinhKheArray-Art_7: -9203168120225272373
+      LinhKheArray-Art_70: 2854993728634332393
+      LinhKheArray-Art_71: 846338582871523777
+      LinhKheArray-Art_72: 3580258484234048080
+      LinhKheArray-Art_73: 5779033716806640997
+      LinhKheArray-Art_74: -6337125007443486505
+      LinhKheArray-Art_75: 4661705367326668813
+      LinhKheArray-Art_76: -7971854597695515613
+      LinhKheArray-Art_77: 6120153269954758725
+      LinhKheArray-Art_78: -6605429582591161877
+      LinhKheArray-Art_79: 6862766091818739913
+      LinhKheArray-Art_8: 8875263562971106482
+      LinhKheArray-Art_80: 4901683888207088415
+      LinhKheArray-Art_81: -7742806023579462715
+      LinhKheArray-Art_82: -7114664282215625780
+      LinhKheArray-Art_83: 2055140717596712486
+      LinhKheArray-Art_84: -8685929105599011667
+      LinhKheArray-Art_85: -3806762127330808142
+      LinhKheArray-Art_86: 8962721363363962977
+      LinhKheArray-Art_87: -6159268205134804787
+      LinhKheArray-Art_88: -1427326178961258300
+      LinhKheArray-Art_89: -3859814404514750420
+      LinhKheArray-Art_9: 7323946206683614680
+      LinhKheArray-Art_90: -2275858593482485701
+      LinhKheArray-Art_91: -8064082168556224465
+      LinhKheArray-Art_92: 363637887864591929
+      LinhKheArray-Art_93: 4161291210730425973
+      LinhKheArray-Art_94: 4264289273109772638
+      LinhKheArray-Art_95: 5520538713222188411
+      LinhKheArray-Art_96: -8023013862622922517
+      LinhKheArray-Art_97: 7170162512903982152
+      LinhKheArray-Art_98: -2394847915808369206
+      LinhKheArray-Art_99: 7383607749578137409
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

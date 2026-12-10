@@ -1,0 +1,1250 @@
+fileFormatVersion: 2
+guid: 38591daa492a80242838f983493eb9dc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5229587460202044355
+    second: TinhVanKinh_0
+  - first:
+      213: 9042520534634103126
+    second: TinhVanKinh_1
+  - first:
+      213: -8404560387892876856
+    second: TinhVanKinh_2
+  - first:
+      213: -3049007056049593545
+    second: TinhVanKinh_3
+  - first:
+      213: -707105721363363589
+    second: TinhVanKinh_4
+  - first:
+      213: 6523773415682257624
+    second: TinhVanKinh_5
+  - first:
+      213: 5446834970592832392
+    second: TinhVanKinh_6
+  - first:
+      213: 6781741947116271786
+    second: TinhVanKinh_7
+  - first:
+      213: -8259835109056074350
+    second: TinhVanKinh_8
+  - first:
+      213: -984617329908934407
+    second: TinhVanKinh_9
+  - first:
+      213: 1750958521380544432
+    second: TinhVanKinh_10
+  - first:
+      213: 9107081674152578547
+    second: TinhVanKinh_11
+  - first:
+      213: -7065738053051865063
+    second: TinhVanKinh_12
+  - first:
+      213: -812713356858941367
+    second: TinhVanKinh_13
+  - first:
+      213: -2189913862478269882
+    second: TinhVanKinh_14
+  - first:
+      213: -2003774175111823056
+    second: TinhVanKinh_15
+  - first:
+      213: -2311010935498483653
+    second: TinhVanKinh_16
+  - first:
+      213: 7589474407420347300
+    second: TinhVanKinh_17
+  - first:
+      213: -8472576349458586389
+    second: TinhVanKinh_18
+  - first:
+      213: -7931358053013380439
+    second: TinhVanKinh_19
+  - first:
+      213: -7367158192360892976
+    second: TinhVanKinh_20
+  - first:
+      213: 8816712313646095470
+    second: TinhVanKinh_21
+  - first:
+      213: 8671053572838062433
+    second: TinhVanKinh_22
+  - first:
+      213: 5282662216696597346
+    second: TinhVanKinh_23
+  - first:
+      213: 1503204956862118359
+    second: TinhVanKinh_24
+  - first:
+      213: 5579084185128903304
+    second: TinhVanKinh_25
+  - first:
+      213: 5581292246679630752
+    second: TinhVanKinh_26
+  - first:
+      213: 5989648311441143578
+    second: TinhVanKinh_27
+  - first:
+      213: 2464583382542538915
+    second: TinhVanKinh_28
+  - first:
+      213: -6793694213912411171
+    second: TinhVanKinh_29
+  - first:
+      213: 2840471407338191451
+    second: TinhVanKinh_30
+  - first:
+      213: -5303994301941911716
+    second: TinhVanKinh_31
+  - first:
+      213: -4993647267893329569
+    second: TinhVanKinh_32
+  - first:
+      213: 3160822258734907529
+    second: TinhVanKinh_33
+  - first:
+      213: -2449928941859596261
+    second: TinhVanKinh_34
+  - first:
+      213: 6518640178087270531
+    second: TinhVanKinh_35
+  - first:
+      213: -8521155458866567827
+    second: TinhVanKinh_36
+  - first:
+      213: -2025311497883877027
+    second: TinhVanKinh_37
+  - first:
+      213: -1208604714837771233
+    second: TinhVanKinh_38
+  - first:
+      213: 2001233050190605733
+    second: TinhVanKinh_39
+  - first:
+      213: -7800991846599218511
+    second: TinhVanKinh_40
+  - first:
+      213: 4601463619511792203
+    second: TinhVanKinh_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TinhVanKinh_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1254
+        height: 1247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d34e1d899e5cc67b0800000000000000
+      internalID: -5229587460202044355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_1
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 1227
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6518a05548c7d7d70800000000000000
+      internalID: 9042520534634103126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_2
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 1225
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c963524bd00d5b80800000000000000
+      internalID: -8404560387892876856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_3
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 1217
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7332182ac30cfa5d0800000000000000
+      internalID: -3049007056049593545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_4
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 1225
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf88d73c71bdf26f0800000000000000
+      internalID: -707105721363363589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_5
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 1221
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d2b0ec6b59198a50800000000000000
+      internalID: 6523773415682257624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_6
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 1202
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88b6c541c8b079b40800000000000000
+      internalID: 5446834970592832392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_7
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 1175
+        width: 88
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa83b34ae569d1e50800000000000000
+      internalID: 6781741947116271786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_8
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 1177
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29da9651bbb2f5d80800000000000000
+      internalID: -8259835109056074350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_9
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 1167
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f8951351cfe552f0800000000000000
+      internalID: -984617329908934407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_10
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 1162
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bf945b8f77ac4810800000000000000
+      internalID: 1750958521380544432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_11
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 1161
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd8550088ad26e70800000000000000
+      internalID: 9107081674152578547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_12
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 1136
+        width: 13
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91822e73da471fd90800000000000000
+      internalID: -7065738053051865063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_13
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 1156
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94025340289a8b4f0800000000000000
+      internalID: -812713356858941367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_14
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 1142
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642774ad1fcdb91e0800000000000000
+      internalID: -2189913862478269882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_15
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 1148
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 031cb52110a2134e0800000000000000
+      internalID: -2003774175111823056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_16
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 1108
+        width: 37
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38d1956cc3adefd0800000000000000
+      internalID: -2311010935498483653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_17
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 1140
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a3453643ca335960800000000000000
+      internalID: 7589474407420347300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_18
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 1140
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be4252623bc5b6a80800000000000000
+      internalID: -8472576349458586389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_19
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 79
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a224b77fd72ee190800000000000000
+      internalID: -7931358053013380439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_20
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 91
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d5583c28a892c990800000000000000
+      internalID: -7367158192360892976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_21
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 84
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c10b5e2214b5a70800000000000000
+      internalID: 8816712313646095470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_22
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 63
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 169f4658845c55870800000000000000
+      internalID: 8671053572838062433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_23
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 73
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b049e1c49cf4940800000000000000
+      internalID: 5282662216696597346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_24
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 61
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d97f56a1f47cd410800000000000000
+      internalID: 1503204956862118359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_25
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 61
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 882ab92d183ec6d40800000000000000
+      internalID: 5579084185128903304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_26
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 71
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a33bf63abbb47d40800000000000000
+      internalID: 5581292246679630752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_27
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 41
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a17b7fc97618f1350800000000000000
+      internalID: 5989648311441143578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_28
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 47
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a857cb4785f33220800000000000000
+      internalID: 2464583382542538915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_29
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 57
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd3cf136b13f7b1a0800000000000000
+      internalID: -6793694213912411171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_30
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 55
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5afb0d02b16b6720800000000000000
+      internalID: 2840471407338191451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_31
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 35
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5f6e0eb84d6466b0800000000000000
+      internalID: -5303994301941911716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_32
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 33
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f514e9f644003bab0800000000000000
+      internalID: -4993647267893329569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_33
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 25
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 980ca0af81f7ddb20800000000000000
+      internalID: 3160822258734907529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_34
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 31
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18928f8b9a100ed0800000000000000
+      internalID: -2449928941859596261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_35
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 30
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3881b7964bcd67a50800000000000000
+      internalID: 6518640178087270531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_36
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 25
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d65a066d146ceb980800000000000000
+      internalID: -8521155458866567827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_37
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 0
+        width: 45
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d510e195ce5a4e3e0800000000000000
+      internalID: -2025311497883877027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_38
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 17
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c7b325a6c2a3fe0800000000000000
+      internalID: -1208604714837771233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_39
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 13
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ade16d2bdec5cb10800000000000000
+      internalID: 2001233050190605733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_40
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 15
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba2cb73f3f4db390800000000000000
+      internalID: -7800991846599218511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TinhVanKinh_41
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 12
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4232e748ceabdf30800000000000000
+      internalID: 4601463619511792203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TinhVanKinh_0: -5229587460202044355
+      TinhVanKinh_1: 9042520534634103126
+      TinhVanKinh_10: 1750958521380544432
+      TinhVanKinh_11: 9107081674152578547
+      TinhVanKinh_12: -7065738053051865063
+      TinhVanKinh_13: -812713356858941367
+      TinhVanKinh_14: -2189913862478269882
+      TinhVanKinh_15: -2003774175111823056
+      TinhVanKinh_16: -2311010935498483653
+      TinhVanKinh_17: 7589474407420347300
+      TinhVanKinh_18: -8472576349458586389
+      TinhVanKinh_19: -7931358053013380439
+      TinhVanKinh_2: -8404560387892876856
+      TinhVanKinh_20: -7367158192360892976
+      TinhVanKinh_21: 8816712313646095470
+      TinhVanKinh_22: 8671053572838062433
+      TinhVanKinh_23: 5282662216696597346
+      TinhVanKinh_24: 1503204956862118359
+      TinhVanKinh_25: 5579084185128903304
+      TinhVanKinh_26: 5581292246679630752
+      TinhVanKinh_27: 5989648311441143578
+      TinhVanKinh_28: 2464583382542538915
+      TinhVanKinh_29: -6793694213912411171
+      TinhVanKinh_3: -3049007056049593545
+      TinhVanKinh_30: 2840471407338191451
+      TinhVanKinh_31: -5303994301941911716
+      TinhVanKinh_32: -4993647267893329569
+      TinhVanKinh_33: 3160822258734907529
+      TinhVanKinh_34: -2449928941859596261
+      TinhVanKinh_35: 6518640178087270531
+      TinhVanKinh_36: -8521155458866567827
+      TinhVanKinh_37: -2025311497883877027
+      TinhVanKinh_38: -1208604714837771233
+      TinhVanKinh_39: 2001233050190605733
+      TinhVanKinh_4: -707105721363363589
+      TinhVanKinh_40: -7800991846599218511
+      TinhVanKinh_41: 4601463619511792203
+      TinhVanKinh_5: 6523773415682257624
+      TinhVanKinh_6: 5446834970592832392
+      TinhVanKinh_7: 6781741947116271786
+      TinhVanKinh_8: -8259835109056074350
+      TinhVanKinh_9: -984617329908934407
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

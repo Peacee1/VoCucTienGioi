@@ -1,0 +1,13 @@
+{
+  "tool": "built-in image generation",
+  "prompt": "Perfectly round concentric annulus, smooth inner/outer circular edges, uniform thickness, all element motifs inside band, no protrusions/spikes, transparent hole and exterior, front-facing manhua 2D. Seven elemental themes.",
+  "files": {
+    "Kim": "exec-06399c8a-2aa9-4a86-9aa4-5abfcd100118.png",
+    "Moc": "exec-22597068-da23-430c-8594-84a369318256.png",
+    "Thuy": "exec-ce1b6bee-4aa4-41fc-b5dd-60c0c7ae796f.png",
+    "Hoa": "exec-7b519d60-78b6-4d0f-b8f8-e669cd766c40.png",
+    "Nhat": "exec-d899fc32-ccba-4c90-95d7-708037525dd5.png",
+    "Nguyet": "exec-1e143b32-c820-4210-aa26-26e7ae99b4e3.png",
+    "ThoiGian": "exec-e3c8c7ea-61ee-4d7c-ae42-07a7e3512980.png"
+  }
+}

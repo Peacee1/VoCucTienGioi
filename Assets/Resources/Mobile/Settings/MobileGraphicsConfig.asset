@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e688c2aadc174167bd8224d77d4c37af, type: 3}
+  m_Name: MobileGraphicsConfig
+  m_EditorClassIdentifier: 
+  low:
+    qualityLevel: Mobile Low
+    pipeline: {fileID: 11400000, guid: 6891f801f5494c1486386d7dcd1006e2, type: 2}
+    targetFrameRate: 30
+    spiritStreams: 4
+    ambientDetail: 0
+    expeditionSkills: 4
+    damageLabels: 8
+    coinPickups: 3
+    impactSparks: 4
+    pickupCoins: 2
+  medium:
+    qualityLevel: Mobile Medium
+    pipeline: {fileID: 11400000, guid: bbf98e6b53f943c3b0f536640dec73a7, type: 2}
+    targetFrameRate: 60
+    spiritStreams: 6
+    ambientDetail: 1
+    expeditionSkills: 6
+    damageLabels: 12
+    coinPickups: 5
+    impactSparks: 8
+    pickupCoins: 4
+  high:
+    qualityLevel: Mobile High
+    pipeline: {fileID: 11400000, guid: cc9bf70f510c4970b2a5d4ba69f80ec4, type: 2}
+    targetFrameRate: 60
+    spiritStreams: 8
+    ambientDetail: 2
+    expeditionSkills: 9
+    damageLabels: 16
+    coinPickups: 8
+    impactSparks: 12
+    pickupCoins: 6

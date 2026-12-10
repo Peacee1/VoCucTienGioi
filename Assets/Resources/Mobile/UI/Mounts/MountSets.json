@@ -1,0 +1,219 @@
+{
+  "sets": [
+    {
+      "id": 0,
+      "name": "Tứ Đại Thần Thú",
+      "members": [
+        {
+          "image": "ThanhLong",
+          "name": "Thanh Long",
+          "description": "Mỗi sao tăng 5% ATK gốc.",
+          "baseStat": "ATK",
+          "uvX": 0.06060606060606061,
+          "uvY": 0.06618819776714513,
+          "uvWidth": 0.8947368421052632,
+          "uvHeight": 0.8668261562998405
+        },
+        {
+          "image": "BachHo",
+          "name": "Bạch Hổ",
+          "description": "Mỗi sao tăng 5% HP gốc.",
+          "baseStat": "HP",
+          "uvX": 0.06778309409888357,
+          "uvY": 0.10207336523125998,
+          "uvWidth": 0.8843700159489634,
+          "uvHeight": 0.7711323763955343
+        },
+        {
+          "image": "ChuTuoc",
+          "previewFootOffset": { "x": -0.34, "y": 0.25 },
+          "name": "Chu Tước",
+          "description": "Mỗi sao tăng 5% ATK gốc.",
+          "baseStat": "ATK",
+          "uvX": 0.08771929824561403,
+          "uvY": 0.021531100478468845,
+          "uvWidth": 0.7990430622009569,
+          "uvHeight": 0.9282296650717703
+        },
+        {
+          "image": "HuyenVu",
+          "name": "Huyền Vũ",
+          "description": "Mỗi sao tăng 5% HP gốc.",
+          "baseStat": "HP",
+          "uvX": 0.08133971291866028,
+          "uvY": 0.10526315789473684,
+          "uvWidth": 0.8309409888357256,
+          "uvHeight": 0.7727272727272727
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Linh Thú Dị Giới",
+      "members": [
+        {
+          "image": "NgocKyLan",
+          "name": "Ngọc Kỳ Lân",
+          "description": "+3% ATK gốc và +3% HP gốc mỗi sao",
+          "uvX": 0.09808612440191387,
+          "uvY": 0.10127591706539074,
+          "uvWidth": 0.8405103668261563,
+          "uvHeight": 0.8086124401913876
+        },
+        {
+          "image": "CuuViHo",
+          "name": "Cửu Vĩ Hồ",
+          "description": "+3% HP gốc và +2% kháng sát thương mỗi sao",
+          "uvX": 0.08213716108452951,
+          "uvY": 0.16427432216905902,
+          "uvWidth": 0.8500797448165869,
+          "uvHeight": 0.6690590111642744
+        },
+        {
+          "image": "LoiUng",
+          "name": "Lôi Ưng",
+          "description": "+2% ATK gốc và +2% tốc độ đánh mỗi sao",
+          "uvX": 0.03588516746411483,
+          "uvY": 0.10765550239234445,
+          "uvWidth": 0.9282296650717703,
+          "uvHeight": 0.79585326953748
+        },
+        {
+          "image": "HuyetGiao-v4",
+          "name": "Huyết Giao",
+          "description": "+3% ATK gốc và +3% sát thương đại chiêu mỗi sao",
+          "uvX": 0.03588516746411483,
+          "uvY": 0.11642743221690588,
+          "uvWidth": 0.9370015948963317,
+          "uvHeight": 0.7615629984051037
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Tứ Linh Hư Không",
+      "members": [
+        {
+          "image": "HuKhongKinh",
+          "name": "Hư Không Kình",
+          "description": "+4% HP gốc và +2% lá chắn đầu trận mỗi sao",
+          "uvX": 0.06060606060606061,
+          "uvY": 0.1802232854864434,
+          "uvWidth": 0.905103668261563,
+          "uvHeight": 0.671451355661882
+        },
+        {
+          "image": "HuyenGiapHat",
+          "name": "Huyền Giáp Hạt",
+          "description": "+2% ATK gốc và giảm 2% sát thương nhận từ đại chiêu mỗi sao",
+          "uvX": 0.08771929824561403,
+          "uvY": 0.09250398724082931,
+          "uvWidth": 0.8229665071770335,
+          "uvHeight": 0.8213716108452951
+        },
+        {
+          "image": "BachNguyetLoc",
+          "name": "Bạch Nguyệt Lộc",
+          "description": "+3% HP gốc và hồi 1% HP tối đa mỗi 10 giây trong Đại Chiến mỗi sao",
+          "uvX": 0.12599681020733652,
+          "uvY": 0.0797448165869219,
+          "uvWidth": 0.7009569377990431,
+          "uvHeight": 0.8548644338118022
+        },
+        {
+          "image": "LuuSaSu",
+          "name": "Lưu Sa Sư",
+          "description": "+3% ATK gốc và +2% sát thương đánh thường mỗi sao",
+          "uvX": 0.058213716108452954,
+          "uvY": 0.18979266347687396,
+          "uvWidth": 0.868421052631579,
+          "uvHeight": 0.6746411483253588
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Tứ Linh Cổ Mộc",
+      "members": [
+        {
+          "image": "ThanhNhamTuong",
+          "name": "Thanh Nham Tượng",
+          "description": "Mỗi sao tăng 4% HP gốc. Khi dưới 30% HP, nhận lá chắn bằng 2% HP tối đa mỗi sao, một lần mỗi trận.",
+          "uvX": 0.045454545454545456,
+          "uvY": 0.17065390749601272,
+          "uvWidth": 0.9066985645933014,
+          "uvHeight": 0.6602870813397129
+        },
+        {
+          "image": "HuyenQuangDiep",
+          "name": "Huyễn Quang Điệp",
+          "description": "Mỗi sao tăng 2% tốc độ đánh và 2% sát thương lan của đại chiêu.",
+          "uvX": 0.08851674641148326,
+          "uvY": 0.16666666666666663,
+          "uvWidth": 0.8452950558213717,
+          "uvHeight": 0.6658692185007975
+        },
+        {
+          "image": "XichNhaTru",
+          "name": "Xích Nha Trư",
+          "description": "Mỗi sao tăng 3% ATK gốc và 2% sát thương đánh thường lên mục tiêu còn trên 50% HP.",
+          "uvX": 0.05342902711323764,
+          "uvY": 0.18979266347687396,
+          "uvWidth": 0.8931419457735247,
+          "uvHeight": 0.6188197767145136
+        },
+        {
+          "image": "LamDamThiem",
+          "name": "Lam Đàm Thiềm",
+          "description": "Mỗi sao tăng 3% HP gốc và hồi 1% HP tối đa sau khi tung đại chiêu trong Đại Chiến.",
+          "uvX": 0.06299840510366826,
+          "uvY": 0.11004784688995217,
+          "uvWidth": 0.854066985645933,
+          "uvHeight": 0.7759170653907496
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Tứ Linh Tinh Hải",
+      "members": [
+        {
+          "image": "NguyetGiacLoc",
+          "name": "Nguyệt Giác Lộc",
+          "description": "Mỗi sao tăng 3% HP gốc và 2% hiệu quả hồi máu.",
+          "uvX": 0.14433811802232854,
+          "uvY": 0.06618819776714513,
+          "uvWidth": 0.7583732057416268,
+          "uvHeight": 0.8724082934609251
+        },
+        {
+          "image": "TinhViHo",
+          "name": "Tinh Vĩ Hồ",
+          "description": "Mỗi sao tăng 3% ATK gốc và 1% tốc độ đánh.",
+          "uvX": 0.08133971291866028,
+          "uvY": 0.17065390749601272,
+          "uvWidth": 0.8755980861244019,
+          "uvHeight": 0.6794258373205742
+        },
+        {
+          "image": "ThienHaDieu",
+          "name": "Thiên Hà Diêu",
+          "description": "Mỗi sao tăng 2% HP gốc và 2% sát thương lan của đại chiêu.",
+          "uvX": 0.05422647527910686,
+          "uvY": 0.1722488038277512,
+          "uvWidth": 0.8995215311004785,
+          "uvHeight": 0.6172248803827751
+        },
+        {
+          "image": "ThucNhatLang",
+          "name": "Thực Nhật Lang",
+          "description": "Mỗi sao tăng 3% ATK gốc và 2% sát thương đánh thường lên mục tiêu còn dưới 30% máu.",
+          "uvX": 0.043859649122807015,
+          "uvY": 0.11244019138755978,
+          "uvWidth": 0.9011164274322169,
+          "uvHeight": 0.7807017543859649
+        }
+      ]
+    }
+  ]
+}

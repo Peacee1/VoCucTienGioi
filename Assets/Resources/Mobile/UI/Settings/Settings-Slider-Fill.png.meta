@@ -1,0 +1,1263 @@
+fileFormatVersion: 2
+guid: 07ddfed35b7aaba46b06339a1a94acf5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5931665082333548162
+    second: Settings-Slider-Fill_0
+  - first:
+      213: 8758428941284917297
+    second: Settings-Slider-Fill_1
+  - first:
+      213: -514187258910724650
+    second: Settings-Slider-Fill_2
+  - first:
+      213: -8461249454446148749
+    second: Settings-Slider-Fill_3
+  - first:
+      213: -737497550834168785
+    second: Settings-Slider-Fill_4
+  - first:
+      213: -1139169989528304052
+    second: Settings-Slider-Fill_5
+  - first:
+      213: -8334898561740317758
+    second: Settings-Slider-Fill_6
+  - first:
+      213: -9127015571785908038
+    second: Settings-Slider-Fill_7
+  - first:
+      213: -1674882689301092160
+    second: Settings-Slider-Fill_8
+  - first:
+      213: -7888210163654341286
+    second: Settings-Slider-Fill_9
+  - first:
+      213: 2295067898359880900
+    second: Settings-Slider-Fill_10
+  - first:
+      213: -3813698533380604041
+    second: Settings-Slider-Fill_11
+  - first:
+      213: 8485603616388673601
+    second: Settings-Slider-Fill_12
+  - first:
+      213: 6343900916754051644
+    second: Settings-Slider-Fill_13
+  - first:
+      213: 2478827739700847658
+    second: Settings-Slider-Fill_14
+  - first:
+      213: -5598473996418662284
+    second: Settings-Slider-Fill_15
+  - first:
+      213: -8404273915587440540
+    second: Settings-Slider-Fill_16
+  - first:
+      213: 5738508736908875764
+    second: Settings-Slider-Fill_17
+  - first:
+      213: -4434826321529621737
+    second: Settings-Slider-Fill_18
+  - first:
+      213: -3135309082519151134
+    second: Settings-Slider-Fill_19
+  - first:
+      213: -924236172657660256
+    second: Settings-Slider-Fill_20
+  - first:
+      213: 7419077367218926989
+    second: Settings-Slider-Fill_21
+  - first:
+      213: -3281758552792246490
+    second: Settings-Slider-Fill_22
+  - first:
+      213: 5718745553419100771
+    second: Settings-Slider-Fill_23
+  - first:
+      213: -5596404948986990925
+    second: Settings-Slider-Fill_24
+  - first:
+      213: -463668522310734442
+    second: Settings-Slider-Fill_25
+  - first:
+      213: -8424053743769001874
+    second: Settings-Slider-Fill_26
+  - first:
+      213: 8405980816006458037
+    second: Settings-Slider-Fill_27
+  - first:
+      213: 7492073452938431494
+    second: Settings-Slider-Fill_28
+  - first:
+      213: -272973643276310541
+    second: Settings-Slider-Fill_29
+  - first:
+      213: 1761309797314966467
+    second: Settings-Slider-Fill_30
+  - first:
+      213: -2293930310065063429
+    second: Settings-Slider-Fill_31
+  - first:
+      213: -3841182479674320105
+    second: Settings-Slider-Fill_32
+  - first:
+      213: -3619620404669156749
+    second: Settings-Slider-Fill_33
+  - first:
+      213: -9171903818598119801
+    second: Settings-Slider-Fill_34
+  - first:
+      213: -1273347315537593454
+    second: Settings-Slider-Fill_35
+  - first:
+      213: 2394330841662299697
+    second: Settings-Slider-Fill_36
+  - first:
+      213: 8696236782709766690
+    second: Settings-Slider-Fill_37
+  - first:
+      213: -3657779750973599200
+    second: Settings-Slider-Fill_38
+  - first:
+      213: -6361735076553039886
+    second: Settings-Slider-Fill_39
+  - first:
+      213: 8848504459671166717
+    second: Settings-Slider-Fill_40
+  - first:
+      213: -6230549759413705709
+    second: Settings-Slider-Fill_41
+  - first:
+      213: -8717820283643121149
+    second: Settings-Slider-Fill_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 1
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_0
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 518
+        width: 103
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71bbe0f80e7eada0800000000000000
+      internalID: -5931665082333548162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_1
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 530
+        width: 46
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 130c9cbc7b03c8970800000000000000
+      internalID: 8758428941284917297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_2
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 528
+        width: 79
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd289c896d3dd8f0800000000000000
+      internalID: -514187258910724650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_3
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 474
+        width: 78
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37305c7637a939a80800000000000000
+      internalID: -8461249454446148749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_4
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 554
+        width: 61
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c0fcb82e1e3c5f0800000000000000
+      internalID: -737497550834168785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_5
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 482
+        width: 57
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c46416b1eead030f0800000000000000
+      internalID: -1139169989528304052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_6
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 562
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cbdd841bed745c80800000000000000
+      internalID: -8334898561740317758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_7
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 560
+        width: 26
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab00e38c1b3565180800000000000000
+      internalID: -9127015571785908038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_8
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 594
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c8e1c7611f91c8e0800000000000000
+      internalID: -1674882689301092160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_9
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 530
+        width: 51
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5dc1c156a2778290800000000000000
+      internalID: -7888210163654341286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_10
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 498
+        width: 132
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc94210818b9df10800000000000000
+      internalID: 2295067898359880900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_11
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 586
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77fbb65c365031bc0800000000000000
+      internalID: -3813698533380604041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_12
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 551
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 140fd9bc78be2c570800000000000000
+      internalID: 8485603616388673601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_13
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 534
+        width: 53
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c327669b5401a0850800000000000000
+      internalID: 6343900916754051644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_14
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 564
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24e04422b0966220800000000000000
+      internalID: 2478827739700847658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_15
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 538
+        width: 80
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 470443fef893e42b0800000000000000
+      internalID: -5598473996418662284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_16
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 594
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 460545ac6650e5b80800000000000000
+      internalID: -8404273915587440540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_17
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 561
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f7dde3da4743af40800000000000000
+      internalID: 5738508736908875764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_18
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 530
+        width: 102
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 713bca015f45472c0800000000000000
+      internalID: -4434826321529621737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_19
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 560
+        width: 36
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2edd36340052d74d0800000000000000
+      internalID: -3135309082519151134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_20
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 512
+        width: 93
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae6c2809147c23f0800000000000000
+      internalID: -924236172657660256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_21
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 564
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85793abe8bd5f660800000000000000
+      internalID: 7419077367218926989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_22
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 562
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 627d736dbf9d472d0800000000000000
+      internalID: -3281758552792246490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_23
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 522
+        width: 213
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 362e36818c01d5f40800000000000000
+      internalID: 5718745553419100771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_24
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 562
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3be646499539552b0800000000000000
+      internalID: -5596404948986990925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_25
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 566
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d63228fe7b099f0800000000000000
+      internalID: -463668522310734442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_26
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 562
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6069d9a0cfb71b80800000000000000
+      internalID: -8424053743769001874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_27
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 550
+        width: 68
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ba20dee30b08a470800000000000000
+      internalID: 8405980816006458037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_28
+      rect:
+        serializedVersion: 2
+        x: 1607
+        y: 537
+        width: 95
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c87895c1139f760800000000000000
+      internalID: 7492073452938431494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_29
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 465
+        width: 235
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f7a87feae3363cf0800000000000000
+      internalID: -272973643276310541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_30
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 570
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3bf58cded617810800000000000000
+      internalID: 1761309797314966467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_31
+      rect:
+        serializedVersion: 2
+        x: 2035
+        y: 562
+        width: 90
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf9f11969825a20e0800000000000000
+      internalID: -2293930310065063429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_32
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 550
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71bde8dd2e061bac0800000000000000
+      internalID: -3841182479674320105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_33
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 534
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37270f56b6684cdc0800000000000000
+      internalID: -3619620404669156749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_34
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 534
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7860962621ad6b080800000000000000
+      internalID: -9171903818598119801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_35
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 522
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b3fadec59245ee0800000000000000
+      internalID: -1273347315537593454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_36
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 94
+        width: 2120
+        height: 359
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13e1b0cf63f5a3120800000000000000
+      internalID: 2394330841662299697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_37
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 114
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22af91c774d3fa870800000000000000
+      internalID: 8696236782709766690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_38
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 176
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0221a9c32b4fc3dc0800000000000000
+      internalID: -3657779750973599200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_39
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 140
+        width: 68
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ffd9ee57a396b7a0800000000000000
+      internalID: -6361735076553039886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_40
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 170
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfed828bce33cca70800000000000000
+      internalID: 8848504459671166717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_41
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 173
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31420c23104a889a0800000000000000
+      internalID: -6230549759413705709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Slider-Fill_42
+      rect:
+        serializedVersion: 2
+        x: 1681
+        y: 98
+        width: 50
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 302b1c914a4140780800000000000000
+      internalID: -8717820283643121149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Settings-Slider-Fill_0: -5931665082333548162
+      Settings-Slider-Fill_1: 8758428941284917297
+      Settings-Slider-Fill_10: 2295067898359880900
+      Settings-Slider-Fill_11: -3813698533380604041
+      Settings-Slider-Fill_12: 8485603616388673601
+      Settings-Slider-Fill_13: 6343900916754051644
+      Settings-Slider-Fill_14: 2478827739700847658
+      Settings-Slider-Fill_15: -5598473996418662284
+      Settings-Slider-Fill_16: -8404273915587440540
+      Settings-Slider-Fill_17: 5738508736908875764
+      Settings-Slider-Fill_18: -4434826321529621737
+      Settings-Slider-Fill_19: -3135309082519151134
+      Settings-Slider-Fill_2: -514187258910724650
+      Settings-Slider-Fill_20: -924236172657660256
+      Settings-Slider-Fill_21: 7419077367218926989
+      Settings-Slider-Fill_22: -3281758552792246490
+      Settings-Slider-Fill_23: 5718745553419100771
+      Settings-Slider-Fill_24: -5596404948986990925
+      Settings-Slider-Fill_25: -463668522310734442
+      Settings-Slider-Fill_26: -8424053743769001874
+      Settings-Slider-Fill_27: 8405980816006458037
+      Settings-Slider-Fill_28: 7492073452938431494
+      Settings-Slider-Fill_29: -272973643276310541
+      Settings-Slider-Fill_3: -8461249454446148749
+      Settings-Slider-Fill_30: 1761309797314966467
+      Settings-Slider-Fill_31: -2293930310065063429
+      Settings-Slider-Fill_32: -3841182479674320105
+      Settings-Slider-Fill_33: -3619620404669156749
+      Settings-Slider-Fill_34: -9171903818598119801
+      Settings-Slider-Fill_35: -1273347315537593454
+      Settings-Slider-Fill_36: 2394330841662299697
+      Settings-Slider-Fill_37: 8696236782709766690
+      Settings-Slider-Fill_38: -3657779750973599200
+      Settings-Slider-Fill_39: -6361735076553039886
+      Settings-Slider-Fill_4: -737497550834168785
+      Settings-Slider-Fill_40: 8848504459671166717
+      Settings-Slider-Fill_41: -6230549759413705709
+      Settings-Slider-Fill_42: -8717820283643121149
+      Settings-Slider-Fill_5: -1139169989528304052
+      Settings-Slider-Fill_6: -8334898561740317758
+      Settings-Slider-Fill_7: -9127015571785908038
+      Settings-Slider-Fill_8: -1674882689301092160
+      Settings-Slider-Fill_9: -7888210163654341286
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3b8578b3b7fdd747831ccd3f3cf3f5c, type: 3}
+  m_Name: alienMount
+  m_EditorClassIdentifier: 
+  displayName: "H\u1ED9p Linh Th\xFA II"
+  sprite: {fileID: 638150800193513871, guid: bd85c334fe61aed4699c55cd44158e9b, type: 3}
+  icon: {fileID: 2800000, guid: bd85c334fe61aed4699c55cd44158e9b, type: 3}
+  tier: 4
+  itemType: "H\u1ED9p v\xE0 r\u01B0\u01A1ng"
+  description: "M\u1EDF \u0111\u1EC3 nh\u1EADn m\u1ED9t th\xE0nh vi\xEAn ho\u1EB7c m\u1EA3nh c\u1EE7a b\u1ED9 t\u1ECDa k\u1EF5 2."

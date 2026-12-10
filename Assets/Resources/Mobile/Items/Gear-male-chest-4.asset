@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3b8578b3b7fdd747831ccd3f3cf3f5c, type: 3}
+  m_Name: Gear-male-chest-4
+  m_EditorClassIdentifier: 
+  displayName: "Áo giáp bậc 4"
+  sprite: {fileID: 21300000, guid: 1fb41ecaa79244f5a0e3dd37ca71eedf, type: 3}
+  icon: {fileID: 2800000, guid: 1fb41ecaa79244f5a0e3dd37ca71eedf, type: 3}
+  tier: 4
+  itemType: "Trang bị"
+  description: "Trang bị vào ô áo giáp để nhận chỉ số."

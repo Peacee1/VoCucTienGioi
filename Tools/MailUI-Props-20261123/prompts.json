@@ -1,0 +1,7 @@
+{
+  "generator": "built-in image_gen",
+  "reused": [
+    "Assets/Resources/Mobile/UI/Settings/Settings-Close.png",
+    "Assets/Resources/Mobile/UI/MenuIcons/Notification-Dot.png"
+  ]
+}

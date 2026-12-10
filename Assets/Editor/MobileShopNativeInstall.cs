@@ -1,0 +1,11 @@
+using UnityEngine;using UnityEditor;using UnityEditor.SceneManagement;using UnityEngine.UI;using System.IO;
+[InitializeOnLoad] static class MobileShopNativeInstall {
+ static MobileShopNativeInstall(){MobileEditorMigrations.Register(Apply);}
+ static void Apply(){const string flag="Library/MobileShopNativeV3.pending";if(!File.Exists(flag)||EditorApplication.isPlayingOrWillChangePlaymode||EditorApplication.isCompiling||EditorApplication.isUpdating)return;
+ var scene=UnityEngine.SceneManagement.SceneManager.GetSceneByPath("Assets/Scenes/Mobile/KhuTapDich.unity");if(!scene.IsValid()||!scene.isLoaded)return;Transform home=null;foreach(var root in scene.GetRootGameObjects())foreach(var tr in root.GetComponentsInChildren<Transform>(true))if(tr.name=="Mobile Home UI")home=tr;if(!home)return;
+ const string path="Assets/Resources/Mobile/UI/Shop/ShopPanel.prefab";AssetDatabase.ImportAsset(path,ImportAssetOptions.ForceUpdate|ImportAssetOptions.ForceSynchronousImport);var prefab=AssetDatabase.LoadAssetAtPath<GameObject>(path);if(!prefab)return;foreach(var image in prefab.GetComponentsInChildren<RawImage>(true))if(image.uvRect.width<=0||image.uvRect.height<=0)return;
+ var old=home.Find("Shop Scene UI");if(old)Object.DestroyImmediate(old.gameObject);var instance=(GameObject)PrefabUtility.InstantiatePrefab(prefab,home);instance.name="Shop Scene UI";PrefabUtility.UnpackPrefabInstance(instance,PrefabUnpackMode.Completely,InteractionMode.AutomatedAction);
+ var icon=home.Find("Safe Area/Home Side Icons/Shop Icon");if(icon){var image=icon.GetComponent<RawImage>();image.raycastTarget=true;var button=icon.GetComponent<Button>();if(!button)button=icon.gameObject.AddComponent<Button>();button.targetGraphic=image;}
+ EditorSceneManager.MarkSceneDirty(scene);EditorSceneManager.SaveScene(scene);File.Delete(flag);Debug.Log("MOBILE_SHOP_NATIVE_SAVED");EditorApplication.update-=Apply;}
+ [MenuItem("Tu Tien Online/Mobile/Mở Cửa Hàng trong Scene")] static void Show(){foreach(var root in UnityEngine.SceneManagement.SceneManager.GetActiveScene().GetRootGameObjects())foreach(var tr in root.GetComponentsInChildren<Transform>(true))if(tr.name=="Shop Scene UI"){tr.gameObject.SetActive(true);Selection.activeGameObject=tr.gameObject;return;}}
+}

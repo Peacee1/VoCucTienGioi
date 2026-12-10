@@ -1,0 +1,72 @@
+[
+  {
+    "color": "Xam",
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-f3a64736-d577-438f-a13a-5935abd59fb3.png",
+    "asset": "Assets\\Resources\\Mobile\\UI\\Inventory\\Rarity\\InventorySlot-Xam.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "opaque": true
+  },
+  {
+    "color": "Luc",
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-ec9da5d1-5464-4a26-9540-4d365bb3ee15.png",
+    "asset": "Assets\\Resources\\Mobile\\UI\\Inventory\\Rarity\\InventorySlot-Luc.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "opaque": true
+  },
+  {
+    "color": "Lam",
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-4f3ce57c-fac9-4e34-8af1-a80dae764b41.png",
+    "asset": "Assets\\Resources\\Mobile\\UI\\Inventory\\Rarity\\InventorySlot-Lam.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "opaque": true
+  },
+  {
+    "color": "Tim",
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-1b36f5b1-b3ca-4713-ab58-e4d392d4b64d.png",
+    "asset": "Assets\\Resources\\Mobile\\UI\\Inventory\\Rarity\\InventorySlot-Tim.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "opaque": true
+  },
+  {
+    "color": "Cam",
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-88099595-6628-458f-ab55-988131143707.png",
+    "asset": "Assets\\Resources\\Mobile\\UI\\Inventory\\Rarity\\InventorySlot-Cam.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "opaque": true
+  },
+  {
+    "color": "Do",
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-ed181a32-424a-4100-9999-12aa02316a24.png",
+    "asset": "Assets\\Resources\\Mobile\\UI\\Inventory\\Rarity\\InventorySlot-Do.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "opaque": true
+  },
+  {
+    "color": "Vang",
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-ea27822e-187a-45ef-a6a3-87da6232bb51.png",
+    "asset": "Assets\\Resources\\Mobile\\UI\\Inventory\\Rarity\\InventorySlot-Vang.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "opaque": true
+  }
+]

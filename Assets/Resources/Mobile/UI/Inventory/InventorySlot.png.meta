@@ -1,0 +1,1393 @@
+fileFormatVersion: 2
+guid: df5fd8b0608e2e64abbbd3b413261cb6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4446041084236756038
+    second: InventorySlot_0
+  - first:
+      213: -4763614330683561469
+    second: InventorySlot_1
+  - first:
+      213: 4050839996938790428
+    second: InventorySlot_2
+  - first:
+      213: -6894272105130188733
+    second: InventorySlot_3
+  - first:
+      213: 8463561151934378735
+    second: InventorySlot_4
+  - first:
+      213: -5340403702848103740
+    second: InventorySlot_5
+  - first:
+      213: -4209617896985576366
+    second: InventorySlot_6
+  - first:
+      213: -3882008907406073007
+    second: InventorySlot_7
+  - first:
+      213: -2017609693586812154
+    second: InventorySlot_8
+  - first:
+      213: -5180742235426349518
+    second: InventorySlot_9
+  - first:
+      213: -8906779321079953376
+    second: InventorySlot_10
+  - first:
+      213: -4729546001140766258
+    second: InventorySlot_11
+  - first:
+      213: -6737383565897836683
+    second: InventorySlot_12
+  - first:
+      213: 2357516137716478186
+    second: InventorySlot_13
+  - first:
+      213: -4054303021633782266
+    second: InventorySlot_14
+  - first:
+      213: -2428445431724528639
+    second: InventorySlot_15
+  - first:
+      213: 7659513229716861804
+    second: InventorySlot_16
+  - first:
+      213: -20923947770216585
+    second: InventorySlot_17
+  - first:
+      213: 7588337238981786018
+    second: InventorySlot_18
+  - first:
+      213: 3582937664059353466
+    second: InventorySlot_19
+  - first:
+      213: 3527818279676079530
+    second: InventorySlot_20
+  - first:
+      213: 1862807008814321627
+    second: InventorySlot_21
+  - first:
+      213: 1113296969748988981
+    second: InventorySlot_22
+  - first:
+      213: -169648000510393138
+    second: InventorySlot_23
+  - first:
+      213: -6093655957123107938
+    second: InventorySlot_24
+  - first:
+      213: 8616068170963666166
+    second: InventorySlot_25
+  - first:
+      213: -1406378992555029489
+    second: InventorySlot_26
+  - first:
+      213: -2588782496666199927
+    second: InventorySlot_27
+  - first:
+      213: -7479855168314862918
+    second: InventorySlot_28
+  - first:
+      213: 4624304522752976662
+    second: InventorySlot_29
+  - first:
+      213: 4403717326659664965
+    second: InventorySlot_30
+  - first:
+      213: 6443520972886723769
+    second: InventorySlot_31
+  - first:
+      213: 3296299776379702502
+    second: InventorySlot_32
+  - first:
+      213: 4550483425604359461
+    second: InventorySlot_33
+  - first:
+      213: -8182290719359429596
+    second: InventorySlot_34
+  - first:
+      213: -6966655993209950856
+    second: InventorySlot_35
+  - first:
+      213: 1760611766902345316
+    second: InventorySlot_36
+  - first:
+      213: 9157269681476668508
+    second: InventorySlot_37
+  - first:
+      213: -1091649592098796152
+    second: InventorySlot_38
+  - first:
+      213: 1433147137681040379
+    second: InventorySlot_39
+  - first:
+      213: 1992883757834584963
+    second: InventorySlot_40
+  - first:
+      213: 7915172346547267756
+    second: InventorySlot_41
+  - first:
+      213: -6595473909108351778
+    second: InventorySlot_42
+  - first:
+      213: 8737518286780949207
+    second: InventorySlot_43
+  - first:
+      213: 1062749226725818122
+    second: InventorySlot_44
+  - first:
+      213: -2344149462318538115
+    second: InventorySlot_45
+  - first:
+      213: 5489227140879809519
+    second: InventorySlot_46
+  - first:
+      213: 4591938137660952843
+    second: InventorySlot_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 128
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 1
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: InventorySlot_0
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 1179
+        width: 132
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64479ba5fc283bd30800000000000000
+      internalID: 4446041084236756038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_1
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 1216
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a65a4410e34edb0800000000000000
+      internalID: -4763614330683561469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_2
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 1213
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c162b73d389773830800000000000000
+      internalID: 4050839996938790428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_3
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 1211
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340a4dc3c00a250a0800000000000000
+      internalID: -6894272105130188733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_4
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 1189
+        width: 53
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe238db960c947570800000000000000
+      internalID: 8463561151934378735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_5
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 1213
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cade8e702313e5b0800000000000000
+      internalID: -5340403702848103740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_6
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 1213
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c3c0283de6495c0800000000000000
+      internalID: -4209617896985576366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_7
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 1221
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 153a82b6775502ac0800000000000000
+      internalID: -3882008907406073007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_8
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 1211
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6039f566ca20004e0800000000000000
+      internalID: -2017609693586812154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 29
+        width: 1149
+        height: 1187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e9c88b26e4a18b0800000000000000
+      internalID: -5180742235426349518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_10
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 1201
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0280c3ac563c46480800000000000000
+      internalID: -8906779321079953376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_11
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1164
+        width: 53
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec9a22d58f64d5eb0800000000000000
+      internalID: -4729546001140766258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_12
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 1177
+        width: 101
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577da1fc7510082a0800000000000000
+      internalID: -6737383565897836683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_13
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1193
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae077d4cf6497b020800000000000000
+      internalID: 2357516137716478186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_14
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 1189
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60eb9b7e1e83cb7c0800000000000000
+      internalID: -4054303021633782266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_15
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 1197
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ca3ad0fbd6c4ed0800000000000000
+      internalID: -2428445431724528639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_16
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 1082
+        width: 47
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c63bda953be0c4a60800000000000000
+      internalID: 7659513229716861804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_17
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 1181
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77f7bd5c7c9a5bff0800000000000000
+      internalID: -20923947770216585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_18
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 1191
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a9b06d93803f4960800000000000000
+      internalID: 7588337238981786018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_19
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 1177
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7920ae72d629b130800000000000000
+      internalID: 3582937664059353466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_20
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 1191
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aade830c80455f030800000000000000
+      internalID: 3527818279676079530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_21
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 1157
+        width: 40
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf4c7dda150ad910800000000000000
+      internalID: 1862807008814321627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_22
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 1181
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 534486b02b9337f00800000000000000
+      internalID: 1113296969748988981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_23
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 1185
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec409b8da0a45adf0800000000000000
+      internalID: -169648000510393138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_24
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 1189
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93fb3c413cfe6ba0800000000000000
+      internalID: -6093655957123107938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_25
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 1185
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4c6d20a5c629770800000000000000
+      internalID: 8616068170963666166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_26
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 1179
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0c8f21f1c98b7ce0800000000000000
+      internalID: -1406378992555029489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_27
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 1181
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9885675090cc21cd0800000000000000
+      internalID: -2588782496666199927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_28
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 1162
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab21939ba57323890800000000000000
+      internalID: -7479855168314862918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_29
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 1152
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6176ceb7674dc2040800000000000000
+      internalID: 4624304522752976662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_30
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 1154
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c38c2a3952d1d30800000000000000
+      internalID: 4403717326659664965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_31
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 1048
+        width: 47
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc41b38f2cfb6950800000000000000
+      internalID: 6443520972886723769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_32
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 1071
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eccf4c9e2fcebd20800000000000000
+      internalID: 3296299776379702502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_33
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 140
+        width: 63
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 525537be090962f30800000000000000
+      internalID: 4550483425604359461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_34
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 67
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4241b9f31f9a27e80800000000000000
+      internalID: -8182290719359429596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_35
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 45
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87def5cf847715f90800000000000000
+      internalID: -6966655993209950856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_36
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 51
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e4699e213fe6810800000000000000
+      internalID: 1760611766902345316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_37
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 42
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c0fdc0248251f70800000000000000
+      internalID: 9157269681476668508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_38
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 43
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d40c3da7ea9d0f0800000000000000
+      internalID: -1091649592098796152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_39
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 51
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3a8548abf83e310800000000000000
+      internalID: 1433147137681040379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_40
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 49
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3834060183528ab10800000000000000
+      internalID: 1992883757834584963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_41
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 41
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca8e1f3105758dd60800000000000000
+      internalID: 7915172346547267756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_42
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 50
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc5d3a8c6b2874a0800000000000000
+      internalID: -6595473909108351778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_43
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 47
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d2ee06a696e14970800000000000000
+      internalID: 8737518286780949207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_44
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 49
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f30508ac4afbe00800000000000000
+      internalID: 1062749226725818122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_45
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 49
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d72a41edb78e77fd0800000000000000
+      internalID: -2344149462318538115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_46
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 33
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: febf29f5007ad2c40800000000000000
+      internalID: 5489227140879809519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventorySlot_47
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 31
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0199d53867d9bf30800000000000000
+      internalID: 4591938137660952843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      InventorySlot_0: 4446041084236756038
+      InventorySlot_1: -4763614330683561469
+      InventorySlot_10: -8906779321079953376
+      InventorySlot_11: -4729546001140766258
+      InventorySlot_12: -6737383565897836683
+      InventorySlot_13: 2357516137716478186
+      InventorySlot_14: -4054303021633782266
+      InventorySlot_15: -2428445431724528639
+      InventorySlot_16: 7659513229716861804
+      InventorySlot_17: -20923947770216585
+      InventorySlot_18: 7588337238981786018
+      InventorySlot_19: 3582937664059353466
+      InventorySlot_2: 4050839996938790428
+      InventorySlot_20: 3527818279676079530
+      InventorySlot_21: 1862807008814321627
+      InventorySlot_22: 1113296969748988981
+      InventorySlot_23: -169648000510393138
+      InventorySlot_24: -6093655957123107938
+      InventorySlot_25: 8616068170963666166
+      InventorySlot_26: -1406378992555029489
+      InventorySlot_27: -2588782496666199927
+      InventorySlot_28: -7479855168314862918
+      InventorySlot_29: 4624304522752976662
+      InventorySlot_3: -6894272105130188733
+      InventorySlot_30: 4403717326659664965
+      InventorySlot_31: 6443520972886723769
+      InventorySlot_32: 3296299776379702502
+      InventorySlot_33: 4550483425604359461
+      InventorySlot_34: -8182290719359429596
+      InventorySlot_35: -6966655993209950856
+      InventorySlot_36: 1760611766902345316
+      InventorySlot_37: 9157269681476668508
+      InventorySlot_38: -1091649592098796152
+      InventorySlot_39: 1433147137681040379
+      InventorySlot_4: 8463561151934378735
+      InventorySlot_40: 1992883757834584963
+      InventorySlot_41: 7915172346547267756
+      InventorySlot_42: -6595473909108351778
+      InventorySlot_43: 8737518286780949207
+      InventorySlot_44: 1062749226725818122
+      InventorySlot_45: -2344149462318538115
+      InventorySlot_46: 5489227140879809519
+      InventorySlot_47: 4591938137660952843
+      InventorySlot_5: -5340403702848103740
+      InventorySlot_6: -4209617896985576366
+      InventorySlot_7: -3882008907406073007
+      InventorySlot_8: -2017609693586812154
+      InventorySlot_9: -5180742235426349518
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

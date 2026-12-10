@@ -1,0 +1,1172 @@
+fileFormatVersion: 2
+guid: 3cf4f8861fe92c04987f17dcd00c0578
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2631980583305325100
+    second: HonCotLoc_0
+  - first:
+      213: 5972783377567866
+    second: HonCotLoc_1
+  - first:
+      213: 7727915441644586947
+    second: HonCotLoc_2
+  - first:
+      213: 5146691346224924770
+    second: HonCotLoc_3
+  - first:
+      213: -5356375267501243150
+    second: HonCotLoc_4
+  - first:
+      213: 1370781334235942816
+    second: HonCotLoc_5
+  - first:
+      213: 809905829899148372
+    second: HonCotLoc_6
+  - first:
+      213: -8296849404808317613
+    second: HonCotLoc_7
+  - first:
+      213: -6754117942880745587
+    second: HonCotLoc_8
+  - first:
+      213: -6351008601057899854
+    second: HonCotLoc_9
+  - first:
+      213: 2107288785205959533
+    second: HonCotLoc_10
+  - first:
+      213: -5050069926025803182
+    second: HonCotLoc_11
+  - first:
+      213: 1753424364858646018
+    second: HonCotLoc_12
+  - first:
+      213: -6090791164066676961
+    second: HonCotLoc_13
+  - first:
+      213: -6007806966371524292
+    second: HonCotLoc_14
+  - first:
+      213: -9063685139877945867
+    second: HonCotLoc_15
+  - first:
+      213: -2075267360524773768
+    second: HonCotLoc_16
+  - first:
+      213: 2887170858592241685
+    second: HonCotLoc_17
+  - first:
+      213: -805309381907662734
+    second: HonCotLoc_18
+  - first:
+      213: 8765445805592818238
+    second: HonCotLoc_19
+  - first:
+      213: 7548368011761698921
+    second: HonCotLoc_20
+  - first:
+      213: -6066638079955073636
+    second: HonCotLoc_21
+  - first:
+      213: -2617250852555926435
+    second: HonCotLoc_22
+  - first:
+      213: 498551015793114494
+    second: HonCotLoc_23
+  - first:
+      213: -3404272649703937548
+    second: HonCotLoc_24
+  - first:
+      213: 8374341550423467668
+    second: HonCotLoc_25
+  - first:
+      213: -8329411319503314183
+    second: HonCotLoc_26
+  - first:
+      213: 8027033076415412382
+    second: HonCotLoc_27
+  - first:
+      213: 681724364223732174
+    second: HonCotLoc_28
+  - first:
+      213: 3008277204272382870
+    second: HonCotLoc_29
+  - first:
+      213: 7586221550117979486
+    second: HonCotLoc_30
+  - first:
+      213: -7770696321278131339
+    second: HonCotLoc_31
+  - first:
+      213: -189490211985394169
+    second: HonCotLoc_32
+  - first:
+      213: -3800465200172474972
+    second: HonCotLoc_33
+  - first:
+      213: 6502089099494544706
+    second: HonCotLoc_34
+  - first:
+      213: -5051354834434035653
+    second: HonCotLoc_35
+  - first:
+      213: -34047422402603052
+    second: HonCotLoc_36
+  - first:
+      213: -7352160732038979875
+    second: HonCotLoc_37
+  - first:
+      213: -2342338172549622467
+    second: HonCotLoc_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HonCotLoc_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1254
+        height: 1250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2aa3ab456ca68420800000000000000
+      internalID: 2631980583305325100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_1
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 1247
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a705a8ff638351000800000000000000
+      internalID: 5972783377567866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_2
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 1084
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c74b7166221f3b60800000000000000
+      internalID: 7727915441644586947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_3
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 1084
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2684054d288bc6740800000000000000
+      internalID: 5146691346224924770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_4
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 987
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f486e0d2155aa5b0800000000000000
+      internalID: -5356375267501243150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_5
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 724
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af8edb5c5ef50310800000000000000
+      internalID: 1370781334235942816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_6
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 708
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c18acaf0d5d3b00800000000000000
+      internalID: 809905829899148372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_7
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 550
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3553d77cc6babdc80800000000000000
+      internalID: -8296849404808317613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_8
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 549
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87408b048d8442a0800000000000000
+      internalID: -6754117942880745587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_9
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 509
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba4e70935facd7a0800000000000000
+      internalID: -6351008601057899854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_10
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 504
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6b9d593cf79e3d10800000000000000
+      internalID: 2107288785205959533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_11
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 437
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a4950a82c8ae9b0800000000000000
+      internalID: -5050069926025803182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_12
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 445
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e1ae77b2a655810800000000000000
+      internalID: 1753424364858646018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_13
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 434
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1fb7b8e4b9297ba0800000000000000
+      internalID: -6090791164066676961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_14
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 423
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c31ee42156bff9ca0800000000000000
+      internalID: -6007806966371524292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_15
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 368
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fd96910362573280800000000000000
+      internalID: -9063685139877945867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_16
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 367
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87655f1b45b2333e0800000000000000
+      internalID: -2075267360524773768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_17
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 367
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5180048599a411820800000000000000
+      internalID: 2887170858592241685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_18
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 377
+        width: 60
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 278ba154267f2d4f0800000000000000
+      internalID: -805309381907662734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 343
+        width: 5
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e323c44d48e15a970800000000000000
+      internalID: 8765445805592818238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_20
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 337
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9684af6b6b031c860800000000000000
+      internalID: 7548368011761698921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_21
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 347
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c958b670fc8fecba0800000000000000
+      internalID: -6066638079955073636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_22
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 308
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d54d0556738adabd0800000000000000
+      internalID: -2617250852555926435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_23
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 214
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7d32c6e1853be600800000000000000
+      internalID: 498551015793114494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_24
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 162
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9a1dbcf0891c0d0800000000000000
+      internalID: -3404272649703937548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_25
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 55
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 496e8cc5543a73470800000000000000
+      internalID: 8374341550423467668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_26
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 43
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f223e8398cf76c80800000000000000
+      internalID: -8329411319503314183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_27
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 32
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e983d00dd00c56f60800000000000000
+      internalID: 8027033076415412382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_28
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 29
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec9d84482b8f57900800000000000000
+      internalID: 681724364223732174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_29
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 23
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6938f82cd2c8fb920800000000000000
+      internalID: 3008277204272382870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_30
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 32
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55023a6e4ca74960800000000000000
+      internalID: 7586221550117979486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_31
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 13
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57348c0edd0f82490800000000000000
+      internalID: -7770696321278131339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_32
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 39
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 706723af7abce5df0800000000000000
+      internalID: -189490211985394169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_33
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 29
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ad5c724909024bc0800000000000000
+      internalID: -3800465200172474972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_34
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 25
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 245df41269f0c3a50800000000000000
+      internalID: 6502089099494544706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_35
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 18
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b307b139a8bf5e9b0800000000000000
+      internalID: -5051354834434035653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_36
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 18
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d7dc2abc0a078ff0800000000000000
+      internalID: -34047422402603052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_37
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 21
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dde9d3384c0e7f990800000000000000
+      internalID: -7352160732038979875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HonCotLoc_38
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 18
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d359751a7d75e7fd0800000000000000
+      internalID: -2342338172549622467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HonCotLoc_0: 2631980583305325100
+      HonCotLoc_1: 5972783377567866
+      HonCotLoc_10: 2107288785205959533
+      HonCotLoc_11: -5050069926025803182
+      HonCotLoc_12: 1753424364858646018
+      HonCotLoc_13: -6090791164066676961
+      HonCotLoc_14: -6007806966371524292
+      HonCotLoc_15: -9063685139877945867
+      HonCotLoc_16: -2075267360524773768
+      HonCotLoc_17: 2887170858592241685
+      HonCotLoc_18: -805309381907662734
+      HonCotLoc_19: 8765445805592818238
+      HonCotLoc_2: 7727915441644586947
+      HonCotLoc_20: 7548368011761698921
+      HonCotLoc_21: -6066638079955073636
+      HonCotLoc_22: -2617250852555926435
+      HonCotLoc_23: 498551015793114494
+      HonCotLoc_24: -3404272649703937548
+      HonCotLoc_25: 8374341550423467668
+      HonCotLoc_26: -8329411319503314183
+      HonCotLoc_27: 8027033076415412382
+      HonCotLoc_28: 681724364223732174
+      HonCotLoc_29: 3008277204272382870
+      HonCotLoc_3: 5146691346224924770
+      HonCotLoc_30: 7586221550117979486
+      HonCotLoc_31: -7770696321278131339
+      HonCotLoc_32: -189490211985394169
+      HonCotLoc_33: -3800465200172474972
+      HonCotLoc_34: 6502089099494544706
+      HonCotLoc_35: -5051354834434035653
+      HonCotLoc_36: -34047422402603052
+      HonCotLoc_37: -7352160732038979875
+      HonCotLoc_38: -2342338172549622467
+      HonCotLoc_4: -5356375267501243150
+      HonCotLoc_5: 1370781334235942816
+      HonCotLoc_6: 809905829899148372
+      HonCotLoc_7: -8296849404808317613
+      HonCotLoc_8: -6754117942880745587
+      HonCotLoc_9: -6351008601057899854
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

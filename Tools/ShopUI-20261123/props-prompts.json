@@ -1,0 +1,37 @@
+{
+  "generator": "built-in image_gen",
+  "assets": [
+    {
+      "name": "Shop-Title",
+      "prompt": "Use the supplied approved shop UI design as the strict style reference. Generate ONE separate production game UI sprite only, never a screen mockup or sprite sheet. Match the approved dark navy jade panels, fine antique gold lines, subtle manhua cloud motifs and clean 2D hand-painted style. Actual transparent exterior, crisp alpha contour, no fake checkerboard. Front view, no camera perspective. Preserve fine legibility at mobile sizes. Isolated horizontal title logo: exact Vietnamese text 'Cửa Hàng' in elegant substantial gold fantasy calligraphic serif, correctly spelled diacritics, a SMALL red-gold drawstring coin pouch and two copper coins to the right, a restrained thin gold swash underneath. Match the approved title closely. No panel, no tabs, no back button, no background."
+    },
+    {
+      "name": "Shop-Item-Card",
+      "prompt": "Use the supplied approved shop UI design as the strict style reference. Generate ONE separate production game UI sprite only, never a screen mockup or sprite sheet. Match the approved dark navy jade panels, fine antique gold lines, subtle manhua cloud motifs and clean 2D hand-painted style. Actual transparent exterior, crisp alpha contour, no fake checkerboard. Front view, no camera perspective. Preserve fine legibility at mobile sizes. One EMPTY product-card background, nearly square approximately width:height 1:1.05. Opaque dark jade teal softly shaded interior, thin antique-gold single border with tiny tasteful geometric folded-corner ornaments, faint cloud strokes confined to the bottom. NO item image, lettering, price, coin, quantity or glow. Straight edges suitable for nine-slice; corners unchanged when resized. Outside the gold border completely transparent, interior fully opaque."
+    },
+    {
+      "name": "Shop-Tab-Normal",
+      "prompt": "Use the supplied approved shop UI design as the strict style reference. Generate ONE separate production game UI sprite only, never a screen mockup or sprite sheet. Match the approved dark navy jade panels, fine antique gold lines, subtle manhua cloud motifs and clean 2D hand-painted style. Actual transparent exterior, crisp alpha contour, no fake checkerboard. Front view, no camera perspective. Preserve fine legibility at mobile sizes. One EMPTY horizontal unselected tab button, width:height about 3:1. Opaque dark jade inner panel, thin antique gold rim with small softly chamfered corners and modest corner curls, matching the approved top tabs. No word, no symbol, no glow, no big ornaments. Tight framing. Straight center edges suitable for nine-slice."
+    },
+    {
+      "name": "Shop-Tab-Selected",
+      "prompt": "Use the supplied approved shop UI design as the strict style reference. Generate ONE separate production game UI sprite only, never a screen mockup or sprite sheet. Match the approved dark navy jade panels, fine antique gold lines, subtle manhua cloud motifs and clean 2D hand-painted style. Actual transparent exterior, crisp alpha contour, no fake checkerboard. Front view, no camera perspective. Preserve fine legibility at mobile sizes. One EMPTY horizontal SELECTED tab button, width:height about 3:1, same shape as the normal tab in the approved reference. Opaque pale warm gold center with very subtle cloud engraving, thin bright antique gold rim with small softly chamfered corners, gentle soft golden outer highlight. No word or symbol, no extra objects. Tight framing, straight center edges suitable for nine-slice."
+    },
+    {
+      "name": "Currency-Copper",
+      "prompt": "Use the supplied approved shop UI design as the strict style reference. Generate ONE separate production game UI sprite only, never a screen mockup or sprite sheet. Match the approved dark navy jade panels, fine antique gold lines, subtle manhua cloud motifs and clean 2D hand-painted style. Actual transparent exterior, crisp alpha contour, no fake checkerboard. Front view, no camera perspective. Preserve fine legibility at mobile sizes. One circular gold copper coin currency icon with a square hole in its center, thin raised rim, warm amber cel-shaded highlights, simple classic Chinese cultivation-game currency, readable at 20px. No label, number, plaque, wallet or extra coins. Square canvas, circle face-on, transparent outside and through square hole."
+    },
+    {
+      "name": "Currency-SpiritStone",
+      "prompt": "Use the supplied approved shop UI design as the strict style reference. Generate ONE separate production game UI sprite only, never a screen mockup or sprite sheet. Match the approved dark navy jade panels, fine antique gold lines, subtle manhua cloud motifs and clean 2D hand-painted style. Actual transparent exterior, crisp alpha contour, no fake checkerboard. Front view, no camera perspective. Preserve fine legibility at mobile sizes. One small cluster of THREE luminous azure and cyan faceted spirit-stone crystals, largest in middle, compact elegant silhouette, subtle controlled magical sheen, clean hand-painted 2D cel shading, readable at 24px. No rock base, no text, no frame, no pouch, no large glow cloud. Transparent exterior."
+    },
+    {
+      "name": "Currency-Contribution",
+      "prompt": "Use the supplied approved shop UI design as the strict style reference. Generate ONE separate production game UI sprite only, never a screen mockup or sprite sheet. Match the approved dark navy jade panels, fine antique gold lines, subtle manhua cloud motifs and clean 2D hand-painted style. Actual transparent exterior, crisp alpha contour, no fake checkerboard. Front view, no camera perspective. Preserve fine legibility at mobile sizes. One small jade-green sect contribution token, upright rectangular jade plaque with a gold rim, a simple gold lotus/flame sect seal in the center, a very short gold knot at the top, clear compact shape readable at 24px. No lettering or numbers, no long tassels, no frame outside token. 2D manhua gold-jade UI style, transparent exterior."
+    },
+    {
+      "name": "Currency-Honor",
+      "prompt": "Use the supplied approved shop UI design as the strict style reference. Generate ONE separate production game UI sprite only, never a screen mockup or sprite sheet. Match the approved dark navy jade panels, fine antique gold lines, subtle manhua cloud motifs and clean 2D hand-painted style. Actual transparent exterior, crisp alpha contour, no fake checkerboard. Front view, no camera perspective. Preserve fine legibility at mobile sizes. One compact gold honor medal currency icon: two small crossed swords inside a restrained gold laurel wreath with a tiny muted crimson ribbon at bottom, strong clean silhouette readable at 24px, 2D hand-painted manhua gold highlights. No text, no numbers, no extra circular background panel. Transparent exterior."
+    }
+  ]
+}

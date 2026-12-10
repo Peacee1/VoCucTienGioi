@@ -1,0 +1,332 @@
+[
+  {
+    "asset": "Assets\\Scenes\\Mobile\\KhuTapDich.unity",
+    "fixed": [
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Back button hit area",
+        "visual": "Back Artwork",
+        "star": false
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Back",
+        "visual": "Back Artwork",
+        "star": false
+      },
+      {
+        "button": "Back",
+        "visual": "Back Artwork",
+        "star": false
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Back",
+        "visual": "Back Artwork",
+        "star": false
+      },
+      {
+        "button": "Back",
+        "visual": "Back Artwork",
+        "star": false
+      },
+      {
+        "button": "Back",
+        "visual": "Back Artwork",
+        "star": false
+      },
+      {
+        "button": "Back",
+        "visual": "Back Artwork",
+        "star": false
+      },
+      {
+        "button": "Back",
+        "visual": "Back Artwork",
+        "star": false
+      },
+      {
+        "button": "Back",
+        "visual": "Back Artwork",
+        "star": false
+      },
+      {
+        "button": "Back",
+        "visual": "Back Artwork",
+        "star": false
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Back",
+        "visual": "Back Artwork",
+        "star": false
+      },
+      {
+        "button": "Back",
+        "visual": "Back Artwork",
+        "star": false
+      },
+      {
+        "button": "Back",
+        "visual": "Back",
+        "star": false
+      },
+      {
+        "button": "Back",
+        "visual": "Back",
+        "star": false
+      },
+      {
+        "button": "Back",
+        "visual": "Back",
+        "star": false
+      },
+      {
+        "button": "Back",
+        "visual": "Artwork",
+        "star": false
+      },
+      {
+        "button": "Back",
+        "visual": "Artwork",
+        "star": false
+      }
+    ]
+  },
+  {
+    "asset": "Assets\\Resources\\Mobile\\UI\\Crystals\\CrystalPageTemplate.prefab",
+    "fixed": [
+      {
+        "button": "Back",
+        "visual": "Back Artwork",
+        "star": false
+      }
+    ]
+  },
+  {
+    "asset": "Assets\\Resources\\Mobile\\UI\\Equipment\\EquipmentPageTemplate.prefab",
+    "fixed": [
+      {
+        "button": "Back",
+        "visual": "Back Artwork",
+        "star": false
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      },
+      {
+        "button": "Secondary",
+        "visual": "Secondary",
+        "star": true
+      }
+    ]
+  },
+  {
+    "asset": "Assets\\Resources\\Mobile\\UI\\Mail\\MailPanel.prefab",
+    "fixed": [
+      {
+        "button": "Back",
+        "visual": "Back",
+        "star": false
+      }
+    ]
+  },
+  {
+    "asset": "Assets\\Resources\\Mobile\\UI\\Mentorship\\MentorshipPanel.prefab",
+    "fixed": [
+      {
+        "button": "Back",
+        "visual": "Artwork",
+        "star": false
+      }
+    ]
+  },
+  {
+    "asset": "Assets\\Resources\\Mobile\\UI\\Quests\\QuestInteraction.prefab",
+    "fixed": [
+      {
+        "button": "Back",
+        "visual": "Back",
+        "star": false
+      }
+    ]
+  },
+  {
+    "asset": "Assets\\Resources\\Mobile\\UI\\Shop\\ShopPanel.prefab",
+    "fixed": [
+      {
+        "button": "Back",
+        "visual": "Artwork",
+        "star": false
+      }
+    ]
+  }
+]

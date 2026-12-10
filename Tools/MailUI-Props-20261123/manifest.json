@@ -1,0 +1,149 @@
+{
+  "generator": "built-in image_gen",
+  "assets": [
+    {
+      "name": "Mail-Panel",
+      "prompt": "Use the supplied screenshot only as art-direction reference. Create exactly ONE separate production-ready 2D hand-painted manhua xianxia UI prop, dark jade teal and restrained antique gold, clean readable mobile game style, no realistic rendering. Tight framing with small transparent margins. Actual alpha transparency outside the object. No screenshot, no UI mockup, no background scenery, no character. Tall portrait mailbox panel, approximately 3:4.7 proportions. Thin ornamental antique gold rounded rectangular outer rim, dark jade teal opaque inner panel with softly textured darker center, very subtle clouds in bottom corners. Large EMPTY uninterrupted area for a scroll list. Small quiet empty footer area. No title plaque, no text, no rows, no buttons, no icons. Border must be easy to nine-slice, straight sides, corners concentrated at ends.",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-19a8f779-d359-4a24-b080-97a742a6230f.png",
+      "destination": "C:\\Users\\Admin\\Ghep doi tik tok\\Assets\\Resources\\Mobile\\UI\\Mail\\Mail-Panel.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "alphaBounds": [
+        29,
+        11,
+        995,
+        1512
+      ]
+    },
+    {
+      "name": "Mail-Title",
+      "prompt": "Use the supplied screenshot only as art-direction reference. Create exactly ONE separate production-ready 2D hand-painted manhua xianxia UI prop, dark jade teal and restrained antique gold, clean readable mobile game style, no realistic rendering. Tight framing with small transparent margins. Actual alpha transparency outside the object. No screenshot, no UI mockup, no background scenery, no character. Separate wide horizontal title plaque, approximately 5:1. Deep jade enamel, thin antique gold outline, elegant soft gold cloud ornaments at both ends. Centered exact Vietnamese text 'Hộp Thư', readable substantial ivory-gold lettering, proper diacritics. No close button or dangling items.",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-40228a20-0cf8-45f6-90b7-20a0855fa5b8.png",
+      "destination": "C:\\Users\\Admin\\Ghep doi tik tok\\Assets\\Resources\\Mobile\\UI\\Mail\\Mail-Title.png",
+      "size": [
+        2172,
+        724
+      ],
+      "alphaBounds": [
+        56,
+        194,
+        2115,
+        504
+      ]
+    },
+    {
+      "name": "Mail-Row-Unread",
+      "prompt": "Use the supplied screenshot only as art-direction reference. Create exactly ONE separate production-ready 2D hand-painted manhua xianxia UI prop, dark jade teal and restrained antique gold, clean readable mobile game style, no realistic rendering. Tight framing with small transparent margins. Actual alpha transparency outside the object. No screenshot, no UI mockup, no background scenery, no character. Single blank unread mail row background, long horizontal parchment scroll approximately 4:1. Warm muted brown parchment with slim vertical wooden rollers on left and right, slightly curled gold-brown corners, softly worn hand-painted edges. Entire inside is opaque and EMPTY. No envelope, no red dot, no text, no items, no separator. Clear contrast against dark jade panel.",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-522e2959-3794-4078-b200-0167500d7587.png",
+      "destination": "C:\\Users\\Admin\\Ghep doi tik tok\\Assets\\Resources\\Mobile\\UI\\Mail\\Mail-Row-Unread.png",
+      "size": [
+        2172,
+        724
+      ],
+      "alphaBounds": [
+        74,
+        74,
+        2098,
+        616
+      ]
+    },
+    {
+      "name": "Mail-Row-Read",
+      "prompt": "Use the supplied screenshot only as art-direction reference. Create exactly ONE separate production-ready 2D hand-painted manhua xianxia UI prop, dark jade teal and restrained antique gold, clean readable mobile game style, no realistic rendering. Tight framing with small transparent margins. Actual alpha transparency outside the object. No screenshot, no UI mockup, no background scenery, no character. Single blank read mail row background, long horizontal parchment scroll approximately 4:1. Muted desaturated gray-beige parchment with slim vertical wooden rollers on left and right, slightly curled corners, softly worn hand-painted edges. Same simple form as unread scroll but clearly subdued. Entire inside opaque EMPTY. No envelope, no red dot, no text, no items.",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-3636efbc-1e58-43ec-bedf-e8db47e0d778.png",
+      "destination": "C:\\Users\\Admin\\Ghep doi tik tok\\Assets\\Resources\\Mobile\\UI\\Mail\\Mail-Row-Read.png",
+      "size": [
+        2172,
+        724
+      ],
+      "alphaBounds": [
+        50,
+        56,
+        2122,
+        666
+      ]
+    },
+    {
+      "name": "Mail-Envelope-Unread",
+      "prompt": "Use the supplied screenshot only as art-direction reference. Create exactly ONE separate production-ready 2D hand-painted manhua xianxia UI prop, dark jade teal and restrained antique gold, clean readable mobile game style, no realistic rendering. Tight framing with small transparent margins. Actual alpha transparency outside the object. No screenshot, no UI mockup, no background scenery, no character. One small square unread-letter icon: sealed warm cream envelope with a red wax seal, centered on a deep jade square tile with thin gold rim and gently rounded corners. Front view. Clear bold silhouette readable at 48px. No notification dot, no text. Outside tile transparent.",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-4a24cc80-c597-49bb-aab7-19a24c5e88a8.png",
+      "destination": "C:\\Users\\Admin\\Ghep doi tik tok\\Assets\\Resources\\Mobile\\UI\\Mail\\Mail-Envelope-Unread.png",
+      "size": [
+        1263,
+        1246
+      ],
+      "alphaBounds": [
+        140,
+        120,
+        1119,
+        1117
+      ]
+    },
+    {
+      "name": "Mail-Envelope-Read",
+      "prompt": "Use the supplied screenshot only as art-direction reference. Create exactly ONE separate production-ready 2D hand-painted manhua xianxia UI prop, dark jade teal and restrained antique gold, clean readable mobile game style, no realistic rendering. Tight framing with small transparent margins. Actual alpha transparency outside the object. No screenshot, no UI mockup, no background scenery, no character. One small square read-letter icon: opened cream envelope with a small blank folded parchment showing from inside, subdued gray-beige, centered on a deep jade square tile with thin antique gold rim and gently rounded corners. Front view. Readable at 48px. No notification dot or text. Outside tile transparent.",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-811bc521-f307-46a5-bc81-8e23e73b2e90.png",
+      "destination": "C:\\Users\\Admin\\Ghep doi tik tok\\Assets\\Resources\\Mobile\\UI\\Mail\\Mail-Envelope-Read.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "alphaBounds": [
+        200,
+        208,
+        1040,
+        1040
+      ]
+    },
+    {
+      "name": "Mail-Claim-All",
+      "prompt": "Use the supplied screenshot only as art-direction reference. Create exactly ONE separate production-ready 2D hand-painted manhua xianxia UI prop, dark jade teal and restrained antique gold, clean readable mobile game style, no realistic rendering. Tight framing with small transparent margins. Actual alpha transparency outside the object. No screenshot, no UI mockup, no background scenery, no character. One horizontal gold action button approximately 4:1. Softly chamfered rounded corners, thin double antique gold rim, subtle cloud end flourishes, opaque pale warm gold inner panel. Centered exact text 'Nhận nhanh' in bold clear dark jade Vietnamese lettering, correct diacritics, no thin serif, generous readable spacing. No other objects.",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-7b7492eb-0cc3-418f-add3-4834f6f43133.png",
+      "destination": "C:\\Users\\Admin\\Ghep doi tik tok\\Assets\\Resources\\Mobile\\UI\\Mail\\Mail-Claim-All.png",
+      "size": [
+        2172,
+        724
+      ],
+      "alphaBounds": [
+        62,
+        137,
+        2106,
+        587
+      ]
+    },
+    {
+      "name": "Mail-Delete-Read",
+      "prompt": "Use the supplied screenshot only as art-direction reference. Create exactly ONE separate production-ready 2D hand-painted manhua xianxia UI prop, dark jade teal and restrained antique gold, clean readable mobile game style, no realistic rendering. Tight framing with small transparent margins. Actual alpha transparency outside the object. No screenshot, no UI mockup, no background scenery, no character. One horizontal secondary action button approximately 4:1. Softly chamfered rounded corners, thin antique gold rim, subtle cloud end flourishes, opaque muted warm reddish-brown inner panel. Centered exact text 'Xóa đã đọc' in bold clear warm ivory-gold Vietnamese lettering, correct diacritics, no thin serif. No other objects.",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-67376f6b-1fd9-48c7-ab8f-77e12dabe2ba.png",
+      "destination": "C:\\Users\\Admin\\Ghep doi tik tok\\Assets\\Resources\\Mobile\\UI\\Mail\\Mail-Delete-Read.png",
+      "size": [
+        2172,
+        724
+      ],
+      "alphaBounds": [
+        59,
+        137,
+        2112,
+        586
+      ]
+    },
+    {
+      "name": "Mail-Divider",
+      "prompt": "Use the supplied screenshot only as art-direction reference. Create exactly ONE separate production-ready 2D hand-painted manhua xianxia UI prop, dark jade teal and restrained antique gold, clean readable mobile game style, no realistic rendering. Tight framing with small transparent margins. Actual alpha transparency outside the object. No screenshot, no UI mockup, no background scenery, no character. One very thin horizontal antique gold ornamental divider, long straight tapered line with tiny symmetrical cloud curl medallion at exact center. Approximately 12:1 visible proportions. Delicate restrained decoration, transparent on both sides of line and outside. No panel, no lettering, no glow.",
+      "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a1c4ef-cc42-7752-a6aa-0cab9f9b2c9c\\exec-384c88a3-eb87-492d-b49a-7b9dc297637c.png",
+      "destination": "C:\\Users\\Admin\\Ghep doi tik tok\\Assets\\Resources\\Mobile\\UI\\Mail\\Mail-Divider.png",
+      "size": [
+        2172,
+        724
+      ],
+      "alphaBounds": [
+        45,
+        329,
+        2126,
+        394
+      ]
+    }
+  ]
+}

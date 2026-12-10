@@ -1,0 +1,483 @@
+fileFormatVersion: 2
+guid: 52abcdbb299841d41855cecd3f681ae3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8366748555655153157
+    second: Settings-Checkbox-Unchecked_0
+  - first:
+      213: -5987817276663048950
+    second: Settings-Checkbox-Unchecked_1
+  - first:
+      213: 5348856905368285983
+    second: Settings-Checkbox-Unchecked_2
+  - first:
+      213: -2328244242716025700
+    second: Settings-Checkbox-Unchecked_3
+  - first:
+      213: -7137536154449092854
+    second: Settings-Checkbox-Unchecked_4
+  - first:
+      213: -1189547053716559641
+    second: Settings-Checkbox-Unchecked_5
+  - first:
+      213: 4881418310430615966
+    second: Settings-Checkbox-Unchecked_6
+  - first:
+      213: 1846212108690981773
+    second: Settings-Checkbox-Unchecked_7
+  - first:
+      213: 213484506173087252
+    second: Settings-Checkbox-Unchecked_8
+  - first:
+      213: 4190353736091983081
+    second: Settings-Checkbox-Unchecked_9
+  - first:
+      213: 5049648129570981177
+    second: Settings-Checkbox-Unchecked_10
+  - first:
+      213: 2965882318957568147
+    second: Settings-Checkbox-Unchecked_11
+  - first:
+      213: 4541549244049762836
+    second: Settings-Checkbox-Unchecked_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 1
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Settings-Checkbox-Unchecked_0
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 82
+        width: 1091
+        height: 1059
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50686d08b79ac1470800000000000000
+      internalID: 8366748555655153157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Checkbox-Unchecked_1
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 1078
+        width: 15
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a055d8469eff6eca0800000000000000
+      internalID: -5987817276663048950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Checkbox-Unchecked_2
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 1133
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f133fd61405fa3a40800000000000000
+      internalID: 5348856905368285983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Checkbox-Unchecked_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 905
+        width: 178
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c1092623a60bfd0800000000000000
+      internalID: -2328244242716025700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Checkbox-Unchecked_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 619
+        width: 176
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0fdd8e0fa062fc90800000000000000
+      internalID: -7137536154449092854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Checkbox-Unchecked_5
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 448
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8ac93d141ed7fe0800000000000000
+      internalID: -1189547053716559641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Checkbox-Unchecked_6
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 444
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99ed4927184eb340800000000000000
+      internalID: 4881418310430615966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Checkbox-Unchecked_7
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 305
+        width: 34
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d830d8691201f9910800000000000000
+      internalID: 1846212108690981773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Checkbox-Unchecked_8
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 216
+        width: 48
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e1f7bf60376f200800000000000000
+      internalID: 213484506173087252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Checkbox-Unchecked_9
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 252
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec5ef28580272a30800000000000000
+      internalID: 4190353736091983081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Checkbox-Unchecked_10
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 176
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9354bcb3834f31640800000000000000
+      internalID: 5049648129570981177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Checkbox-Unchecked_11
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 192
+        width: 17
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 390e313514ee82920800000000000000
+      internalID: 2965882318957568147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings-Checkbox-Unchecked_12
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 112
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41aa78da9f2d60f30800000000000000
+      internalID: 4541549244049762836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Settings-Checkbox-Unchecked_0: 8366748555655153157
+      Settings-Checkbox-Unchecked_1: -5987817276663048950
+      Settings-Checkbox-Unchecked_10: 5049648129570981177
+      Settings-Checkbox-Unchecked_11: 2965882318957568147
+      Settings-Checkbox-Unchecked_12: 4541549244049762836
+      Settings-Checkbox-Unchecked_2: 5348856905368285983
+      Settings-Checkbox-Unchecked_3: -2328244242716025700
+      Settings-Checkbox-Unchecked_4: -7137536154449092854
+      Settings-Checkbox-Unchecked_5: -1189547053716559641
+      Settings-Checkbox-Unchecked_6: 4881418310430615966
+      Settings-Checkbox-Unchecked_7: 1846212108690981773
+      Settings-Checkbox-Unchecked_8: 213484506173087252
+      Settings-Checkbox-Unchecked_9: 4190353736091983081
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,97 @@
+[
+  {
+    "path": "Assets/Scenes/Mobile/MobileEntry.unity",
+    "before": "b500f0255fc4a860df498001f90b1c56d64bd4fe2062c5c9a781f855ecc5e4b1",
+    "after": "766e78f6a1a9cc1fd743479da96a4a9c2f0a05e114fbdf8693e406b090da1d0c"
+  },
+  {
+    "path": "Assets/Scenes/Mobile/KhuTapDich.unity",
+    "before": "a13a51d7d7cedce3452ca72840e3b06133cf43c8af72e6725217a93966995f06",
+    "after": "810601d615bb4126e35db42b7709f171ca76ddbd5821390a2aa66c8f9e866438"
+  },
+  {
+    "path": "Assets/Resources/Mobile/UI/Equipment/EquipmentPageTemplate.prefab",
+    "before": "e06f9cd40d02afd4e62701c828de8714ce943618cc5ba7071c223f07727d6280",
+    "after": "4bf282ef7a548f596637c8f4cc92ad5abbd6204fdc2ba2709521b0c1cedbcfff"
+  },
+  {
+    "path": "Assets/Resources/Mobile/UI/Crystals/CrystalPageTemplate.prefab",
+    "before": "b50605e1972b73cfc6fb2cf673c2bf79041d1bc0c76f12a369ebd423b32a7f0b",
+    "after": "200ae29a9358889b1af7c537787488fc914c5253e8a50d78ff9a4fa28e6ea489"
+  },
+  {
+    "path": "Assets/Resources/Mobile/UI/Mail/MailPanel.prefab",
+    "before": "813c56480f18178555b64eda302efe5a3f54c6d5f630e8cd7e5f89ca2f864d88",
+    "after": "0c2146448bd7e6f08b48ad95330257b277454713585a8f6e7de3afcfecfb4053"
+  },
+  {
+    "path": "Assets/Resources/Mobile/UI/Shop/ShopPanel.prefab",
+    "before": "557e07126b816076589d8fac72d51fc950b0441b4ceb83da0ec8379027375ede",
+    "after": "40d75cca238d4ec774dfed084f5bae93bde1a9714e4ec813ad3bf0fb68a47285"
+  },
+  {
+    "path": "Assets/Resources/Mobile/UI/Mentorship/MentorshipPanel.prefab",
+    "before": "e538d1f580ccd699a5f56f002bbadd38e00ca2ddbdfa011f617aa7e184b1692c",
+    "after": "c6e8c8088c5be7795c3eb0ac38e29c56aaf8f7ca91f6843a533321cd2f508ebe"
+  },
+  {
+    "path": "Assets/Resources/Mobile/UI/Settings/SettingsPanel.prefab",
+    "before": "e12c3aa171229c5ed7508ff83fb100a088f7796327aea1fec738ac0e3ee9c612",
+    "after": "fb04a7d473925ded31ba15366019e498707b779ac3b8a96a5e8a53808d8a88df"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileEntry.cs",
+    "before": "3031b79b6594dcbddc3060bb854d0e7a72408b0d3a7f50ea6f6765a662252881",
+    "after": "76610a8edc7c2b7c41e0c127afe2dcc6fe4ae64e039a59d18fa88491243607a9"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileGameMenus.Mentorship.cs",
+    "before": "f0d0875bc8b0bb42a356e815f89eea4a7062b5bed0f70c44f5e886b717a80924",
+    "after": "1efb2b4889ce2a4a95ebaf7af352658c5fd791ab39d0fdaedbdd33c34c871d7b"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileGameMenus.NativeInventory.cs",
+    "before": "bb92433b0d07c3d2dd3e1063af89a497baa253aaec829e6265b5697d5d95f468",
+    "after": "0a2a8811fa0a41d8589277c2bbacb1c9e8eb5e3493349750b9f4a108a6c1c5b3"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileGameMenus.SceneScreens.cs",
+    "before": "2d157894d22f7a1c537b32fd08e8cc90d813cf1d5f450920b01df6d4c5b7ead6",
+    "after": "77742c07b1d23096310436de9d37f38806e0696c511e893038be5d93fed2e6fc"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileGameMenus.Settings.cs",
+    "before": "1847ed53efdf2e082c22486f54fa9ced4da761c0fa80af5ff6d455210f799f7a",
+    "after": "26872bbc6a0c70d87c1c19403b925f8afbb2ec17d228020d03718a36f2fd8fea"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileSafeArea.cs",
+    "before": null,
+    "after": "9ddc1871d560aa1b173d94c27422ef52784f95461aff8c800a7cefd4bc80a76c"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileSafeArea.cs.meta",
+    "before": null,
+    "after": "2961ca125c419507cbadac549f67fd2d050387ee6b4d044d506a6554c0c0a75e"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileServantArea.cs",
+    "before": "49467db32a4058d89cbbc80342e226db9e05b6a390972b6361d9c402f8a6f852",
+    "after": "639575316213ecb9f709a0214a929b9c95239a4d4d2de62cdfec31a0b3ff6ef7"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileUILayout.cs",
+    "before": "135cfaa5eba64d921a00b21c6005bb9d9de9f4602fdbd5b19363eebd809c88b8",
+    "after": "ece02bb9d64900cfc136e67347cc33774aebf6225448ec77d9b890da12824b68"
+  },
+  {
+    "path": "Assets/Cultivation/Scripts/MobileUIPanelMotion.cs",
+    "before": "2896c173fa6054d2b6933128f2323154118c9253079e246114264851ab622908",
+    "after": "adc16dd1c5e67746262328307f701894023639663d9035fd2cda3766040fc8ad"
+  },
+  {
+    "path": "GAME_RULES.md",
+    "before": "d7cb6cf36c275c9136205c913a51e4426247e051c745b55790e2e7b38ddab4ac",
+    "after": "353ab9e5c5e7d999070ac984a836c6f320f365a02940820f1b2974fcbbef9c90"
+  }
+]

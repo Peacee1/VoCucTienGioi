@@ -1,0 +1,3554 @@
+{
+    "images": [
+        {
+            "name": "Mail Scene UI",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 978.86669921875,
+                "y": 2118.367919921875
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.6200000047683716
+            }
+        },
+        {
+            "name": "Background",
+            "texture": "Mail-Panel",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 398.0,
+                "y": 792.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0283203125,
+                "y": 0.015625,
+                "width": 0.943359375,
+                "height": 0.9772135615348816
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Title",
+            "texture": "Mail-Title",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 322.0,
+                "y": 48.503517150878906
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.025782689452171326,
+                "y": 0.3038673996925354,
+                "width": 0.9479742050170898,
+                "height": 0.42817679047584534
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Close",
+            "texture": "Settings-Close",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 34.0,
+                "y": 34.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.10765550285577774,
+                "y": 0.12200956791639328,
+                "width": 0.7687400579452515,
+                "height": 0.7655502557754517
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Viewport",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 354.0,
+                "y": 550.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            }
+        },
+        {
+            "name": "Row 0",
+            "texture": "Mail-Row-Unread",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 354.0,
+                "y": 100.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.034069981426000595,
+                "y": 0.14917127788066864,
+                "width": 0.9318600296974182,
+                "height": 0.7486187815666199
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Envelope",
+            "texture": "Mail-Envelope-Unread",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.11084719002246857,
+                "y": 0.10353130102157593,
+                "width": 0.7751385569572449,
+                "height": 0.8001605272293091
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Unread",
+            "texture": "Notification-Dot",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 13.0,
+                "y": 13.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.3014354109764099,
+                "y": 0.30622008442878723,
+                "width": 0.3883572518825531,
+                "height": 0.39234450459480286
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Row 1",
+            "texture": "Mail-Row-Unread",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 354.0,
+                "y": 100.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.034069981426000595,
+                "y": 0.14917127788066864,
+                "width": 0.9318600296974182,
+                "height": 0.7486187815666199
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Envelope",
+            "texture": "Mail-Envelope-Unread",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.11084719002246857,
+                "y": 0.10353130102157593,
+                "width": 0.7751385569572449,
+                "height": 0.8001605272293091
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Unread",
+            "texture": "Notification-Dot",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 13.0,
+                "y": 13.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.3014354109764099,
+                "y": 0.30622008442878723,
+                "width": 0.3883572518825531,
+                "height": 0.39234450459480286
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Row 2",
+            "texture": "Mail-Row-Unread",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 354.0,
+                "y": 100.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.034069981426000595,
+                "y": 0.14917127788066864,
+                "width": 0.9318600296974182,
+                "height": 0.7486187815666199
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Envelope",
+            "texture": "Mail-Envelope-Unread",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.11084719002246857,
+                "y": 0.10353130102157593,
+                "width": 0.7751385569572449,
+                "height": 0.8001605272293091
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Unread",
+            "texture": "Notification-Dot",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 13.0,
+                "y": 13.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.3014354109764099,
+                "y": 0.30622008442878723,
+                "width": 0.3883572518825531,
+                "height": 0.39234450459480286
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Row 3",
+            "texture": "Mail-Row-Unread",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 354.0,
+                "y": 100.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.034069981426000595,
+                "y": 0.14917127788066864,
+                "width": 0.9318600296974182,
+                "height": 0.7486187815666199
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Envelope",
+            "texture": "Mail-Envelope-Unread",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.11084719002246857,
+                "y": 0.10353130102157593,
+                "width": 0.7751385569572449,
+                "height": 0.8001605272293091
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Unread",
+            "texture": "Notification-Dot",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 13.0,
+                "y": 13.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.3014354109764099,
+                "y": 0.30622008442878723,
+                "width": 0.3883572518825531,
+                "height": 0.39234450459480286
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Row 4",
+            "texture": "Mail-Row-Unread",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 354.0,
+                "y": 100.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.034069981426000595,
+                "y": 0.14917127788066864,
+                "width": 0.9318600296974182,
+                "height": 0.7486187815666199
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Envelope",
+            "texture": "Mail-Envelope-Unread",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.11084719002246857,
+                "y": 0.10353130102157593,
+                "width": 0.7751385569572449,
+                "height": 0.8001605272293091
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Unread",
+            "texture": "Notification-Dot",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 13.0,
+                "y": 13.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.3014354109764099,
+                "y": 0.30622008442878723,
+                "width": 0.3883572518825531,
+                "height": 0.39234450459480286
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Row 5",
+            "texture": "Mail-Row-Unread",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 354.0,
+                "y": 100.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.034069981426000595,
+                "y": 0.14917127788066864,
+                "width": 0.9318600296974182,
+                "height": 0.7486187815666199
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Envelope",
+            "texture": "Mail-Envelope-Unread",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.11084719002246857,
+                "y": 0.10353130102157593,
+                "width": 0.7751385569572449,
+                "height": 0.8001605272293091
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Unread",
+            "texture": "Notification-Dot",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 13.0,
+                "y": 13.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.3014354109764099,
+                "y": 0.30622008442878723,
+                "width": 0.3883572518825531,
+                "height": 0.39234450459480286
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Row 6",
+            "texture": "Mail-Row-Unread",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 354.0,
+                "y": 100.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.034069981426000595,
+                "y": 0.14917127788066864,
+                "width": 0.9318600296974182,
+                "height": 0.7486187815666199
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Envelope",
+            "texture": "Mail-Envelope-Unread",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.11084719002246857,
+                "y": 0.10353130102157593,
+                "width": 0.7751385569572449,
+                "height": 0.8001605272293091
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Unread",
+            "texture": "Notification-Dot",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 13.0,
+                "y": 13.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.3014354109764099,
+                "y": 0.30622008442878723,
+                "width": 0.3883572518825531,
+                "height": 0.39234450459480286
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Row 7",
+            "texture": "Mail-Row-Unread",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 354.0,
+                "y": 100.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.034069981426000595,
+                "y": 0.14917127788066864,
+                "width": 0.9318600296974182,
+                "height": 0.7486187815666199
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Envelope",
+            "texture": "Mail-Envelope-Unread",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.11084719002246857,
+                "y": 0.10353130102157593,
+                "width": 0.7751385569572449,
+                "height": 0.8001605272293091
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Unread",
+            "texture": "Notification-Dot",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 13.0,
+                "y": 13.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.3014354109764099,
+                "y": 0.30622008442878723,
+                "width": 0.3883572518825531,
+                "height": 0.39234450459480286
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Row 8",
+            "texture": "Mail-Row-Unread",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 354.0,
+                "y": 100.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.034069981426000595,
+                "y": 0.14917127788066864,
+                "width": 0.9318600296974182,
+                "height": 0.7486187815666199
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Envelope",
+            "texture": "Mail-Envelope-Unread",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.11084719002246857,
+                "y": 0.10353130102157593,
+                "width": 0.7751385569572449,
+                "height": 0.8001605272293091
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Unread",
+            "texture": "Notification-Dot",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 13.0,
+                "y": 13.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.3014354109764099,
+                "y": 0.30622008442878723,
+                "width": 0.3883572518825531,
+                "height": 0.39234450459480286
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Row 9",
+            "texture": "Mail-Row-Unread",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 354.0,
+                "y": 100.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.034069981426000595,
+                "y": 0.14917127788066864,
+                "width": 0.9318600296974182,
+                "height": 0.7486187815666199
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Envelope",
+            "texture": "Mail-Envelope-Unread",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.11084719002246857,
+                "y": 0.10353130102157593,
+                "width": 0.7751385569572449,
+                "height": 0.8001605272293091
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Unread",
+            "texture": "Notification-Dot",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 13.0,
+                "y": 13.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.3014354109764099,
+                "y": 0.30622008442878723,
+                "width": 0.3883572518825531,
+                "height": 0.39234450459480286
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Previous",
+            "texture": "Button-Previous",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 72.0,
+                "y": 27.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.12249761819839478,
+                "y": 0.2002670168876648,
+                "width": 0.7550047636032104,
+                "height": 0.6088117361068726
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Next",
+            "texture": "Button-Next",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 72.0,
+                "y": 27.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.12333333492279053,
+                "y": 0.20160213112831116,
+                "width": 0.7538095116615295,
+                "height": 0.6088117361068726
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Claim All",
+            "texture": "Mail-Claim-All",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 148.0,
+                "y": 34.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.028545118868350983,
+                "y": 0.18922652304172516,
+                "width": 0.9410681128501892,
+                "height": 0.6215469837188721
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Delete Read",
+            "texture": "Mail-Delete-Read",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 148.0,
+                "y": 34.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.027163904160261154,
+                "y": 0.19060774147510529,
+                "width": 0.9452117681503296,
+                "height": 0.6201657652854919
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Divider",
+            "texture": "Mail-Divider",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 350.0,
+                "y": 2.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.020718231797218323,
+                "y": 0.4558010995388031,
+                "width": 0.9581031203269958,
+                "height": 0.08977900445461273
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Viewport",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 350.0,
+                "y": 552.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 0.0,
+                "g": 0.0,
+                "b": 0.0,
+                "a": 0.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Icon",
+            "texture": "NULL",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 60.0,
+                "y": 60.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 1.0,
+                "height": 1.0
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Back",
+            "texture": "Filter-Normal",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 106.0,
+                "y": 35.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.06695778667926788,
+                "y": 0.16644823551177979,
+                "width": 0.8665696382522583,
+                "height": 0.6920052170753479
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Claim",
+            "texture": "Filter-Normal",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 106.0,
+                "y": 35.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.06695778667926788,
+                "y": 0.16644823551177979,
+                "width": 0.8665696382522583,
+                "height": 0.6920052170753479
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Delete",
+            "texture": "Filter-Normal",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 106.0,
+                "y": 35.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.06695778667926788,
+                "y": 0.16644823551177979,
+                "width": 0.8665696382522583,
+                "height": 0.6920052170753479
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Accept",
+            "texture": "Filter-Normal",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 112.0,
+                "y": 34.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.06695778667926788,
+                "y": 0.16644823551177979,
+                "width": 0.8665696382522583,
+                "height": 0.6920052170753479
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        },
+        {
+            "name": "Reject",
+            "texture": "Filter-Normal",
+            "scene": "Assets/Scenes/Mobile/KhuTapDich.unity",
+            "material": "Default UI Material",
+            "enabled": true,
+            "active": false,
+            "size": {
+                "x": 112.0,
+                "y": 34.0
+            },
+            "uv": {
+                "serializedVersion": "2",
+                "x": 0.06695778667926788,
+                "y": 0.16644823551177979,
+                "width": 0.8665696382522583,
+                "height": 0.6920052170753479
+            },
+            "color": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+            }
+        }
+    ]
+}
