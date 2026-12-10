@@ -48,7 +48,6 @@ public sealed class MobileSpiritBeastHall : MonoBehaviour
     private readonly RawImage[] orbitImages = new RawImage[4];
     private readonly GiaoLongSwordPortrait[] orbitPreviews = new GiaoLongSwordPortrait[4];
 
-    private GameObject dragonTapArea;
 
     private void SelectOrbitSword(SpiritSwordAura prefab, bool dragonFormation)
     {
@@ -243,20 +242,6 @@ public sealed class MobileSpiritBeastHall : MonoBehaviour
         Species entry = species[index];
         bool dragonSelected = entry.shardKey == "shardGiaoLong";
         SelectOrbitSword(entry.swordAuraPrefab, dragonSelected);
-        if (dragonSelected && !dragonTapArea)
-        {
-            dragonTapArea = new GameObject("Chạm Giao Long", typeof(RectTransform), typeof(Image), typeof(Button));
-            var hit = (RectTransform)dragonTapArea.transform;
-            hit.SetParent(hero.rectTransform,false);
-            hit.anchorMin = Vector2.zero;
-            hit.anchorMax = Vector2.one;
-            hit.offsetMin = hit.offsetMax = Vector2.zero;
-            dragonTapArea.GetComponent<Image>().color = Color.clear;
-            var tap = dragonTapArea.GetComponent<Button>();
-            tap.transition = Selectable.Transition.None;
-            tap.onClick.AddListener(LaunchDragonSwords);
-        }
-        if (dragonTapArea) dragonTapArea.SetActive(dragonSelected);
         title.text = entry.beastName;
         hero.sprite = entry.portrait;
         bool showRig = entry.shardKey == "shardGiaoLong" && giaoLongPrefab;
@@ -265,6 +250,7 @@ public sealed class MobileSpiritBeastHall : MonoBehaviour
             giaoLongRig = Instantiate(giaoLongPrefab, hero.rectTransform, false);
             dragon = giaoLongRig.GetComponent<GiaoLongPortraitRig>();
             dragonWater = GiaoLongWaterGraphic.Attach(giaoLongRig, false);
+            dragonWater.Pressed += LaunchDragonSwords;
         }
         if (giaoLongRig) giaoLongRig.gameObject.SetActive(showRig);
         bool showBird = entry.shardKey == "shardCuuTieuThanhLoan" && thanhLoanPrefab;
@@ -276,7 +262,6 @@ public sealed class MobileSpiritBeastHall : MonoBehaviour
         if (entry.firePrefab && !thietDan) thietDan = Instantiate(entry.firePrefab, hero.rectTransform, false);
         if (thietDan) thietDan.gameObject.SetActive(entry.firePrefab != null);
         hero.enabled = !showRig && !showBird && !showFox && !entry.firePrefab;
-        if (dragonSelected) dragonTapArea.transform.SetAsLastSibling();
         fragment.gameObject.SetActive(!entry.previewOnly);
         progress.gameObject.SetActive(!entry.previewOnly);
         swordButton.gameObject.SetActive(!entry.previewOnly);
