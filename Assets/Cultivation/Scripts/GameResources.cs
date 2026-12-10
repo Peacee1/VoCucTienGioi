@@ -12,6 +12,11 @@ public static class GameResources
         int split = key.LastIndexOf('/');
         switch (split < 0 ? "" : key.Substring(0, split))
         {
+            case "Mobile/Expedition/Mounts":
+                if (typeof(T) == typeof(Shader)) return "ToaKy/Shaders/LichLuyen/" + key.Substring(split + 1);
+                if (typeof(T) == typeof(Material)) return "ToaKy/Materials/LichLuyen/" + key.Substring(split + 1);
+                if (typeof(T) == typeof(GameObject)) return "ToaKy/Prefabs/LichLuyen/" + key.Substring(split + 1);
+                return "ToaKy/Sprites/LichLuyen/" + key.Substring(split + 1);
             case "Mobile/Items":
                 return "VatPham/Data/" + key.Substring(split + 1);
             case "Mobile/UI":
@@ -49,6 +54,11 @@ public static class GameResources
                 if (typeof(T) == typeof(Shader)) return "SuDo/Shaders/" + key.Substring(split + 1);
                 if (typeof(T) == typeof(Material)) return "SuDo/Materials/" + key.Substring(split + 1);
                 return "SuDo/Sprites/" + key.Substring(split + 1);
+            case "Mobile/UI/Mounts":
+                if (typeof(T) == typeof(Shader)) return "ToaKy/Shaders/" + key.Substring(split + 1);
+                if (typeof(T) == typeof(GameObject)) return "ToaKy/Prefabs/" + key.Substring(split + 1);
+                if (key == "Mobile/UI/Mounts/MountSets" || key == "Mobile/UI/Mounts/WaterPalaceArt") return "ToaKy/Data/" + key.Substring(split + 1);
+                return "ToaKy/Sprites/" + key.Substring(split + 1);
             case "Mobile/UI/Portraits":
                 return "VatPham/Sprites/Icons/" + key.Substring(split + 1);
             case "Mobile/UI/Quests":

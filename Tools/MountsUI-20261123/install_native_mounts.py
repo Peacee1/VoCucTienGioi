@@ -66,12 +66,12 @@ def scroll(name,parent,x,y,w,h):
  v=copy.deepcopy(scroll_template);v.update(m_Content={'fileID':content},m_Horizontal=0,m_Vertical=1,m_MovementType=2,m_Elasticity=.1,m_Inertia=1,m_DecelerationRate=.135,m_ScrollSensitivity=30,m_Viewport={'fileID':rid},m_HorizontalScrollbar={'fileID':0},m_VerticalScrollbar={'fileID':0},m_OnValueChanged={'m_PersistentCalls':{'m_Calls':[]}});comp(rid,114,'MonoBehaviour',v);return rid,content
 
 inv=lambda n:'Assets/Resources/TuiDo/Sprites/'+n+'.png'
-cardpath='Assets/Resources/Mobile/UI/Mounts/Mount-Set-Card.png'
+cardpath='Assets/Resources/ToaKy/Sprites/Mount-Set-Card.png'
 def aratio(path):
  im=Image.open(path).convert('RGBA');l,t,r,b=im.getchannel('A').point(lambda a:255 if a>24 else 0).getbbox();return (r-l)/(b-t)
 rootid=rect('Mount Browser',0,0,0,430,932);stretch(rootid)
 viewport,content=scroll('Viewport',rootid,16,-130,398,600)
-sets=json.loads(Path('Assets/Resources/Mobile/UI/Mounts/MountSets.json').read_text(encoding='utf-8'))['sets']
+sets=json.loads(Path('Assets/Resources/ToaKy/Data/MountSets.json').read_text(encoding='utf-8'))['sets']
 for setinfo in sets:
  sid=setinfo['id'];card=rect('Set '+str(sid),content,0,-sid*400,398,398/aratio(cardpath));art(card,cardpath)
  label('Name',card,setinfo['name'],16,-12,366,26,18)
@@ -90,7 +90,7 @@ icon=rect('Icon',inspector,16,-20,66,66);art(icon,'Assets/Resources/Shared/Culti
 label('Name',inspector,'Chọn linh thú để xem chỉ số',96,-12,284,26,17)
 label('Stars',inspector,'',96,-41,284,22,13)
 label('Stats',inspector,'Bấm một linh thú trong từng bộ phía trên.',96,-67,282,73,12,color=(.62,.87,.8))
-prefab=Path('Assets/Resources/Mobile/UI/Mounts/MountBrowser.prefab');prefab.write_text('%YAML 1.1\n%TAG !u! tag:unity3d.com,2011:\n'+''.join('--- !u!'+str(kind[k])+' &'+str(k)+'\n'+yaml.safe_dump(d,sort_keys=False,allow_unicode=True) for k,d in new.items()),encoding='utf-8');Path(str(prefab)+'.meta').write_text('fileFormatVersion: 2\nguid: '+uuid.uuid4().hex+'\nPrefabImporter:\n  externalObjects: {}\n')
+prefab=Path('Assets/Resources/ToaKy/Prefabs/MountBrowser.prefab');prefab.write_text('%YAML 1.1\n%TAG !u! tag:unity3d.com,2011:\n'+''.join('--- !u!'+str(kind[k])+' &'+str(k)+'\n'+yaml.safe_dump(d,sort_keys=False,allow_unicode=True) for k,d in new.items()),encoding='utf-8');Path(str(prefab)+'.meta').write_text('fileFormatVersion: 2\nguid: '+uuid.uuid4().hex+'\nPrefabImporter:\n  externalObjects: {}\n')
 mountgo=next(k for k,d in docs.items() if d.get('GameObject',{}).get('m_Name')=='Mounts');mountrt=docs[mountgo]['GameObject']['m_Component'][0]['component']['fileID'];layout=next(c['fileID'] for c in docs[mountrt]['RectTransform']['m_Children'] if docs[docs[c['fileID']]['RectTransform']['m_GameObject']['fileID']]['GameObject']['m_Name']=='Layout')
 new[rootid]['RectTransform']['m_Father']={'fileID':layout};docs[layout]['RectTransform']['m_Children'].append({'fileID':rootid});blocks[indices[layout]]='--- !u!224 &'+str(layout)+'\n'+yaml.safe_dump(docs[layout],sort_keys=False,allow_unicode=True)
 for child in docs[layout]['RectTransform']['m_Children']:

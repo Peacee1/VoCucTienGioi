@@ -313,8 +313,8 @@ Assets/
 
 ## Bộ tọa kỵ mobile — 23/11/2026
 
-- Tab Tọa Kỵ dùng Layout/Mount Browser; prefab Resources/Mobile/UI/Mounts/MountBrowser.prefab. Khung Mount-Set-Card.png gen mới hoàn toàn, không dùng bản bị thủng làm ref. Lòng khung kín; chỉ ngoài viền trong suốt. Giữ tỷ lệ crop của hình, không ép khung.
-- Danh mục cấu hình Resources/Mobile/UI/Mounts/MountSets.json đối chiếu web: 0 Tứ Đại Thần Thú, 1 Linh Thú Dị Giới, 2 Tứ Linh Hư Không, 3 Tứ Linh Cổ Mộc, 4 Tứ Linh Tinh Hải. Mỗi bộ đúng 4 linh thú với tên, image, description; không dùng tên tạm Bộ 4/Bộ 5 hoặc Thái Linh Hư Không.
+- Tab Tọa Kỵ dùng Layout/Mount Browser; prefab Resources/ToaKy/Prefabs/MountBrowser.prefab. Khung Mount-Set-Card.png gen mới hoàn toàn, không dùng bản bị thủng làm ref. Lòng khung kín; chỉ ngoài viền trong suốt. Giữ tỷ lệ crop của hình, không ép khung.
+- Danh mục cấu hình Resources/ToaKy/Data/MountSets.json đối chiếu web: 0 Tứ Đại Thần Thú, 1 Linh Thú Dị Giới, 2 Tứ Linh Hư Không, 3 Tứ Linh Cổ Mộc, 4 Tứ Linh Tinh Hải. Mỗi bộ đúng 4 linh thú với tên, image, description; không dùng tên tạm Bộ 4/Bộ 5 hoặc Thái Linh Hư Không.
 - Dữ liệu sao đọc gear.mounts cho bộ 0 và gear.extraMounts[(setId-1)*4+member] cho 4 bộ sau. Hiển thị tối đa 5 sao; từng con chưa có làm xám. Trang bị cả bộ qua API equipment/equip-mount/setId, cần ít nhất một linh thú sở hữu; không trang bị hoặc ghi sao riêng ở client.
 - Năm khung bộ cuộn dọc, mỗi khung lưới 2x2; chọn con nào thì ảnh/chỉ số hiện ở Inspector cố định bên dưới. Giữ nguyên thứ tự bộ và thành viên theo web, không thay ID khi đổi thứ tự hiển thị. Không phân trang 12 hàng kiểu danh sách cũ.
 - Mọi ô, nút, chữ đều sẵn trong scene/prefab để sửa trong Editor. Khi Play chỉ bind dữ liệu/sự kiện; không sinh UI. Danh mục và kiểm tra nguồn web: Tools/MountsUI-20261123.

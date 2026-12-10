@@ -8,7 +8,7 @@ using UnityEngine.U2D.Animation;
 
 internal static class GhostBoatSkinInstaller
 {
-    private const string Folder = "Assets/Resources/Mobile/Expedition/Mounts/";
+    private const string Folder = "Assets/Resources/ToaKy/Sprites/LichLuyen/";
     private const int Joints = 5;
     private static readonly Vector2[] TasselPivots = {new(.172f,.36f), new(.5f,.16f), new(.828f,.36f)};
     private static readonly float[] PivotX = { .295f, .248f, .200f, .151f, .103f };
@@ -66,7 +66,7 @@ internal static class GhostBoatSkinInstaller
         provider.Apply();
         importer.SaveAndReimport();
 
-        string path = Folder + "GhostBoat.prefab";
+        string path = "Assets/Resources/ToaKy/Prefabs/LichLuyen/GhostBoat.prefab";
         var prefab = PrefabUtility.LoadPrefabContents(path);
         try
         {
