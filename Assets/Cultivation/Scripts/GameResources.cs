@@ -25,6 +25,8 @@ public static class GameResources
                 if (typeof(T) == typeof(Shader)) return "HuyenTinh/Shaders/JadeObservatory/" + key.Substring(split + 1);
                 if (typeof(T) == typeof(Material)) return "HuyenTinh/Materials/JadeObservatory/" + key.Substring(split + 1);
                 return "HuyenTinh/Sprites/JadeObservatory/" + key.Substring(split + 1);
+            case "Mobile/UI/Enhancement":
+                return "CuongHoa/Sprites/" + key.Substring(split + 1);
             case "Mobile/UI/Mail":
                 if (typeof(T) == typeof(GameObject)) return "Thu/Prefabs/" + key.Substring(split + 1);
                 return "Thu/Sprites/" + key.Substring(split + 1);
