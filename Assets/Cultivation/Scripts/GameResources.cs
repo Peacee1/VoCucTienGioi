@@ -12,6 +12,9 @@ public static class GameResources
         int split = key.LastIndexOf('/');
         switch (split < 0 ? "" : key.Substring(0, split))
         {
+            case "Mobile/UI/Chat":
+                if (typeof(T) == typeof(GameObject)) return "TroChuyen/Prefabs/" + key.Substring(split + 1);
+                return "TroChuyen/Sprites/" + key.Substring(split + 1);
             case "Mobile/UI/Mail":
                 if (typeof(T) == typeof(GameObject)) return "Thu/Prefabs/" + key.Substring(split + 1);
                 return "Thu/Sprites/" + key.Substring(split + 1);
