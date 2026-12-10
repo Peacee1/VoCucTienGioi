@@ -65,10 +65,11 @@ public sealed class MobileSpiritBeastHall : MonoBehaviour
         orbitImage = host.GetComponent<RawImage>();
         orbitImage.raycastTarget = false;
         orbitPreview = host.AddComponent<GiaoLongSwordPortrait>();
-        orbitPreview.Initialize(prefab);
+        Rect area = hero.rectTransform.rect;
+        orbitPreview.Initialize(prefab, area.width / Mathf.Max(1f, area.height));
         orbitImage.texture = orbitPreview.Frame;
         orbitImage.enabled = orbitPreview.Frame != null;
-        orbitImage.rectTransform.pivot = orbitPreview.BladePivot;
+        orbitImage.rectTransform.pivot = new Vector2(.5f, .5f);
         AnimateOrbitSword();
     }
 
@@ -78,15 +79,12 @@ public sealed class MobileSpiritBeastHall : MonoBehaviour
         RectTransform stage = hero.rectTransform;
         Rect bounds = stage.rect;
         float t = Time.unscaledTime * (2f * Mathf.PI / 4.5f);
-        float x = Mathf.Cos(t), y = Mathf.Sin(t);
-        float rx = bounds.width * .39f, ry = bounds.height * .17f;
+        orbitPreview.FlyAround(t);
         var blade = orbitImage.rectTransform;
-        blade.position = stage.TransformPoint(bounds.center + new Vector2(rx * x, ry * y));
-        float height = bounds.height * .14f * orbitPreview.HeightScale * (1f - .12f * y);
-        blade.sizeDelta = new Vector2(height * orbitImage.texture.width / orbitImage.texture.height, height);
-        blade.localRotation = Quaternion.Euler(0f, 0f, Mathf.Atan2(ry * x, -rx * y) * Mathf.Rad2Deg - 90f);
+        blade.position = stage.TransformPoint(bounds.center);
+        blade.sizeDelta = bounds.size;
         int stageIndex = stage.GetSiblingIndex();
-        bool behind = y > 0f;
+        bool behind = Mathf.Sin(t) > 0f;
         if ((blade.GetSiblingIndex() < stageIndex) != behind)
             blade.SetSiblingIndex(stageIndex);
     }

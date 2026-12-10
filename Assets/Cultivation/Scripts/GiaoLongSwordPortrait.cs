@@ -11,14 +11,20 @@ public sealed class GiaoLongSwordPortrait : MonoBehaviour
     public Vector2 BladePivot { get; private set; } = new Vector2(.5f,.5f);
     SpiritSwordAura aura;
 
-    public void Initialize(SpiritSwordAura prefab)
+    private bool hasFlightPose;
+
+    public void Initialize(SpiritSwordAura prefab, float orbitAspect = 0f)
     {
         if (!prefab || Frame) return;
         stage = new GameObject("Giao Long portrait stage");
         stage.transform.position = new Vector3(-3000f, -3000f, 0f);
         aura = Instantiate(prefab, stage.transform, false);
         if (!aura || !aura.Blade) return;
-        aura.ShowPortraitTail();
+        bool orbit = orbitAspect > 0f;
+        if (orbit)
+            aura.transform.localScale *= ExpeditionPlayerVisual.SwordHeight / aura.Blade.sprite.bounds.size.y;
+        else
+            aura.ShowPortraitTail();
         var bounds = aura.Blade.bounds;
         foreach (var renderer in aura.GetComponentsInChildren<Renderer>())
             if (renderer.enabled && !(renderer is TrailRenderer)) bounds.Encapsulate(renderer.bounds);
@@ -27,14 +33,20 @@ public sealed class GiaoLongSwordPortrait : MonoBehaviour
         HeightScale = height / aura.Blade.bounds.size.y;
         var offset = aura.Blade.bounds.center - bounds.center;
         BladePivot = new Vector2(.5f + offset.x / (height * aspect), .5f + offset.y / height);
-        Frame = new RenderTexture(Mathf.CeilToInt(256 * aspect), 256, 24, RenderTextureFormat.ARGB32)
+        if (orbit)
+        {
+            height = ExpeditionPlayerVisual.SwordHeight / .14f;
+            aspect = orbitAspect;
+        }
+        int resolution = orbit ? 512 : 256;
+        Frame = new RenderTexture(Mathf.CeilToInt(resolution * aspect), resolution, 24, RenderTextureFormat.ARGB32)
         {
             name = "Phi kiếm Giao Long",
             filterMode = FilterMode.Bilinear
         };
         capture = new GameObject("Sword portrait camera").AddComponent<Camera>();
         capture.transform.SetParent(stage.transform, false);
-        capture.transform.position = bounds.center - Vector3.forward * (bounds.extents.z + 10f);
+        capture.transform.position = (orbit ? stage.transform.position : bounds.center) - Vector3.forward * (bounds.extents.z + 10f);
         capture.orthographic = true;
         capture.orthographicSize = height * .5f;
         capture.clearFlags = CameraClearFlags.SolidColor;
@@ -47,10 +59,22 @@ public sealed class GiaoLongSwordPortrait : MonoBehaviour
         stage.SetActive(isActiveAndEnabled);
     }
 
+    public void FlyAround(float phase)
+    {
+        float radiusY = capture.orthographicSize * .34f;
+        float radiusX = capture.orthographicSize * capture.aspect * .78f;
+        float x = Mathf.Cos(phase), y = Mathf.Sin(phase);
+        Vector3 point = stage.transform.position + new Vector3(radiusX * x, radiusY * y, 0f);
+        float angle = Mathf.Atan2(radiusY * x, -radiusX * y) * Mathf.Rad2Deg + 90f;
+        aura.SetPose(point, angle, 0, aura.Blade.sortingLayerID);
+        aura.UpdateFlightTrail(true, hasFlightPose);
+        hasFlightPose = true;
+    }
+
     void Update() { if (aura) aura.AnimateInkTail(); }
 
     void OnEnable() { if (stage) stage.SetActive(true); }
-    void OnDisable() { if (stage) stage.SetActive(false); }
+    void OnDisable() { hasFlightPose = false; if (stage) stage.SetActive(false); }
 
     void OnDestroy()
     {
