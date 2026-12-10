@@ -65,6 +65,12 @@ public static class GameResources
                 return "KyNang/Sprites/" + key.Substring(split + 1);
             case "Mobile/UI/Skills/Banners":
                 return "KyNang/Sprites/Banners/" + key.Substring(split + 1);
+            case "Mobile/UI/Titles":
+                if (key == "Mobile/UI/Titles/KimNguyenBao") return "DanhHieu/Sprites/" + key.Substring(split + 1);
+                return "DanhHieu/Prefabs/" + key.Substring(split + 1);
+            case "Shared/Cultivation":
+                if (key == "Shared/Cultivation/SectMasterTitle" || key == "Shared/Cultivation/Title-Beast-Mist" || key == "Shared/Cultivation/Title-Beast-Shockwave" || key == "Shared/Cultivation/Title-DiaMachChiTon" || key == "Shared/Cultivation/Title-KimDuyenChiTon" || key == "Shared/Cultivation/Title-LoiDaiVoSong" || key == "Shared/Cultivation/Title-ThienDuyenHoiTu" || key == "Shared/Cultivation/Title-VanThuChiTon" || key == "Shared/Cultivation/Title-Violet-Lightning" || key == "Shared/Cultivation/TitleLightning1" || key == "Shared/Cultivation/TitleLightning2" || key == "Shared/Cultivation/TitleLightning3") return "DanhHieu/Sprites/" + key.Substring(split + 1);
+                break;
             case "Shared/Cultivation/Equipment":
                 return "TrangBi/Sprites/" + key.Substring(split + 1);
         }

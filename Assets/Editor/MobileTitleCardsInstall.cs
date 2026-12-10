@@ -20,7 +20,7 @@ using System.IO;
  var icon=row.Find("Icon") as RectTransform;if(!icon)continue;
  foreach(string id in ids){
  var child=icon.Find(id) as RectTransform;
- if(!child){var prefab=AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Resources/Mobile/UI/Titles/"+id+".prefab");if(!prefab)return;child=((GameObject)PrefabUtility.InstantiatePrefab(prefab,icon)).GetComponent<RectTransform>();child.name=id;}
+ if(!child){var prefab=AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Resources/DanhHieu/Prefabs/"+id+".prefab");if(!prefab)return;child=((GameObject)PrefabUtility.InstantiatePrefab(prefab,icon)).GetComponent<RectTransform>();child.name=id;}
  child.anchorMin=child.anchorMax=child.pivot=new Vector2(.5f,.5f);child.anchoredPosition=Vector2.zero;
  // Prefab effects are authored around a 284-wide badge.
  child.localScale=Vector3.one*(icon.rect.width/284f);child.gameObject.SetActive(i<ids.Length&&id==ids[i]);

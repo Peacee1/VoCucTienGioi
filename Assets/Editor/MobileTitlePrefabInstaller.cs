@@ -14,7 +14,7 @@ static class MobileTitlePrefabInstaller
  {
   if(EditorApplication.isPlaying)return;
   var active=EditorSceneManager.GetActiveScene();if(active.isDirty){Debug.LogWarning("Lưu scene hiện tại trước khi gắn prefab danh hiệu.");return;}
-  string dir="Assets/Resources/Mobile/UI/Titles";Directory.CreateDirectory(dir);
+  string dir="Assets/Resources/DanhHieu/Prefabs";Directory.CreateDirectory(dir);
   string[] ids={"thien-duyen-hoi-tu","loi-dai-vo-song","van-thu-chi-ton","sect-master","kim-duyen-chi-ton"};
   string[] arts={"Title-ThienDuyenHoiTu","Title-LoiDaiVoSong","Title-VanThuChiTon","SectMasterTitle","Title-KimDuyenChiTon"};
   var prefabs=new GameObject[5];

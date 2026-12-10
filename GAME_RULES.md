@@ -224,7 +224,7 @@ Assets/
 
 - Ngoài sân tu luyện mobile: giữ sprite nhân vật, pháp trận dưới chân và linh khí tu luyện theo màu tông môn; ẩn cánh, tọa kỵ, pháp bảo, vòng pháp tắc sau lưng và danh hiệu. Phụ kiện hiển thị trong tab Nhân Vật.
 
-- Mỗi danh hiệu mobile là prefab riêng tại `Resources/Mobile/UI/Titles/<id>.prefab`, chứa sprite và toàn bộ FX con. `MobileTitlePrefabFx` chỉ animate các lớp có sẵn. Tab Nhân Vật giữ prefab instance dưới `Portrait stage/Equipped Title`; chỉ bật prefab của danh hiệu đang mặc. Sửa sprite/FX trong prefab để dùng thống nhất; không dựng FX lại bằng runtime script.
+- Mỗi danh hiệu mobile là prefab riêng tại `Resources/DanhHieu/Prefabs/<id>.prefab`, chứa sprite và toàn bộ FX con. `MobileTitlePrefabFx` chỉ animate các lớp có sẵn. Tab Nhân Vật giữ prefab instance dưới `Portrait stage/Equipped Title`; chỉ bật prefab của danh hiệu đang mặc. Sửa sprite/FX trong prefab để dùng thống nhất; không dựng FX lại bằng runtime script.
 
 - Cánh ở tab Nhân Vật mobile vỗ 3D quanh trục Y tại gốc từng cánh, hai bên đối xứng; mặc định biên độ 16 độ và chu kỳ 2,4 giây. Không co giãn scaleX hoặc lắc phẳng trục Z để giả vỗ cánh. Chỉnh các thông số trên MobilePortraitMotion trong scene.
 
