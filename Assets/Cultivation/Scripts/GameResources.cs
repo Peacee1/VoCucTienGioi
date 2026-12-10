@@ -15,6 +15,9 @@ public static class GameResources
             case "":
                 if (key == "RealmCatalog") return "CanhGioi/Data/" + key.Substring(split + 1);
                 break;
+            case "Mobile/Audio":
+                if (typeof(T) == typeof(AudioClip)) return "AmThanh/Audio/" + key.Substring(split + 1);
+                break;
             case "Mobile/Characters":
                 if (key == "Mobile/Characters/Generation-notes-MultiSect") return "NhanVat/Data/" + key.Substring(split + 1);
                 if (typeof(T) == typeof(GameObject)) return "NhanVat/Prefabs/" + key.Substring(split + 1);
