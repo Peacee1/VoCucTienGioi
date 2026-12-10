@@ -176,6 +176,9 @@ public static class GameResources
                 return "KyNang/Sprites/" + key.Substring(split + 1);
             case "Mobile/UI/Skills/Banners":
                 return "KyNang/Sprites/Banners/" + key.Substring(split + 1);
+            case "Mobile/UI/SpiritRoots":
+                if (key == "Mobile/UI/SpiritRoots/TuLinhThach") return "LinhCan/Sprites/TuLinhThach";
+                break;
             case "Mobile/UI/Taskbar":
                 if (key == "Mobile/UI/Taskbar/Taskbar-Background") return "GiaoDien/Sprites/Taskbar/" + key.Substring(split + 1);
                 if (typeof(T) == typeof(Shader)) return "GiaoDien/Shaders/Taskbar/" + key.Substring(split + 1);
