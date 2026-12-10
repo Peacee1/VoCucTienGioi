@@ -9,7 +9,7 @@ using System.IO;
  static MobileQuestPanelInstall(){MobileEditorMigrations.Register(Apply);}
  static void Apply(){
  if(!File.Exists(Flag)||EditorApplication.isPlayingOrWillChangePlaymode||EditorApplication.isCompiling||EditorApplication.isUpdating)return;
- const string path="Assets/Resources/Mobile/UI/Quests/Quest-Panel.png";
+ const string path="Assets/Resources/NhiemVu/Sprites/Quest-Panel.png";
  var texture=AssetDatabase.LoadAssetAtPath<Texture2D>(path);if(!texture)return;
  foreach(var home in Resources.FindObjectsOfTypeAll<RectTransform>()){
  if(!home||home.name!="Mobile Home UI"||!home.gameObject.scene.IsValid()||EditorSceneManager.IsPreviewScene(home.gameObject.scene))continue;
