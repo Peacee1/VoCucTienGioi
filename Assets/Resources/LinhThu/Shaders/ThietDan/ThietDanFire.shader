@@ -37,13 +37,16 @@ SubShader {
   return root * saturate((width-abs(p.x-bend))*5.5) * (1.0-smoothstep(.91,1.0,h));
  }
  // Return coverage and heat separately so flame tips can extend into transparent pixels.
- float3 blaze(float2 uv, float2 origin, float2 size, float seed, float t) {
+ float3 blaze(float2 uv, float2 origin, float2 size, float seed, float t, float slope) {
   float2 p = (uv-origin)/size;
+  // Bow the root around the ankle, or slant it along the tail tip.
+  p.y -= .21*p.x*p.x + slope*p.x;
   if (abs(p.x)>1.6 || p.y<-.14 || p.y>1.65) return 0;
   float a = tongue(float2((p.x+.46)*2.1,p.y/.80),t,seed,-.48);
   float b = tongue(float2((p.x-.06)*1.85,p.y),t,seed+2.1,.32);
   float c = tongue(float2((p.x-.57)*2.8,p.y/.69),t,seed+4.3,.58);
-  float flame = max(a,max(b,c));
+  float baseWidth = length(float2(p.x/.82, (p.y-.16)/.24));
+  float flame = max(1-smoothstep(.78,1,baseWidth),max(a,max(b,c)));
   float clock = t*.91+seed;
   float life = frac(clock);
   float2 spark = float2(.50*sin(floor(clock)*2.7+seed)+.17*sin(life*5+seed),.62+.95*life);
@@ -72,16 +75,25 @@ SubShader {
    half glow = saturate(max(tuft,cuffs) * (.16 + .12 * wave + pulse * .2));
    col.rgb = lerp(col.rgb, half3(1,.75,.36),glow);
    float scale = 1.0+.16*pulse;
-   float3 fire = blaze(fireUV,float2(.168,.715),float2(.115,.218)*scale,.8,t);
-   fire = max(fire,blaze(fireUV,float2(.217,.105),float2(.064,.160)*scale,2.2,t));
-   fire = max(fire,blaze(fireUV,float2(.391,.100),float2(.059,.114)*scale,4.8,t));
-   fire = max(fire,blaze(fireUV,float2(.572,.104),float2(.071,.151)*scale,1.5,t));
-   fire = max(fire,blaze(fireUV,float2(.765,.103),float2(.073,.146)*scale,3.6,t));
+   float3 fire = blaze(fireUV,float2(.136,.684),float2(.070,.155)*scale,.8,t,.43);
+   fire = max(fire,blaze(fireUV,float2(.217,.105),float2(.064,.160)*scale,2.2,t,0));
+   fire = max(fire,blaze(fireUV,float2(.391,.100),float2(.059,.114)*scale,4.8,t,0));
+   fire = max(fire,blaze(fireUV,float2(.572,.104),float2(.071,.151)*scale,1.5,t,0));
+   fire = max(fire,blaze(fireUV,float2(.765,.103),float2(.073,.146)*scale,3.6,t,0));
    half alpha = saturate(max(fire.x,fire.z));
    half3 hot = lerp(half3(1,.30,.075),half3(1,.83,.36),saturate(fire.y*1.9+fire.z));
    hot = lerp(hot,half3(1,.97,.80),smoothstep(.52,.94,fire.y));
+   // A single nested flame sits between the horns. Both silhouettes sway together.
+   float2 crown = (fireUV-float2(.797,.640))/(float2(.034,.098)*scale);
+   if (abs(crown.x)<1.4 && crown.y>-.15 && crown.y<1.25) {
+    float outer = tongue(crown,t,3.2,.20);
+    float core = tongue(float2(crown.x*2.35,(crown.y-.025)*1.98),t,3.2,.20);
+    half3 crimson = lerp(half3(.62,.08,.10),half3(.95,.25,.22),saturate(1-crown.y));
+    hot = lerp(crimson,half3(1,.98,.94),core);
+    alpha = max(outer,core);
+   }
    half combined = alpha + col.a*(1-alpha);
-   col.rgb = (col.rgb*col.a + hot*alpha*(1-col.a))/max(combined,.0001);
+   col.rgb = (hot*alpha + col.rgb*col.a*(1-alpha))/max(combined,.0001);
    col.a = combined;
   }
   col *= i.color;
