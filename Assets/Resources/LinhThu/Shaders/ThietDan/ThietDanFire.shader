@@ -64,22 +64,13 @@ SubShader {
   float2 fireUV = uv;
   float tuft = (1 - smoothstep(.29, .38, uv.x)) * smoothstep(.58, .82, uv.y);
   float cuffs = smoothstep(.055, .11, uv.y) * (1 - smoothstep(.19, .255, uv.y));
-  // Anchor the split edges beside the ears, horns and shoulder. Only the exposed locks travel.
-  float crest = smoothstep(.85, .96, uv.y);
-  float sideLocks = (1 - smoothstep(.50, .62, uv.x)) * smoothstep(.55, .65, uv.y);
-  float rightTips = smoothstep(.89, .94, uv.x) * smoothstep(.62, .70, uv.y);
-  float maneTips = max(crest, max(sideLocks, rightTips));
-  float maneLayer = i.uv.w;
-  float heat = lerp(max(tuft, cuffs), maneTips, maneLayer);
   float wave = sin(6.4*t + 41*uv.x - 12*uv.y) + .42*sin(9.1*t - 63*uv.x - 14*uv.y);
-  float amplitude = maneLayer * heat * (1 + pulse * .75) * lerp(1, 2.6, maneLayer);
-  uv.x -= .0045 * amplitude * wave;
-  uv.y -= .0065 * amplitude * (.55 + .45*sin(t*7.3 - uv.y*17 + uv.x*38));
+  if (i.uv.w > .5) uv = (i.uv.xy - .5) * 1.06 + .5;
   fixed4 col = tex2D(_MainTex, saturate(uv)) + _TextureSampleAdd;
   col.a *= step(0, min(uv.x,uv.y)) * step(max(uv.x,uv.y),1);
-  half glow = saturate(heat * (.16 + .12 * wave + pulse * .2) * lerp(1, 1.6, maneLayer));
-  col.rgb = lerp(col.rgb, half3(1,.75,.36),glow);
-  if (maneLayer < .5) {
+  if (i.uv.w < .5) {
+   half glow = saturate(max(tuft,cuffs) * (.16 + .12 * wave + pulse * .2));
+   col.rgb = lerp(col.rgb, half3(1,.75,.36),glow);
    float scale = 1.0+.16*pulse;
    float3 fire = blaze(fireUV,float2(.164,.740),float2(.115,.218)*scale,.8,t);
    fire = max(fire,blaze(fireUV,float2(.217,.105),float2(.051,.160)*scale,2.2,t));
