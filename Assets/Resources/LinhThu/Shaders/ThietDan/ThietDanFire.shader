@@ -36,6 +36,12 @@ SubShader {
   float2 uv = (i.uv.xy - .5) * 1.06 + .5;
   float t = _Time.y;
   float pulse = saturate(i.uv.z);
+  // One breath every four seconds, strongest at the rib cage and pinned at the paws.
+  float breath = .5 - .5*cos(t*1.5707963);
+  float ribs = smoothstep(.23,.48,uv.x)*(1-smoothstep(.75,.94,uv.x))
+             * smoothstep(.26,.43,uv.y)*(1-smoothstep(.58,.76,uv.y));
+  uv.y -= .0042*breath*ribs;
+  uv.x -= .0018*breath*ribs;
   float tail = (1 - smoothstep(.18, .48, uv.x)) * smoothstep(.27, .46, uv.y);
   float travel = saturate((.46 - uv.x) * 1.6 + (uv.y - .43));
   float sway = sin(t * 1.7 - travel * 1.8);
