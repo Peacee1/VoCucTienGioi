@@ -61,7 +61,8 @@ public sealed partial class MobileGameMenus
   beasts.GetComponentInChildren<Text>(true).text="Linh Thú";
   beasts.onClick=new Button.ButtonClickedEvent();
   beasts.onClick.AddListener(()=>UnityEngine.SceneManagement.SceneManager.LoadScene(MobileSpiritBeastHall.SceneName));
-  var characterActionRow=new[]{(RectTransform)characterLayout.Find("Outfits"),(RectTransform)rootsButton.transform,(RectTransform)guests.transform,(RectTransform)beasts.transform};
+  guests.gameObject.SetActive(false);
+  var characterActionRow=new[]{(RectTransform)characterLayout.Find("Outfits"),(RectTransform)rootsButton.transform,(RectTransform)beasts.transform};
   var firstColumn=(RectTransform)characterLayout.Find("Titles");
   float spacing=((RectTransform)characterLayout.Find("Wings")).anchoredPosition.x-firstColumn.anchoredPosition.x;
   for(int i=0;i<characterActionRow.Length;i++)characterActionRow[i].anchoredPosition=new Vector2(firstColumn.anchoredPosition.x+i*spacing,characterActionRow[i].anchoredPosition.y);
