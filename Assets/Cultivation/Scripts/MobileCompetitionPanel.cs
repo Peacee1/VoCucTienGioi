@@ -1587,8 +1587,11 @@ internal sealed class MobileCompetitionPanel : MonoBehaviour
         Fit(overlay, Vector2.zero, Vector2.one, Vector2.zero, Vector2.zero);
         overlay.gameObject.AddComponent<Image>().color = new Color(.025f, .055f, .09f, .97f);
         var portrait = Child("Môn khách", overlay).gameObject.AddComponent<RawImage>();
-        Fit(portrait.rectTransform, Vector2.zero, Vector2.one, new Vector2(10, 55), new Vector2(-10, -20));
-        MobileRetainerHall.BindLayeredPortrait(portrait, "TongQuanUyen/TongQuanUyen", font);
+        var area = Child("Khung xem", overlay);
+        Fit(area, new Vector2(.10f, .12f), new Vector2(.90f, .92f), Vector2.zero, Vector2.zero);
+        portrait.transform.SetParent(area, false);
+        portrait.gameObject.AddComponent<RetainerPrefabPreview>().Show(
+            Resources.Load<GameObject>("MonKhach/Prefabs/TongQuanUyen/TongQuanUyenIdle"), portrait);
         var close = ButtonAt("Đóng", overlay, Jade);
         Fit((RectTransform)close.transform, new Vector2(.3f, 0), new Vector2(.7f, 0), new Vector2(0, 10), new Vector2(0, 50));
         close.onClick.AddListener(() => Destroy(overlay.gameObject));
