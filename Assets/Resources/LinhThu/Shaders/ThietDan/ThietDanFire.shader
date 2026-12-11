@@ -48,13 +48,15 @@ SubShader {
   bool tuft = uv.x<.34 && uv.y>.61;
   bool ankles = uv.y<.32;
   if (mane || tuft || ankles) {
-   // Pin roots to the body. Only the exposed tips breathe with the updraft.
-   float tips = mane ? smoothstep(.72,.98,uv.y) :
-                tuft ? smoothstep(.73,.98,uv.y) : smoothstep(.14,.28,uv.y);
-   float phase = uv.y*32 - t*7.2 + uv.x*16;
-   float gust = sin(phase) + .30*sin(phase*1.73 + uv.x*9);
-   paintUV.x += .007*tips*gust*(1+.4*pulse);
-   paintUV.y -= .006*tips*(.5+.5*sin(phase*.8));
+   // Displace the painted contour itself. Each lock has its own rise and curl.
+   float tips = mane ? smoothstep(.67,.94,uv.y) :
+                tuft ? smoothstep(.70,.95,uv.y) : smoothstep(.13,.24,uv.y);
+   float phase = uv.x*(ankles ? 95 : 46) + uv.y*9;
+   float rise = .64*sin(t*6.4+phase) + .36*sin(t*9.7-phase*.81);
+   float curl = sin(t*5.2+phase+uv.y*10);
+   float reach = (ankles ? .026 : .044)*tips*(1+.2*pulse);
+   paintUV.y -= reach*rise;
+   paintUV.x += reach*(.30*curl+.16*rise);
    half4 ink;
    half coverage;
    if (mane) {
@@ -67,10 +69,8 @@ SubShader {
                         smoothstep(.04,.13,ink.g-ink.b)*smoothstep(.55,.67,ink.g/max(.01,ink.r));
     coverage = ink.a*mask;
    }
-   float front = paintUV.y*39-t*7.8+2.4*sin(paintUV.x*27-t*2.2);
-   float flow = smoothstep(-.45,.90,sin(front)+.26*sin(1.83*front+uv.x*18));
    float value = dot(ink.rgb,float3(.30,.53,.17));
-   float heat = saturate(value*.72+flow*.40+pulse*.14);
+   float heat = saturate(value*.95+.05+pulse*.04);
    half3 shade = mane ? half3(.46,.075,.11) : half3(.67,.24,.10);
    half3 light = mane ? half3(1,.34,.26) : half3(1,.78,.34);
    half3 flame = lerp(shade,light,heat);
@@ -81,7 +81,9 @@ SubShader {
    if (mane) {
     // Recover missing coverage at the cut lines from the registered intact portrait.
     half4 intact = tex2D(_PaintedBeast,uv);
-    float missing = max(0.0,intact.a-alpha);
+    half restMane = tex2D(_ManeShape,uv).a;
+    // Repair cut seams, without repainting a stationary tip when the flame contracts.
+    float missing = max(0.0,intact.a-alpha)*(1-restMane*tips);
     float repaired = alpha+missing;
     col.rgb = (col.rgb*alpha + intact.rgb*missing)/max(.0001,repaired);
     col.a = repaired;
