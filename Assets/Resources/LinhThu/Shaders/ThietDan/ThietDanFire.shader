@@ -51,7 +51,10 @@ SubShader {
    // Pin roots to the body. Only the exposed tips breathe with the updraft.
    float tips = mane ? smoothstep(.72,.98,uv.y) :
                 tuft ? smoothstep(.73,.98,uv.y) : smoothstep(.14,.28,uv.y);
-   paintUV.x += .004*tips*sin(uv.y*28-t*4.6+uv.x*16)*(1+.4*pulse);
+   float phase = uv.y*32 - t*7.2 + uv.x*16;
+   float gust = sin(phase) + .30*sin(phase*1.73 + uv.x*9);
+   paintUV.x += .007*tips*gust*(1+.4*pulse);
+   paintUV.y -= .006*tips*(.5+.5*sin(phase*.8));
    half4 ink;
    half coverage;
    if (mane) {
@@ -64,13 +67,14 @@ SubShader {
                         smoothstep(.04,.13,ink.g-ink.b)*smoothstep(.55,.67,ink.g/max(.01,ink.r));
     coverage = ink.a*mask;
    }
-   float flow = .5+.5*sin(paintUV.y*32-t*5+2.4*sin(paintUV.x*27-t*1.7));
+   float front = paintUV.y*39-t*7.8+2.4*sin(paintUV.x*27-t*2.2);
+   float flow = smoothstep(-.45,.90,sin(front)+.26*sin(1.83*front+uv.x*18));
    float value = dot(ink.rgb,float3(.30,.53,.17));
-   float heat = saturate(value*.80+flow*.22+pulse*.12);
+   float heat = saturate(value*.72+flow*.40+pulse*.14);
    half3 shade = mane ? half3(.46,.075,.11) : half3(.67,.24,.10);
-   half3 light = mane ? half3(.89,.31,.28) : half3(1,.76,.39);
+   half3 light = mane ? half3(1,.34,.26) : half3(1,.78,.34);
    half3 flame = lerp(shade,light,heat);
-   flame = lerp(flame,half3(1,.96,.86),smoothstep(.73,.92,heat));
+   flame = lerp(flame,half3(1,.96,.86),smoothstep(.69,.94,heat));
    float alpha = coverage+col.a*(1-coverage);
    col.rgb = (flame*coverage+col.rgb*col.a*(1-coverage))/max(.0001,alpha);
    col.a = alpha;
