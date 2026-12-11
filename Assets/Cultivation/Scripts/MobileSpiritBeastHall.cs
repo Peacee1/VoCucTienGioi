@@ -220,6 +220,14 @@ public sealed class MobileSpiritBeastHall : MonoBehaviour
             SelectedBeast()?.level == command.level + 1)
         {
             PlaySelectedDisplay();
+            if (thietDan && thietDan.isActiveAndEnabled)
+            {
+                var entry = species[selected];
+                title.text = entry.beastName + (command.level > 0 ? $" · Cấp {command.level}" : "");
+                yield return new WaitForSecondsRealtime(ThietDanFireGraphic.RevealTime);
+                if (species[selected].shardKey == command.shard && SelectedBeast()?.level == command.level + 1)
+                    title.text = $"{entry.beastName} · Cấp {command.level + 1}";
+            }
         }
     }
 

@@ -29,6 +29,9 @@ SubShader {
  struct appdata {float4 vertex:POSITION;float4 color:COLOR;float4 uv:TEXCOORD0;};
  struct v2f {float4 vertex:SV_POSITION;fixed4 color:COLOR;float4 uv:TEXCOORD0;float4 local:TEXCOORD1;};
  sampler2D _MainTex;fixed4 _TextureSampleAdd;fixed4 _Color;float4 _ClipRect;
+ float beat(float age, float start, float peak, float end) {
+  return smoothstep(start,peak,age)*(1-smoothstep(peak,end,age));
+ }
  v2f vert(appdata v) {
   float breath = .5-.5*cos(_Time.y*1.90);
   float2 artUV = (v.uv.xy-.5)*1.06+.5;
@@ -42,7 +45,16 @@ SubShader {
   float neckBase = lerp(.50,.32,smoothstep(.44,.72,artUV.x));
   float head = smoothstep(.34,.43,artUV.x)*smoothstep(neckBase,neckBase+.11,artUV.y);
   float2 offset = lerp(chestOffset,float2(0,.009),head);
-  v.vertex.xy += offset*abs(v.uv.w)*breath;
+  float age = v.uv.z;
+  float gather = beat(age,0,.42,.85);
+  float stomp = beat(age,.45,.73,.85);
+  float release = beat(age,.85,1.24,1.94);
+  float pawWeight = (1-smoothstep(.055,.13,abs(artUV.x-.765)))
+                  * (1-smoothstep(.18,.40,artUV.y));
+  float shoulder = max(head,ribs*.8);
+  float2 pose = float2(.008*release*head,
+                        (-.023*gather+.034*release)*shoulder + .028*stomp*pawWeight);
+  v.vertex.xy += (offset*breath+pose)*abs(v.uv.w);
   v2f o;
   o.local=v.vertex; o.vertex=UnityObjectToClipPos(v.vertex);
   o.uv=v.uv; o.color=v.color*_Color;
@@ -72,13 +84,17 @@ SubShader {
   // Coordinates follow the uncropped portrait. Padding leaves room for the flame tips.
   float2 uv = (i.uv.xy - .5) * 1.06 + .5;
   float t = _Time.y;
-  float pulse = saturate(i.uv.z);
+  float age = i.uv.z;
+  float gather = beat(age,0,.42,.85);
+  float pulse = beat(age,.85,1.22,1.95);
+  float tailKick = beat(age,1.10,1.48,2);
   float tail = (1 - smoothstep(.18, .48, uv.x)) * smoothstep(.27, .46, uv.y);
   float travel = saturate((.46 - uv.x) * 1.6 + (uv.y - .43));
   float sway = sin(t * 1.7 - travel * 1.8);
   uv.x -= .018 * tail * travel * sway;
   uv.y -= .012 * tail * sin(t * 1.7 - travel * 1.8 + .65);
 
+  uv.y -= .023*tailKick*tail*travel;
   fixed4 col = tex2D(_MainTex,saturate(uv)) + _TextureSampleAdd;
   float2 paintUV = uv;
   bool mane = uv.x>.42 && uv.y>.39;
@@ -101,6 +117,13 @@ SubShader {
     paintUV.x = uv.x + cuff.y*.13*h*sin(phase);
     paintUV.y = uv.y + height*.095*h*(sin(phase+.7)+.22*sin(phase*1.7));
    }
+   // Compress the ankle flames during anticipation, then fan the mane from nape to tip.
+   if (ankles) paintUV.y += .026*gather*smoothstep(cuff.z,cuff.w,uv.y);
+   if (mane) {
+    float lockPhase = saturate((uv.y-.49)/.48);
+    float flare = beat(age,.85+.17*lockPhase,1.22+.13*lockPhase,1.92);
+    paintUV += float2(.012,-.016)*flare*tips;
+   }
    half4 ink;
    half coverage;
    if (mane) {
@@ -120,6 +143,7 @@ SubShader {
    half3 light = mane ? half3(.89,.31,.28) : half3(1,.76,.39);
    half3 flame = lerp(shade,light,heat);
    flame = lerp(flame,half3(1,.96,.86),smoothstep(.73,.92,heat));
+   if (mane) flame = lerp(flame,half3(1,.98,.87),pulse*smoothstep(.66,.91,value)*.87);
    float alpha = coverage+col.a*(1-coverage);
    col.rgb = (flame*coverage+col.rgb*col.a*(1-coverage))/max(.0001,alpha);
    col.a = alpha;
@@ -144,6 +168,23 @@ SubShader {
    span=float2(cuff.y*.62,.13); seed=cuff.x*19;
   }
   half4 spark = risingEmbers(uv,source,span,seed,t);
+  spark.a *= 1-.70*gather;
+  if (age>.84 && age<1.52) {
+   float impact = saturate((age-.84)/.68);
+   float2 ground = uv-float2(.78,.048);
+   float radius = lerp(.014,.175,1-(1-impact)*(1-impact));
+   float ring = 1-smoothstep(.002,.007,abs(length(ground*float2(1,4.7))-radius));
+   float fade = smoothstep(0,.07,impact)*(1-smoothstep(.30,1,impact));
+   float dust = 0;
+   [unroll] for (int j=0;j<5;j++) {
+    float2 path = float2((j-2)*.047*impact, (.06+.025*sin(j*4.3))*4*impact*(1-impact));
+    float2 d = ground-path;
+    dust = max(dust,1-smoothstep(.001,.004,length(d)));
+   }
+   half glow = max(ring*.78,dust)*fade;
+   spark.rgb = lerp(spark.rgb,half3(1,.44,.15),glow/max(.001,glow+spark.a));
+   spark.a = max(spark.a,glow);
+  }
   half combinedAlpha = spark.a+col.a*(1-spark.a);
   col.rgb = (spark.rgb*spark.a+col.rgb*col.a*(1-spark.a))/max(.0001,combinedAlpha);
   col.a = combinedAlpha;
