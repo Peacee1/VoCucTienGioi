@@ -100,7 +100,8 @@ public sealed class MobileRetainerHall : MonoBehaviour
     static RectTransform Node(Transform parent,string name){var r=(RectTransform)new GameObject(name,typeof(RectTransform)).transform;r.SetParent(parent,false);return r;}
     static void Stretch(RectTransform r){r.anchorMin=Vector2.zero;r.anchorMax=Vector2.one;r.offsetMin=r.offsetMax=Vector2.zero;}
     static void Band(RectTransform r,float anchor,float y,float height){r.anchorMin=new Vector2(0,anchor);r.anchorMax=new Vector2(1,anchor);r.pivot=new Vector2(.5f,anchor);r.sizeDelta=new Vector2(0,height);r.anchoredPosition=new Vector2(0,y);}
-    Text Label(Transform parent,string value,int size)
+    Text Label(Transform parent,string value,int size) => Label(parent,value,size,font);
+    static Text Label(Transform parent,string value,int size,Font font)
     {
         var r=Node(parent,"Chữ");var t=r.gameObject.AddComponent<MobileSharpText>();t.font=font;t.text=value;t.fontSize=size;t.alignment=TextAnchor.MiddleCenter;t.color=Color.white;t.raycastTarget=false;
         t.resizeTextForBestFit=true;t.resizeTextMinSize=12;t.resizeTextMaxSize=size;return t;
@@ -230,7 +231,7 @@ public sealed class MobileRetainerHall : MonoBehaviour
         var art = LayeredArt(member);
         if (art != null)
         {
-            BindLayeredPortrait(portrait, art);
+            BindLayeredPortrait(portrait, art, font);
             return;
         }
         if(member.name!="Diệp Tiểu Mãn")return;
@@ -278,15 +279,15 @@ public sealed class MobileRetainerHall : MonoBehaviour
     {
         if (member.id == 6) return OnChiLanArt;
         if (member.id == 9) return TongYenHongArt;
-        if (member.id == 11 && member.name == "Tống Quân Uyển")
+        if (member.name == "Tống Quân Uyển")
             return "TongQuanUyen/TongQuanUyen";
         return null;
     }
 
-    void BindLayeredPortrait(RawImage portrait, string art)
+    internal static void BindLayeredPortrait(RawImage portrait, string art, Font font)
     {
         var prefab = Resources.Load<GameObject>("MonKhach/Prefabs/" + art + "Idle");
-        if (!prefab || !portrait.texture) return;
+        if (!prefab) return;
         var rig = Instantiate(prefab, portrait.transform, false);
         rig.GetComponent<RetainerFlightMotion>().enabled = false;
         var parts = rig.GetComponentsInChildren<SpriteRenderer>().OrderBy(r => r.sortingOrder).ToArray();
@@ -311,7 +312,7 @@ public sealed class MobileRetainerHall : MonoBehaviour
             part.forceRenderingOff = true;
             if (part.name == "Bảng tên")
             {
-                var label = Label(layer, rig.GetComponentInChildren<TextMesh>().text, 18);
+                var label = Label(layer, rig.GetComponentInChildren<TextMesh>().text, 18,font);
                 Stretch(label.rectTransform);
                 label.resizeTextMinSize = 6;
                 label.color = Gold;

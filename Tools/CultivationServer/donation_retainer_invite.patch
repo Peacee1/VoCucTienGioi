@@ -1,0 +1,114 @@
+--- a/donation_rankings.py
++++ b/donation_rankings.py
+@@ -2,11 +2,12 @@
+ import datetime,json,sqlite3
+ from contextlib import closing
+ VN=datetime.timezone(datetime.timedelta(hours=7))
+-MONTHLY_REWARDS=[
+- {'id':'titleKimDuyen','name':'Danh hiệu Kim Duyên Chí Tôn','image':'Title-KimDuyenChiTon','quantity':1,'description':'+15% ATK · +15% HP · +10% tốc độ tu luyện. Nhận khi đứng Top 1 donate lúc chốt cuối tháng.'},
+- {'id':'outfitBag','name':'Túi Ngoại Trang Ngẫu Nhiên','image':'Random-Outfit-Bag','quantity':1,'description':'Nhận một ngoại trang ngẫu nhiên.'},
+- {'id':'twenty','name':'Đan Tu Vi 20 Giờ','image':'TwentyHourPill','quantity':5,'description':'Mỗi viên cộng 20 giờ tu vi.'},
+- {'id':'wing','name':'Hộp Cánh Ngẫu Nhiên','image':'WingBox','quantity':1,'description':'Nhận một cánh ngẫu nhiên.'}
++MONTHLY_REWARDS = [
++    {'id': 'twenty', 'name': 'Nhị Thập Thời Linh Đan', 'image': 'TwentyHourPill', 'resource': 'VatPham/Sprites/Icons/TwentyHourPill', 'quantity': 10},
++    {'id': 'wing', 'name': 'Hộp Cánh', 'image': 'WingBox', 'resource': 'Canh/Sprites/WingBox', 'quantity': 5},
++    {'id': 'shardThietDan', 'name': 'Mảnh Thiết Đản', 'image': 'Shard-ThietDan', 'resource': 'LinhThu/Sprites/Shards/Shard-ThietDan', 'quantity': 100},
++    {'id': 'tongQuanUyenInvite', 'name': 'Thiệp mời Tống Quân Uyển', 'image': 'TongQuanUyenInvite', 'resource': 'MonKhach/Sprites/Tickets/TongQuanUyenInvite', 'quantity': 1},
++    {'id': 'outfitChoice', 'name': 'Hộp Ngoại Trang Tự Chọn', 'image': 'Choice-Outfit-Box', 'resource': 'VatPham/Sprites/Icons/Choice-Outfit-Box', 'quantity': 1},
+ ]
+ 
+ 
+--- a/mail_store.py
++++ b/mail_store.py
+@@ -2,7 +2,7 @@
+ import json,time,uuid,sqlite3,os,re
+ from contextlib import closing
+ 
+-ITEMS={'shardGiaoLong','shardNganSuongHo','shardLoiVanKyLan','shardCuuTieuThanhLoan','shardHuyenMinhLinhQuy','shardThietDan','ghostBoatProw','ghostBoatHull','ghostBoatStern','ghostBoatOars','bossMountBox','outfitBag','copper','pill','ten','twenty','day','mount','alienMount','relic','wing','equipment','equipment1','equipment2','equipment3','equipment7','mountBox5','enhanceStone','gemChest1','gemChest2','gemChest3','gemChest5','titleThienDuyen','titleVanThu','titleLoiDai'}
++ITEMS={'tongQuanUyenInvite','outfitChoice','shardGiaoLong','shardNganSuongHo','shardLoiVanKyLan','shardCuuTieuThanhLoan','shardHuyenMinhLinhQuy','shardThietDan','ghostBoatProw','ghostBoatHull','ghostBoatStern','ghostBoatOars','bossMountBox','outfitBag','copper','pill','ten','twenty','day','mount','alienMount','relic','wing','equipment','equipment1','equipment2','equipment3','equipment7','mountBox5','enhanceStone','gemChest1','gemChest2','gemChest3','gemChest5','titleThienDuyen','titleVanThu','titleLoiDai'}
+ 
+ def schema(db):
+     db.execute("""CREATE TABLE IF NOT EXISTS mail_messages (
+--- a/retainers.py
++++ b/retainers.py
+@@ -23,8 +23,29 @@
+ def roll(gate):
+     pick=secrets.randbelow(1000)
+     for realm,weight in GATES[gate].items():
+-        if pick<weight:return secrets.choice([i for i,r in CATALOG.items() if r['realm']==realm])
++        if pick<weight:return secrets.choice([i for i,r in CATALOG.items() if r['realm']==realm and not r.get('invitationOnly')])
+         pick-=weight
++
++def recruit(owned, account, member_id):
++    member = CATALOG[member_id]
++    for item in owned:
++        if item['id'] == member_id:
++            item['shards'] += 10
++            return 'Nhận 10 Mảnh ' + member['name']
++    owned.append(dict(id=member_id, userId=f'retainer:{account}:{member_id}', realm=member['realm'],
++                      stage=0, cultivation=0, main=sum(p['main'] for p in owned)<3, stars=0, shards=0))
++    return 'Đã chiêu mộ ' + member['name']
++
++
++def redeem_tong_quan_uyen(db, account):
++    row = db.execute('SELECT revision,data FROM retainer_accounts WHERE account=?',(account,)).fetchone()
++    revision, data = (row[0],json.loads(row[1])) if row else (0,dict(owned=[],freeAt=0))
++    message = recruit(data['owned'],account,25)
++    power = sum(round(stats(p)[2]) for p in data['owned'] if p['main'])
++    db.execute('INSERT OR REPLACE INTO retainer_accounts VALUES(?,?,?,?)',
++               (account,revision+1,json.dumps(data),power))
++    return message
++
+ 
+ def amount(item):
+     return 10*(item['stars']+1)
+@@ -114,12 +135,7 @@
+                     if type(gate)!=int or gate not in range(3):raise ValueError('Cổng không hợp lệ.')
+                     if gate or now<data['freeAt']:spend(TICKETS[gate])
+                     if gate==0:data['freeAt']=now+86400
+-                    i=roll(gate);name=CATALOG[i]['name']
+-                    if i in by_id:
+-                        by_id[i]['shards']+=10;message='Nhận 10 Mảnh '+name
+-                    else:
+-                        owned.append(dict(id=i,userId='retainer:'+account+':'+str(i),realm=CATALOG[i]['realm'],stage=0,cultivation=0,main=sum(p['main'] for p in owned)<3,stars=0,shards=0))
+-                        message='Đã chiêu mộ '+name
++                    message=recruit(owned,account,roll(gate))
+                 else:
+                     if type(cmd.get('id'))!=int or cmd['id'] not in by_id:raise ValueError('Chưa sở hữu môn khách.')
+                     item=by_id[cmd['id']]
+--- a/retainer_catalog.json
++++ b/retainer_catalog.json
+@@ -142,5 +142,12 @@
+     "name": "Tang Vô Tự",
+     "title": "Vô Tự Thư Chủ",
+     "realm": 10
++  },
++  {
++    "id": 25,
++    "name": "Tống Quân Uyển",
++    "title": "Huyết Khê Trưởng Lão",
++    "realm": 5,
++    "invitationOnly": true
+   }
+-]+]
+--- a/server.py
++++ b/server.py
+@@ -925,6 +925,9 @@
+                         if key in ('gemChest1','gemChest2','gemChest3','gemChest5'):
+                             from gems import open_chest
+                             bag['lastReceived']=open_chest(player, int(key[-1]))
++                        elif key == 'tongQuanUyenInvite':
++                            message = retainers.redeem_tong_quan_uyen(db, character.casefold())
++                            bag['lastReceived'] = dict(kind='item', name=message, image='MonKhach/Sprites/Tickets/TongQuanUyenInvite', receivedAt=time.time())
+                         elif key == 'mountBox7':
+                             missing = [part for part in WATER_PALACE_PARTS if items.get(part, 0) <= 0]
+                             eligible = missing or [part for part in WATER_PALACE_PARTS if items.get(part, 0) < 5]
+@@ -1326,7 +1329,7 @@
+                 db.execute('CREATE TABLE IF NOT EXISTS mobile_app_logins (username TEXT PRIMARY KEY, platform TEXT NOT NULL, first_login REAL NOT NULL)')
+                 db.execute('INSERT OR IGNORE INTO mobile_app_logins VALUES (?,?,?)',(row[0],platform,time.time()))
+             return self.reply(200,{'completed':True})
+-        bag_action = re.fullmatch(r'/api/bag/(claim/([A-Za-z0-9][A-Za-z0-9_-]{0,63})|merge-mount/(?:mount|alienMount|mountBox[3-6])|discard/(?:armor-[0-5]-(?:[1-9]|10)|gem-[0-5]-(?:[1-9]|10)|ten|twenty|day|pill|wing|mount|alienMount|mountBox3|mountBox4|mountBox5|mountBox6|mountBox7|bossMountBox|relic|equipment|equipment1|equipment2|equipment3|equipment7|equipment10|outfitBag|outfitChoice|enhanceStone|gemChest1|gemChest2|gemChest3|gemChest5|sectTransfer)|use/(gemChest1|gemChest2|gemChest3|gemChest5|pill|ten|twenty|day|mount|alienMount|mountBox3|mountBox4|mountBox5|mountBox6|mountBox7|bossMountBox|relic|wing|equipment|equipment1|equipment2|equipment3|equipment7|equipment10|outfitBag|outfitChoice(?:/[1-6])?))',path)
++        bag_action = re.fullmatch(r'/api/bag/(claim/([A-Za-z0-9][A-Za-z0-9_-]{0,63})|merge-mount/(?:mount|alienMount|mountBox[3-6])|discard/(?:armor-[0-5]-(?:[1-9]|10)|gem-[0-5]-(?:[1-9]|10)|ten|twenty|day|pill|wing|mount|alienMount|mountBox3|mountBox4|mountBox5|mountBox6|mountBox7|bossMountBox|relic|equipment|equipment1|equipment2|equipment3|equipment7|equipment10|outfitBag|outfitChoice|enhanceStone|gemChest1|gemChest2|gemChest3|gemChest5|sectTransfer|tongQuanUyenInvite)|use/(tongQuanUyenInvite|gemChest1|gemChest2|gemChest3|gemChest5|pill|ten|twenty|day|mount|alienMount|mountBox3|mountBox4|mountBox5|mountBox6|mountBox7|bossMountBox|relic|wing|equipment|equipment1|equipment2|equipment3|equipment7|equipment10|outfitBag|outfitChoice(?:/[1-6])?))',path)
+         mail_action = re.fullmatch(r'/api/mail/(read-all|claim-all|([a-f0-9]{32})/(read|claim|delete))',path)
+         equipment = re.fullmatch(r'/api/equipment/(equip-wing/(?:[1-9]|1[0-9]|2[0-5])|equip-mount/[0-4]|ride/(?:jadeRay|default|lotus|none)|armor/(?:equip/[0-5]/(?:[1-9]|10)|unequip/[0-5]|merge/[1-9]|enhance/[0-5]|star/[0-5]|star-weapon)|outfit/[0-6]|title/(?:none|sect-master|thien-duyen-hoi-tu|loi-dai-vo-song|van-thu-chi-ton|kim-duyen-chi-ton|dia-mach-chi-ton)|gem/quick|gem/(?:equip|remove|merge)/[0-5]/(?:[1-9]|10)|gender|offline/start|offline/stop)',path)
+         if path in ('/api/sect-transfer-card', '/api/sect') or (

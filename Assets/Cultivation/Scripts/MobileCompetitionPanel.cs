@@ -19,7 +19,8 @@ internal sealed class MobileCompetitionPanel : MonoBehaviour
         { "Lực chiến", "Linh Khê", "Huyết Khê", "Đan Khê", "Trang bị", "Cánh", "Pháp bảo", "Tọa kỵ", "Ngoại trang", "Donate tháng" };
 
     [Serializable] private sealed class Entry { public int rank, realm, wheelStyle, appearance, equippedOutfit; public double value; public long coins; public string account, name, sect, detail; }
-    [Serializable] private sealed class Board { public string note, error, month; public Entry[] entries; public Entry me, top; public int rank, attempts, purchased, honor, stones, coins; public double power; public bool canClaim; public RankReward rankReward; }
+    [Serializable] private sealed class DonationReward { public string id, name, resource; public int quantity; }
+    [Serializable] private sealed class Board { public DonationReward[] rewards; public string note, error, month; public Entry[] entries; public Entry me, top; public int rank, attempts, purchased, honor, stones, coins; public double power; public bool canClaim; public RankReward rankReward; }
     [Serializable] private sealed class RankReward { public int stones, honor, coins; }
     [Serializable] private sealed class Challenge { public string opponent, action, requestId; public float x,y; }
     [Serializable] private sealed class Duel { public string opponentName, opponentSect, error; public int winner, opponentRealm, opponentWheelStyle, opponentAppearance; public float playerShield, opponentShield; public Strike[] hits; }
@@ -1521,7 +1522,7 @@ internal sealed class MobileCompetitionPanel : MonoBehaviour
             : donation ? "Donate tháng " + board.month : board.note;
         for (int i = 0; i < entries.Length; i++)
             AddRow(entries[i], i, power, donation);
-        SizeRows(entries.Length);
+        SizeRows(donation && board.rewards != null ? AddDonationRewards(board.rewards, entries.Length) : entries.Length);
         list.verticalNormalizedPosition = 1;
         personal.text = board.me != null && board.me.rank > 0
             ? $"Hạng của bạn   #{board.me.rank}   ·   {Score(board.me, power, donation)}"
@@ -1538,6 +1539,59 @@ internal sealed class MobileCompetitionPanel : MonoBehaviour
             Destroy(child.gameObject);
         }
         content.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, 0);
+    }
+
+    private int AddDonationRewards(DonationReward[] rewards, int index)
+    {
+        var heading = Child("Quà hạng 1", content);
+        PlaceRow(heading, index++);
+        Fit(Label("Tiêu đề", heading, "Phần thưởng hạng 1 donate", 18, TextAnchor.MiddleCenter).rectTransform,
+            Vector2.zero, Vector2.one, Vector2.zero, Vector2.zero);
+        foreach (var reward in rewards)
+        {
+            var row = Child(reward.name, content);
+            PlaceRow(row, index++);
+            row.gameObject.AddComponent<Image>().color = Slate;
+            var definition = MobileItemDefinition.Find(reward.id);
+            var icon = Child("Vật phẩm", row).gameObject.AddComponent<Image>();
+            icon.sprite = definition ? definition.sprite : null;
+            if (!icon.sprite && !string.IsNullOrEmpty(reward.resource))
+            {
+                icon.sprite = Resources.Load<Sprite>(reward.resource);
+                if (!icon.sprite)
+                {
+                    var sprites = Resources.LoadAll<Sprite>(reward.resource);
+                    if (sprites.Length > 0) icon.sprite = sprites[0];
+                }
+            }
+            icon.enabled = icon.sprite != null;
+            icon.preserveAspect = true;
+            Fit(icon.rectTransform, Vector2.zero, Vector2.up, new Vector2(8, 2), new Vector2(46, -2));
+            bool invitation = reward.id == "tongQuanUyenInvite";
+            var caption = Label("Phần thưởng", row, reward.name + "  ×" + reward.quantity, 15, TextAnchor.MiddleLeft);
+            Fit(caption.rectTransform, Vector2.zero, Vector2.one, new Vector2(52, 0), new Vector2(invitation ? -60 : -5, 0));
+            if (invitation)
+            {
+                var view = ButtonAt("Xem", row, Jade);
+                Fit((RectTransform)view.transform, Vector2.right, Vector2.one, new Vector2(-58, 4), new Vector2(-4, -4));
+                view.onClick.AddListener(ShowInvitePortrait);
+                row.gameObject.AddComponent<Button>().onClick.AddListener(ShowInvitePortrait);
+            }
+        }
+        return index;
+    }
+
+    private void ShowInvitePortrait()
+    {
+        var overlay = Child("Thiệp mời Tống Quân Uyển", panel);
+        Fit(overlay, Vector2.zero, Vector2.one, Vector2.zero, Vector2.zero);
+        overlay.gameObject.AddComponent<Image>().color = new Color(.025f, .055f, .09f, .97f);
+        var portrait = Child("Môn khách", overlay).gameObject.AddComponent<RawImage>();
+        Fit(portrait.rectTransform, Vector2.zero, Vector2.one, new Vector2(10, 55), new Vector2(-10, -20));
+        MobileRetainerHall.BindLayeredPortrait(portrait, "TongQuanUyen/TongQuanUyen", font);
+        var close = ButtonAt("Đóng", overlay, Jade);
+        Fit((RectTransform)close.transform, new Vector2(.3f, 0), new Vector2(.7f, 0), new Vector2(0, 10), new Vector2(0, 50));
+        close.onClick.AddListener(() => Destroy(overlay.gameObject));
     }
 
     private void AddRow(Entry entry, int index, bool power, bool donation, bool challenge = false)

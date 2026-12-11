@@ -14,7 +14,7 @@ public sealed class MobileItemDefinition : ScriptableObject
         if (string.IsNullOrEmpty(id)) return null;
         if (id == "wing") return Resources.Load<MobileItemDefinition>("Canh/Data/wing");
         if (id == "spiritRootStone") return Resources.Load<MobileItemDefinition>("LinhCan/Data/spiritRootStone");
-        if (id is "retainerOuterTicket" or "retainerInnerTicket" or "retainerEliteTicket")
+        if (id is "retainerOuterTicket" or "retainerInnerTicket" or "retainerEliteTicket" or "tongQuanUyenInvite")
             return Resources.Load<MobileItemDefinition>("MonKhach/Data/Tickets/" + id);
         if (id.StartsWith("shard", System.StringComparison.Ordinal))
         {

@@ -72,7 +72,7 @@ public sealed partial class MobileGameMenus
    "ten" or "twenty" or "day" or "pill" => BagGroup.Training,
    "shardGiaoLong" or "shardNganSuongHo" or "shardLoiVanKyLan" or "shardCuuTieuThanhLoan" or "shardHuyenMinhLinhQuy" or "shardThietDan" => BagGroup.Material,
    "herbTuLinhThao" or "herbKimLoSam" or "herbXichDiemChi" or "herbDiaMachDang" or "herbNguyetHoaLien" or "seedTuLinhThao" or "seedKimLoSam" or "seedXichDiemChi" or "seedDiaMachDang" or "seedNguyetHoaLien" or "enhanceStone" => BagGroup.Material,
-   "retainerOuterTicket" or "retainerInnerTicket" or "retainerEliteTicket" => BagGroup.Card,
+   "retainerOuterTicket" or "retainerInnerTicket" or "retainerEliteTicket" or "tongQuanUyenInvite" => BagGroup.Card,
    "sectTransfer" => BagGroup.Card,
    _ => BagGroup.Chest
   };
@@ -326,7 +326,7 @@ public sealed partial class MobileGameMenus
   if(e==null)return false;
   if(e.armor!=null){if(e.armor.tier>=10)return false;int available=0;foreach(var item in profile?.armor?.items??Array.Empty<ArmorItem>())if(item.tier==e.armor.tier)available+=item.stored;return available>=4;}
   if(e.gem!=null)return e.gem.tier<10&&e.amount>=4;
-  return e.key!=null&&!e.key.StartsWith("retainer")&&e.key!="enhanceStone"&&e.key!="sectTransfer"&&e.key!="outfitChoice"&&e.amount>1;
+  return e.key!=null&&!e.key.StartsWith("retainer")&&e.key!="tongQuanUyenInvite"&&e.key!="enhanceStone"&&e.key!="sectTransfer"&&e.key!="outfitChoice"&&e.amount>1;
  }
  void DiscardNativeItem()
  {
