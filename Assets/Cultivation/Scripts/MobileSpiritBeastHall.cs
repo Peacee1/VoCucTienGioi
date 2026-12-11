@@ -83,7 +83,9 @@ public sealed class MobileSpiritBeastHall : MonoBehaviour
         if (!swordPreview || !swordPreview.Frame) return;
         RectTransform stage = hero.rectTransform;
         swordLayer.position = stage.TransformPoint(stage.rect.center);
-        float bladeHeight = stage.rect.height * .42f;
+        // The fox rig fits its own stage to the portrait. Express blade size in that stage's units.
+        float localHeight = swordLayer.parent.InverseTransformVector(stage.TransformVector(Vector3.up)).magnitude;
+        float bladeHeight = stage.rect.height * localHeight * .42f;
         float units = bladeHeight / ExpeditionPlayerVisual.SwordHeight;
         float height = bladeHeight * swordPreview.HeightScale;
         var size = new Vector2(height * swordPreview.Frame.width / swordPreview.Frame.height, height);
@@ -243,7 +245,7 @@ public sealed class MobileSpiritBeastHall : MonoBehaviour
     {
         selected = index;
         Species entry = species[index];
-        SelectSwordFormation(entry.swordAuraPrefab);
+
         title.text = entry.beastName;
         hero.sprite = entry.portrait;
         bool showRig = entry.shardKey == "shardGiaoLong" && giaoLongPrefab;
@@ -260,6 +262,17 @@ public sealed class MobileSpiritBeastHall : MonoBehaviour
         bool showFox = entry.shardKey == "shardNganSuongHo" && nganSuongPrefab;
         if(showFox && !fox) fox=Instantiate(nganSuongPrefab,hero.rectTransform,false);
         if(fox) fox.gameObject.SetActive(showFox);
+        SelectSwordFormation(entry.swordAuraPrefab);
+        if (entry.swordAuraPrefab && swordLayer)
+        {
+            Transform foreground = showFox && fox.body ? fox.body.transform : hero.transform;
+            if (swordLayer.parent != foreground.parent)
+                swordLayer.SetParent(foreground.parent, false);
+            // Insert immediately before the body, after all nine tail graphics.
+            int layerIndex = foreground.GetSiblingIndex();
+            if (swordLayer.GetSiblingIndex() < layerIndex) layerIndex--;
+            swordLayer.SetSiblingIndex(layerIndex);
+        }
         if (entry.firePrefab && !thietDan) thietDan = Instantiate(entry.firePrefab, hero.rectTransform, false);
         if (thietDan) thietDan.gameObject.SetActive(entry.firePrefab != null);
         hero.enabled = !showRig && !showBird && !showFox && !entry.firePrefab;
