@@ -11,14 +11,15 @@ public sealed class GiaoLongSwordPortrait : MonoBehaviour
     public Vector2 BladePivot { get; private set; } = new Vector2(.5f,.5f);
     SpiritSwordAura aura;
 
-    public void Initialize(SpiritSwordAura prefab)
+    public void Initialize(SpiritSwordAura prefab, bool showTail = true)
     {
         if (!prefab || Frame) return;
         stage = new GameObject("Giao Long portrait stage");
         stage.transform.position = new Vector3(-3000f, -3000f, 0f);
         aura = Instantiate(prefab, stage.transform, false);
         if (!aura || !aura.Blade) return;
-        aura.ShowPortraitTail();
+        aura.SetPortraitTailVisible(showTail);
+        if (aura.FlightTrail) aura.FlightTrail.enabled = false;
         var bounds = aura.Blade.bounds;
         foreach (var renderer in aura.GetComponentsInChildren<Renderer>())
             if (renderer.enabled && !(renderer is TrailRenderer)) bounds.Encapsulate(renderer.bounds);

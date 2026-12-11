@@ -64,7 +64,7 @@ public sealed class MobileSpiritBeastHall : MonoBehaviour
         swordLayer.SetParent(hero.transform.parent, false);
         swordLayer.SetSiblingIndex(hero.transform.GetSiblingIndex());
         swordPreview = swordLayer.gameObject.AddComponent<GiaoLongSwordPortrait>();
-        swordPreview.Initialize(prefab);
+        swordPreview.Initialize(prefab, showTail: false);
         if (!swordPreview.Frame) return;
         for (int i = 0; i < swords.Length; i++)
         {

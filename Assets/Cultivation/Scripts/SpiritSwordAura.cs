@@ -44,9 +44,9 @@ public sealed class SpiritSwordAura : MonoBehaviour
         if (portraitTail) tailRest = portraitTail.transform.localRotation;
     }
 
-    public void ShowPortraitTail()
+    public void SetPortraitTailVisible(bool visible)
     {
-        if (portraitTail) portraitTail.enabled = true;
+        if (portraitTail) portraitTail.enabled = visible;
     }
 
     public void AnimateInkTail()
