@@ -23,10 +23,12 @@ public sealed class HuyenMinhLinhQuyRig : MaskableGraphic, IPointerClickHandler
         base.OnDisable();
     }
 
-    void Update()
+    void Update() => Advance(Time.unscaledDeltaTime);
+
+    void Advance(float delta)
     {
-        phase = Mathf.Repeat(phase + Time.unscaledDeltaTime * 1.52f, 2 * Mathf.PI);
-        elapsed = Mathf.Min(Duration, elapsed + Time.unscaledDeltaTime);
+        phase = Mathf.Repeat(phase + delta * 1.52f, 2 * Mathf.PI);
+        elapsed = Mathf.Min(Duration, elapsed + delta);
         if (artwork && shield)
         {
             bool discharge = elapsed >= .30f && elapsed < Duration;
@@ -35,6 +37,27 @@ public sealed class HuyenMinhLinhQuyRig : MaskableGraphic, IPointerClickHandler
         }
         SetVerticesDirty();
     }
+
+#if UNITY_EDITOR
+    public void ResetPreview(bool clicked)
+    {
+        phase = 0;
+        elapsed = clicked ? 0 : Duration;
+        Advance(0);
+    }
+
+    public void SamplePreview(float delta, Mesh bodyMesh, Mesh shieldMesh)
+    {
+        Advance(delta);
+        using (var vertices = new VertexHelper())
+        {
+            OnPopulateMesh(vertices);
+            vertices.FillMesh(bodyMesh);
+        }
+        shieldMesh.Clear();
+        if (shield && shield.gameObject.activeSelf) shield.BuildPreviewMesh(shieldMesh);
+    }
+#endif
 
     Vector2 FittedSize()
     {

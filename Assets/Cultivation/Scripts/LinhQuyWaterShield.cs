@@ -15,6 +15,17 @@ public sealed class LinhQuyWaterShield : MaskableGraphic
         SetVerticesDirty();
     }
 
+#if UNITY_EDITOR
+    public void BuildPreviewMesh(Mesh mesh)
+    {
+        using (var vertices = new VertexHelper())
+        {
+            OnPopulateMesh(vertices);
+            vertices.FillMesh(mesh);
+        }
+    }
+#endif
+
     protected override void OnPopulateMesh(VertexHelper mesh)
     {
         mesh.Clear();
