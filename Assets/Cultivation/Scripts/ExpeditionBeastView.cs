@@ -13,7 +13,7 @@ using UnityEngine.Networking;
 public sealed partial class ExpeditionBeastView : MonoBehaviour
 {
     private const string Endpoint = "https://tutienonline.peacee1.io.vn/api/mobile/expedition/state";
-    [Serializable] private sealed class Snapshot { public double serverTime, beastTime, normalReadyAt, normalDamage, spawnAt; public Beast[] beasts; public double[] readyAt; public Hit hit; public Hit[] hits; public string hitEpoch, selfId; public Vitals vitals; public CrystalBoard crystalBossBoard; public AssemblyCircle crystalAssembly; public string crystalAutoDay; public bool crystalPeace, forcedPeace, forcedPk; public HuntState huntEvent; public Peer[] players; public DamageNumber[] damageNumbers; public string error; public string selfSpiritSword; public bool selfDragonSword; public bool delta, selfGhostBoat,selfJadeRay; public float selfX, selfY; public int inputAck; }
+    [Serializable] private sealed class Snapshot { public double serverTime, beastTime, normalReadyAt, normalDamage, spawnAt; public Beast[] beasts; public double[] readyAt; public Hit hit; public Hit[] hits; public string hitEpoch, selfId; public Vitals vitals; public CrystalBoard crystalBossBoard; public AssemblyCircle crystalAssembly; public string crystalAutoDay; public bool crystalPeace, forcedPeace, forcedPk; public HuntState huntEvent; public Peer[] players; public DamageNumber[] damageNumbers; public string error; public string selfSpiritSword; public bool selfDragonSword; public bool delta, selfGhostBoat,selfJadeRay; public float selfX, selfY, selfMoveBonus; public int inputAck; }
     [Serializable] private sealed class RealtimeInput { public float dx, dy; public int seq, action = -1; public bool mapAxes = true, pkMode; }
     [Serializable] private sealed class DamageNumber
     {
@@ -497,7 +497,7 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
         if (player) player.SlowUntil = (snapshot.vitals?.slowUntil ?? 0) - clockOffset;
         localDragonSword = snapshot.selfDragonSword;
         localSpiritSword = snapshot.selfSpiritSword;
-        if (player) player.SetGhostBoat(snapshot.selfGhostBoat,snapshot.selfJadeRay);
+        if (player) player.SetGhostBoat(snapshot.selfGhostBoat,snapshot.selfJadeRay,snapshot.selfMoveBonus);
         if (snapshot.players != null) ApplyPeers(snapshot.players, snapshot.serverTime);
         UpdateCombatMode(snapshot);
         ApplyCrystal(snapshot);

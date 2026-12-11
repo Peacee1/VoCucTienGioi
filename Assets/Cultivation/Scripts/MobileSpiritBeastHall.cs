@@ -24,7 +24,7 @@ public sealed class MobileSpiritBeastHall : MonoBehaviour
         public Graphic border;
     }
 
-    [Serializable] private class Bonuses { public float baseAttack, baseHealth, criticalDamage, openingShield, dodge; }
+    [Serializable] private class Bonuses { public float baseAttack, baseHealth, criticalDamage, openingShield, dodge, moveSpeed, criticalChance, normalDamage; }
     [Serializable] private class Beast { public Bonuses bonuses; public string shard; public int count, level, required; }
     [Serializable] private class Reply { public Beast[] beasts; public string equippedSword; }
     [Serializable] private class Command { public string action, shard; public int level; }
@@ -284,6 +284,7 @@ public sealed class MobileSpiritBeastHall : MonoBehaviour
         if (entry.previewOnly)
         {
             description.text = "Linh thú với bờm lửa trắng và đôi sừng tím sẫm.";
+            ShowBonuses(SelectedBeast());
             return;
         }
         fragment.sprite = entry.shardIcon;
@@ -297,10 +298,18 @@ public sealed class MobileSpiritBeastHall : MonoBehaviour
         description.text = beast != null && beast.level > 0
             ? $"Dùng {beast.required} mảnh cùng loại để lên cấp {beast.level + 1}."
             : $"Thu thập đủ 100 mảnh để hợp thành linh thú {entry.beastName}.";
+        ShowBonuses(beast);
+    }
+
+    private void ShowBonuses(Beast beast)
+    {
         var bonus = beast?.bonuses;
         if (bonus != null && bonus.baseAttack > 0)
         {
             string special = bonus.criticalDamage > 0 ? $"Sát thương bạo kích +{bonus.criticalDamage:0.##}%"
+                : bonus.normalDamage > 0 ? $"Sát thương đánh thường +{bonus.normalDamage:0.##}%"
+                : bonus.moveSpeed > 0 ? $"Tốc chạy +{bonus.moveSpeed:0.##}%"
+                : bonus.criticalChance > 0 ? $"Tỷ lệ bạo kích +{bonus.criticalChance:0.##}%"
                 : bonus.dodge > 0 ? $"Né +{bonus.dodge:0.##}%" : $"Giáp đầu trận +{bonus.openingShield:0.##}%";
             string prefix = beast.level == 0 ? "Cấp 1 · " : "";
             description.text = $"{prefix}ATK gốc +{bonus.baseAttack:0.##}% · HP gốc +{bonus.baseHealth:0.##}%\n{special}";

@@ -331,7 +331,8 @@ MonoBehaviour:
     portrait: {fileID: 21300000, guid: ba21d80a84334e64bbca2462531290f9, type: 3}
     button: {fileID: 10584}
     border: {fileID: 10643}
-  - beastName: "Thiết Đản"
+  - shardKey: shardThietDan
+    beastName: "Thiết Đản"
     firePrefab: {fileID: 7521188490875130075, guid: f0c2aa40c52f42318b1198a58f5af477, type: 3}
     previewOnly: 1
     portrait: {fileID: 21300000, guid: ebb0864d88c0465e9a073045da70d38b, type: 3}

@@ -114,7 +114,7 @@ def simulate(first, second):
                 elif a["weak"]:
                     a["weak"] -= 1
                     mult = .75
-                raw = attack*mult*(1+a["ultimate"] if skill else 1)
+                raw = attack*mult*(1+a["ultimate"] if skill else 1+a.get("normalDamageBonus",0))
                 if rng.random() < a["crit"]:
                     raw *= a["crit_damage"] * (1-b.get("critical_reduction",0))
                 execute = a.get("opening_execute", 0)

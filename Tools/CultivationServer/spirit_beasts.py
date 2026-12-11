@@ -36,8 +36,11 @@ def equipped(path, character):
 
 # Percentages shown by the mobile beast detail panel.
 BASE_BONUSES = {
+    'shardThietDan': (24, 30, 'normalDamage', 10),
     'shardGiaoLong': (12, 13, 'criticalDamage', 5),
-    'shardCuuTieuThanhLoan': (12, 13, 'openingShield', 5),
+    'shardCuuTieuThanhLoan': (12, 13, 'moveSpeed', 5),
+    'shardHuyenMinhLinhQuy': (12, 13, 'openingShield', 5),
+    'shardLoiVanKyLan': (12, 13, 'criticalChance', 5),
     'shardNganSuongHo': (18, 20, 'dodge', 2),
 }
 
@@ -107,4 +110,4 @@ def handle(path, progress, token, data):
             levels[key] = level + 1
             db.execute('INSERT OR REPLACE INTO spirit_beasts VALUES(?,?,?)', (user, key, level + 1))
         return 200, {'equippedSword':sword, 'beasts': [dict(shard=k, count=items.get(k, 0), level=levels.get(k, 0),
-                                     bonuses=panel_bonuses(k, levels.get(k, 0)), required=cost(levels.get(k, 0))) for k in SHARDS]}
+                                     bonuses=panel_bonuses(k, levels.get(k, 0)), required=cost(levels.get(k, 0))) for k in (*SHARDS, 'shardThietDan')]}

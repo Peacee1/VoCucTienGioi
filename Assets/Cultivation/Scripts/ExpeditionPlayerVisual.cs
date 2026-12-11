@@ -265,8 +265,10 @@ public sealed class ExpeditionPlayerVisual : MonoBehaviour
     private bool ridingGhostBoat;
 
     private bool ridingRay;
-    internal void SetGhostBoat(bool riding, bool ray)
+    private float companionMoveBonus;
+    internal void SetGhostBoat(bool riding, bool ray, float moveBonus)
     {
+        companionMoveBonus = moveBonus;
         if (!body || ridingGhostBoat == riding && ridingRay == ray) return;
         if (ghostBoat && ridingRay != ray) { ghostBoat.gameObject.SetActive(false); Destroy(ghostBoat.gameObject); ghostBoat=null; }
         ridingRay=ray;
@@ -322,7 +324,7 @@ public sealed class ExpeditionPlayerVisual : MonoBehaviour
         Vector2 beforeMove = ground;
         ground += adjustment;
         if (moving)
-            ground += ExpeditionTerrain.Unproject(input).normalized * (Mathf.Min(1f, input.magnitude) * moveSpeed * (ridingRay ? 1.45f : ridingGhostBoat ? 1.4f : 1f)
+            ground += ExpeditionTerrain.Unproject(input).normalized * (Mathf.Min(1f, input.magnitude) * moveSpeed * ((ridingRay ? 1.45f : ridingGhostBoat ? 1.4f : 1f) + companionMoveBonus)
                 * (Time.realtimeSinceStartupAsDouble < DemonSpeedUntil ? 1.3f : 1f)
                 * (Time.realtimeSinceStartupAsDouble < SlowUntil ? .8f : 1f) * Time.deltaTime);
         if (gameObject.scene.path == MobileExpeditionMapPicker.MineScene && CrystalMineTerrain.Clearance(beforeMove) >= 1f)
