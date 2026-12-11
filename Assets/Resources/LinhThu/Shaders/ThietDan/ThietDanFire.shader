@@ -49,6 +49,25 @@ SubShader {
   return o;
  }
  sampler2D _ManeShape, _PaintedBeast;
+ // Furnace-style sparks: a compact amber core and a dim halo that cools on ascent.
+ half4 risingEmbers(float2 uv, float2 source, float2 span, float seed, float t) {
+  float2 local = uv-source;
+  if (abs(local.x)>span.x+.018 || local.y<-.016 || local.y>span.y+.018) return 0;
+  float2 light = 0;
+  [unroll] for (int n=0;n<4;n++) {
+   float id = seed+n;
+   float age = frac(t/(1.8+n*.19)+seed*.23+n*.247);
+   float drift = .56*sin(id*7.1)+.28*sin(age*6+id*3);
+   float2 delta = local-span*float2(drift,age);
+   delta.x *= 1.12;
+   float radius = .0036+.0007*sin(id*8.4);
+   float falloff = dot(delta,delta)/(radius*radius);
+   float life = smoothstep(0,.12,age)*(1-smoothstep(.45,1,age));
+   light += exp(-falloff*float2(1,.125))*life;
+  }
+  return half4(lerp(half3(.95,.16,.035),half3(1,.56,.12),saturate(light.x)),
+               saturate(dot(light,float2(.8,.12)))*(.82+.18*sin(t*8.7+seed)));
+ }
  fixed4 frag(v2f i):SV_Target {
   // Coordinates follow the uncropped portrait. Padding leaves room for the flame tips.
   float2 uv = (i.uv.xy - .5) * 1.06 + .5;
@@ -113,6 +132,21 @@ SubShader {
     col.a = repaired;
    }
   }
+  // Each pixel can only be reached by one of these six small plumes.
+  float2 source, span;
+  float seed;
+  if (uv.y>.55 && uv.x<.36) {
+   source=float2(.189,.814); span=float2(.072,.16); seed=2.3;
+  } else if (uv.y>.55) {
+   source=float2(.60,.76); span=float2(.13,.23); seed=4.7;
+  } else {
+   source=float2(cuff.x,lerp(cuff.z,cuff.w,.61));
+   span=float2(cuff.y*.62,.13); seed=cuff.x*19;
+  }
+  half4 spark = risingEmbers(uv,source,span,seed,t);
+  half combinedAlpha = spark.a+col.a*(1-spark.a);
+  col.rgb = (spark.rgb*spark.a+col.rgb*col.a*(1-spark.a))/max(.0001,combinedAlpha);
+  col.a = combinedAlpha;
   col *= i.color;
   #ifdef UNITY_UI_CLIP_RECT
   col.a*=UnityGet2DClipping(i.local.xy,_ClipRect);
