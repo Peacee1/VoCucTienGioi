@@ -43,6 +43,8 @@ public sealed class MobileSpiritBeastHall : MonoBehaviour
     private NganSuongHoRig fox;
     private ThietDanFireGraphic thietDan;
     private ThanhLoanFlightGraphic thanhLoan;
+    [SerializeField] private LoiVanKyLanRig kyLanPrefab;
+    private LoiVanKyLanRig kyLan;
     private bool shaking;
     private SpiritSwordAura swordPrefab;
     private GiaoLongSwordPortrait swordPreview;
@@ -237,6 +239,7 @@ public sealed class MobileSpiritBeastHall : MonoBehaviour
     {
         if (dragonWater && dragonWater.isActiveAndEnabled) dragonWater.PlayDisplay();
         else if (thanhLoan && thanhLoan.isActiveAndEnabled) thanhLoan.PlayDisplay();
+        else if (kyLan && kyLan.isActiveAndEnabled) kyLan.PlayDisplay();
         else if (fox && fox.isActiveAndEnabled) fox.PlayDisplay();
         else if (thietDan && thietDan.isActiveAndEnabled) thietDan.PlayDisplay();
     }
@@ -259,6 +262,9 @@ public sealed class MobileSpiritBeastHall : MonoBehaviour
         bool showBird = entry.shardKey == "shardCuuTieuThanhLoan" && thanhLoanPrefab;
         if (showBird && !thanhLoan) thanhLoan = Instantiate(thanhLoanPrefab,hero.rectTransform,false);
         if (thanhLoan) thanhLoan.gameObject.SetActive(showBird);
+        bool showKyLan = entry.shardKey == "shardLoiVanKyLan" && kyLanPrefab;
+        if (showKyLan && !kyLan) kyLan = Instantiate(kyLanPrefab, hero.rectTransform, false);
+        if (kyLan) kyLan.gameObject.SetActive(showKyLan);
         bool showFox = entry.shardKey == "shardNganSuongHo" && nganSuongPrefab;
         if(showFox && !fox) fox=Instantiate(nganSuongPrefab,hero.rectTransform,false);
         if(fox) fox.gameObject.SetActive(showFox);
@@ -275,7 +281,7 @@ public sealed class MobileSpiritBeastHall : MonoBehaviour
         }
         if (entry.firePrefab && !thietDan) thietDan = Instantiate(entry.firePrefab, hero.rectTransform, false);
         if (thietDan) thietDan.gameObject.SetActive(entry.firePrefab != null);
-        hero.enabled = !showRig && !showBird && !showFox && !entry.firePrefab;
+        hero.enabled = !showRig && !showBird && !showKyLan && !showFox && !entry.firePrefab;
         fragment.gameObject.SetActive(!entry.previewOnly);
         progress.gameObject.SetActive(!entry.previewOnly);
         swordButton.gameObject.SetActive(!entry.previewOnly);

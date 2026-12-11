@@ -347,6 +347,7 @@ MonoBehaviour:
   back: {fileID: 10104}
   giaoLongPrefab: {fileID: 1001, guid: 4b5044126f124fe1a4da907ec521f05c, type: 3}
   lake: {fileID: 10061}
+  kyLanPrefab: {fileID: 7521188490875130075, guid: fab07c91dfca463fb5247adad806cdf8, type: 3}
   thanhLoanPrefab: {fileID: 7521188490875130075, guid: 7be485309882a0040bca79de12a2dc97, type: 3}
   nganSuongPrefab: {fileID: 4057609008337603099, guid: be502e35ff8049045b05c8bfebe7a983, type: 3}
 --- !u!1 &10040
