@@ -16,15 +16,15 @@ public sealed class SpiritSwordAura : MonoBehaviour
     public SpriteRenderer Blade => blade;
     public TrailRenderer FlightTrail => flightTrail;
 
-    static readonly SpiritSwordAura[] prefabs = new SpiritSwordAura[8];
-    static readonly string[] names = { "LinhKheSwordAura", "DanKheSwordAura", "HuyetKheSwordAura", "GiaoLongSwordAura", "NganSuongHoSwordAura", "LoiVanKyLanSwordAura", "CuuTieuThanhLoanSwordAura", "HuyenMinhLinhQuySwordAura" };
+    static readonly string[] names = { "LinhKheSwordAura", "DanKheSwordAura", "HuyetKheSwordAura", "GiaoLongSwordAura", "NganSuongHoSwordAura", "LoiVanKyLanSwordAura", "CuuTieuThanhLoanSwordAura", "HuyenMinhLinhQuySwordAura", "ThietDanSwordAura" };
+    static readonly SpiritSwordAura[] prefabs = new SpiritSwordAura[names.Length];
 
     public static SpiritSwordAura For(string sect, string equipped, bool legacyDragon)
     {
         int index = equipped switch
         {
             "shardGiaoLong" => 3, "shardNganSuongHo" => 4, "shardLoiVanKyLan" => 5,
-            "shardCuuTieuThanhLoan" => 6, "shardHuyenMinhLinhQuy" => 7,
+            "shardCuuTieuThanhLoan" => 6, "shardHuyenMinhLinhQuy" => 7, "shardThietDan" => 8,
             null when legacyDragon => 3,
             _ => sect == "huyetkhe" ? 2 : sect == "dankhe" ? 1 : 0
         };

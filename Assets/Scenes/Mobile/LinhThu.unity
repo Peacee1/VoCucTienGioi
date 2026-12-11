@@ -332,6 +332,7 @@ MonoBehaviour:
     button: {fileID: 10584}
     border: {fileID: 10643}
   - shardKey: shardThietDan
+    swordAuraPrefab: {fileID: 11400000, guid: 8bd5c21ce51945d6b340a756ea0cea35, type: 3}
     beastName: "Thiết Đản"
     firePrefab: {fileID: 7521188490875130075, guid: f0c2aa40c52f42318b1198a58f5af477, type: 3}
     previewOnly: 1
