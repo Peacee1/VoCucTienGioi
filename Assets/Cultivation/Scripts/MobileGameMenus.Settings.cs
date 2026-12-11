@@ -10,9 +10,78 @@ public sealed partial class MobileGameMenus {
  foreach(string name in new[]{"Music","Sound"}){string key=name;var slider=settingsLayout.Find(name+"/Slider").GetComponent<Slider>();slider.SetValueWithoutNotify(PlayerPrefs.GetFloat("Mobile."+key+"Volume",.8f));slider.onValueChanged.AddListener(value=>{PlayerPrefs.SetFloat("Mobile."+key+"Volume",value);ApplySettingsAudio();});var toggle=settingsLayout.Find(name+"/Enabled").GetComponent<Toggle>();toggle.SetIsOnWithoutNotify(PlayerPrefs.GetInt("Mobile."+key+"Enabled",1)==1);toggle.onValueChanged.AddListener(value=>{PlayerPrefs.SetInt("Mobile."+key+"Enabled",value?1:0);ApplySettingsAudio();});}
  for(int i=0;i<3;i++){int quality=i;var toggle=settingsLayout.Find("Quality "+i).GetComponent<Toggle>();toggle.onValueChanged.RemoveAllListeners();toggle.SetIsOnWithoutNotify(MobileGraphicsSettings.Selected==i);toggle.onValueChanged.AddListener(value=>{if(!value){if(!toggle.group&&MobileGraphicsSettings.Selected==quality)SyncGraphicsToggles();return;}MobileGraphicsSettings.Select(quality);SyncGraphicsToggles();});}
  SyncGraphicsToggles();
+ BindDeleteAccount();
  settingsLayout.Find("Logout").GetComponent<Button>().onClick.AddListener(()=>StartCoroutine(SettingsLogout()));settingsLayout.Find("Redeem").GetComponent<Button>().onClick.AddListener(()=>{MobileUIPanelMotion.SetVisible(settingsLayout.Find("Redeem Form").gameObject,true);settingsLayout.Find("Redeem Form/Message").GetComponent<Text>().text="Tính năng đổi mã quà chưa được kết nối máy chủ.";});settingsLayout.Find("Redeem Form/Close").GetComponent<Button>().onClick.AddListener(()=>MobileUIPanelMotion.SetVisible(settingsLayout.Find("Redeem Form").gameObject,false));MobileUIPanelMotion.SetVisible(settingsRoot.gameObject,false);ApplySettingsAudio();}
  void SyncGraphicsToggles(){if(!settingsLayout)return;for(int i=0;i<3;i++){var part=settingsLayout.Find("Quality "+i);var toggle=part?part.GetComponent<Toggle>():null;if(toggle)toggle.SetIsOnWithoutNotify(MobileGraphicsSettings.Selected==i);}}
  void OpenSettings(){if(!settingsRoot)BindSettings();if(!settingsRoot)return;CloseSceneScreens();MobileUIPanelMotion.SetVisible(settingsRoot.gameObject,true);settingsRoot.SetAsLastSibling();SyncGraphicsToggles();Canvas.ForceUpdateCanvases();MobileSafeArea.Fit(settingsLayout,new Vector2(430,680));settingsLayout.Find("Account").GetComponent<Text>().text="ID: "+(State?.userId??"—")+"\nPhiên bản: v"+Application.version;}
+ [Serializable] sealed class DeleteAccountRequest { public string password; public bool confirm = true; }
+ RectTransform deleteAccountDialog;
+ InputField deleteAccountPassword;
+ Text deleteAccountMessage;
+ Button confirmDeleteAccount, cancelDeleteAccount;
+ bool deletingAccount;
+
+ void BindDeleteAccount()
+ {
+     HuntButton(settingsLayout,"Xóa tài khoản",105,580,180,40,OpenDeleteAccount);
+     deleteAccountDialog = HuntRect(settingsLayout,"Xác nhận xóa tài khoản",0,0,390,650);
+     deleteAccountDialog.gameObject.AddComponent<Image>().color = HuntInk;
+     HuntText(deleteAccountDialog,"Xóa tài khoản",25,95,340,48,24,HuntGold,TextAnchor.MiddleCenter);
+     HuntText(deleteAccountDialog,
+         "Bạn sẽ được đăng xuất trên mọi thiết bị. Nhân vật và dữ liệu tài khoản được lưu trong 30 ngày, sau đó sẽ bị xóa vĩnh viễn.",
+         35,162,320,112,17,Color.white);
+     HuntText(deleteAccountDialog,"Nhập mật khẩu hiện tại để xác nhận",35,284,320,36,16,HuntGold);
+     var box = HuntRect(deleteAccountDialog,"Mật khẩu",35,326,320,46);
+     var background = box.gameObject.AddComponent<Image>();
+     background.color = HuntJade;
+     deleteAccountPassword = box.gameObject.AddComponent<InputField>();
+     deleteAccountPassword.targetGraphic = background;
+     deleteAccountPassword.textComponent = HuntText(box,"",10,0,300,46,18,Color.white);
+     deleteAccountPassword.contentType = InputField.ContentType.Password;
+     deleteAccountPassword.characterLimit = 128;
+     deleteAccountMessage = HuntText(deleteAccountDialog,"",35,381,320,68,15,HuntGold);
+     cancelDeleteAccount = HuntButton(deleteAccountDialog,"Quay lại",35,470,145,46,CloseDeleteAccount);
+     confirmDeleteAccount = HuntButton(deleteAccountDialog,"Xác nhận xóa",202,470,153,46,
+         ()=> { if (!deletingAccount) StartCoroutine(SubmitDeleteAccount()); });
+     confirmDeleteAccount.targetGraphic.color = new Color(.48f,.17f,.16f);
+     deleteAccountDialog.gameObject.SetActive(false);
+ }
+
+ void OpenDeleteAccount()
+ {
+     deleteAccountPassword.text = "";
+     deleteAccountMessage.text = "";
+     deleteAccountDialog.SetAsLastSibling();
+     deleteAccountDialog.gameObject.SetActive(true);
+ }
+
+ void CloseDeleteAccount()
+ {
+     deleteAccountPassword.text = "";
+     deleteAccountDialog.gameObject.SetActive(false);
+ }
+
+ IEnumerator SubmitDeleteAccount()
+ {
+     if (deleteAccountPassword.text.Length < 8) {
+         deleteAccountMessage.text = "Hãy nhập mật khẩu hiện tại.";
+         yield break;
+     }
+     string payload = JsonUtility.ToJson(new DeleteAccountRequest { password = deleteAccountPassword.text });
+     deleteAccountPassword.text = "";
+     deletingAccount = true;
+     cancelDeleteAccount.interactable = confirmDeleteAccount.interactable = deleteAccountPassword.interactable = false;
+     deleteAccountMessage.text = "Đang gửi yêu cầu…";
+     bool accepted = false;
+     yield return Request("mobile/account-deletion",payload,_=>accepted=true,note:message=>deleteAccountMessage.text=message);
+     deletingAccount = false;
+     cancelDeleteAccount.interactable = confirmDeleteAccount.interactable = deleteAccountPassword.interactable = true;
+     if (accepted) {
+         MobileEntry.ClearSession();
+         SceneManager.LoadScene("MobileEntry");
+     }
+ }
+
  void ApplySettingsAudio()
  {
      foreach (var source in FindObjectsByType<AudioSource>(FindObjectsInactive.Include))
