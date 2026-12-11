@@ -46,17 +46,26 @@ SubShader {
   float2 paintUV = uv;
   bool mane = uv.x>.42 && uv.y>.39;
   bool tuft = uv.x<.34 && uv.y>.61;
-  bool ankles = uv.y<.32;
+  // Source artwork registration: left to right, each cuff ends just above its paw.
+  float4 cuff = uv.x<.295 ? float4(.214,.056,.096,.300) :
+                uv.x<.455 ? float4(.381,.052,.107,.222) :
+                uv.x<.655 ? float4(.555,.077,.085,.279) :
+                            float4(.762,.082,.084,.256);
+  bool ankles = abs(uv.x-cuff.x)<cuff.y && uv.y>cuff.z-.01 && uv.y<cuff.w+.04;
   if (mane || tuft || ankles) {
    // Displace the painted contour itself. Each lock has its own rise and curl.
-   float tips = mane ? smoothstep(.67,.94,uv.y) :
-                tuft ? smoothstep(.70,.95,uv.y) : smoothstep(.13,.24,uv.y);
-   float phase = uv.x*(ankles ? 95 : 46) + uv.y*9;
-   float rise = .64*sin(t*6.4+phase) + .36*sin(t*9.7-phase*.81);
-   float curl = sin(t*5.2+phase+uv.y*10);
-   float reach = (ankles ? .026 : .044)*tips*(1+.2*pulse);
-   paintUV.y -= reach*rise;
-   paintUV.x += reach*(.30*curl+.16*rise);
+   float root = mane ? .67 : tuft ? .70 : cuff.z+.023;
+   float height = mane ? .28 : tuft ? .25 : cuff.w-root;
+   float h = saturate((uv.y-root)/height);
+   float tips = h*h*(3-2*h);
+   float width = ankles ? cuff.y : .15;
+   float lane = ankles ? (uv.x-cuff.x)/width : uv.x/width;
+   // Curves travel from root to tip. Faster ripples ride on the slower rising plume.
+   float phase = h*5.8 - t*5.9 + lane*1.7;
+   float eddy = sin(phase + .68*sin(phase*.58-lane)) + .31*sin(h*10.4-t*8.3-lane*2.2);
+   float lift = .66*sin(phase+lane*.9)+.34*sin(h*8.5-t*7.7+lane*2.9);
+   paintUV.x += width*.105*tips*eddy;
+   paintUV.y -= height*.14*tips*lift*(1+.2*pulse);
    half4 ink;
    half coverage;
    if (mane) {
@@ -66,9 +75,12 @@ SubShader {
     ink = tex2D(_PaintedBeast,paintUV);
     // Ivory tuft and ochre cuffs are separate painted colours from the red skin.
     float mask = tuft ? smoothstep(.69,.83,ink.g/max(.01,ink.r)) :
-                        smoothstep(.04,.13,ink.g-ink.b)*smoothstep(.55,.67,ink.g/max(.01,ink.r));
+                        smoothstep(.11,.19,(ink.g-ink.b)/max(.01,ink.r))*smoothstep(.47,.61,ink.g/max(.01,ink.r));
     coverage = ink.a*mask;
    }
+   // Briefly thin the ends as a rising eddy passes, keeping the contact band solid.
+   float breakup = smoothstep(.61,.94,tips)*smoothstep(.64,1.1,eddy)*smoothstep(.2,.85,-lift);
+   coverage *= 1-.72*breakup;
    float value = dot(ink.rgb,float3(.30,.53,.17));
    float heat = saturate(value*.95+.05+pulse*.04);
    half3 shade = mane ? half3(.46,.075,.11) : half3(.67,.24,.10);
