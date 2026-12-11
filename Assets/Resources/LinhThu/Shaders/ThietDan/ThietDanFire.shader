@@ -1,6 +1,8 @@
 Shader "TuTien/Mobile/UI/ThietDanFire" {
 Properties {
  [PerRendererData] _MainTex("Spirit texture",2D)="white"{}
+ _ManeShape("Painted mane contour",2D)="black"{}
+ _PaintedBeast("Tail and ankle contours",2D)="black"{}
  _Color("Tint",Color)=(1,1,1,1)
  _StencilComp("Stencil Comparison",Float)=8
  _Stencil("Stencil ID",Float)=0
@@ -28,6 +30,7 @@ SubShader {
  struct v2f {float4 vertex:SV_POSITION;fixed4 color:COLOR;float4 uv:TEXCOORD0;float4 local:TEXCOORD1;};
  sampler2D _MainTex;fixed4 _TextureSampleAdd;fixed4 _Color;float4 _ClipRect;
  v2f vert(appdata v){v2f o;o.local=v.vertex;o.vertex=UnityObjectToClipPos(v.vertex);o.uv=v.uv;o.color=v.color*_Color;return o;}
+ sampler2D _ManeShape, _PaintedBeast;
  fixed4 frag(v2f i):SV_Target {
   // Coordinates follow the uncropped portrait. Padding leaves room for the flame tips.
   float2 uv = (i.uv.xy - .5) * 1.06 + .5;
@@ -39,23 +42,47 @@ SubShader {
   uv.x -= .018 * tail * travel * sway;
   uv.y -= .012 * tail * sin(t * 1.7 - travel * 1.8 + .65);
 
-  float tuft = (1 - smoothstep(.29, .38, uv.x)) * smoothstep(.58, .82, uv.y);
-  float cuffs = smoothstep(.055, .11, uv.y) * (1 - smoothstep(.19, .255, uv.y));
-  // Anchor the split edges beside the ears, horns and shoulder. Only the exposed locks travel.
-  float crest = smoothstep(.85, .96, uv.y);
-  float sideLocks = (1 - smoothstep(.50, .62, uv.x)) * smoothstep(.55, .65, uv.y);
-  float rightTips = smoothstep(.89, .94, uv.x) * smoothstep(.62, .70, uv.y);
-  float maneTips = max(crest, max(sideLocks, rightTips));
-  float maneLayer = i.uv.w;
-  float heat = lerp(max(tuft, cuffs), maneTips, maneLayer);
-  float wave = sin(6.4*t + 41*uv.x - 12*uv.y) + .42*sin(9.1*t - 63*uv.x - 14*uv.y);
-  float amplitude = heat * (1 + pulse * .75) * lerp(1, 2.6, maneLayer);
-  uv.x -= .0045 * amplitude * wave;
-  uv.y -= .0065 * amplitude * (.55 + .45*sin(t*7.3 - uv.y*17 + uv.x*38));
-  fixed4 col = tex2D(_MainTex, saturate(uv)) + _TextureSampleAdd;
-  col.a *= step(0, min(uv.x,uv.y)) * step(max(uv.x,uv.y),1);
-  half glow = saturate(heat * (.16 + .12 * wave + pulse * .2) * lerp(1, 1.6, maneLayer));
-  col.rgb = lerp(col.rgb, half3(1,.75,.36),glow);
+  fixed4 col = tex2D(_MainTex,saturate(uv)) + _TextureSampleAdd;
+  float2 paintUV = uv;
+  bool mane = uv.x>.42 && uv.y>.39;
+  bool tuft = uv.x<.34 && uv.y>.61;
+  bool ankles = uv.y<.32;
+  if (mane || tuft || ankles) {
+   // Pin roots to the body. Only the exposed tips breathe with the updraft.
+   float tips = mane ? smoothstep(.72,.98,uv.y) :
+                tuft ? smoothstep(.73,.98,uv.y) : smoothstep(.14,.28,uv.y);
+   paintUV.x += .004*tips*sin(uv.y*28-t*4.6+uv.x*16)*(1+.4*pulse);
+   half4 ink;
+   half coverage;
+   if (mane) {
+    ink = tex2D(_ManeShape,paintUV);
+    coverage = ink.a;
+   } else {
+    ink = tex2D(_PaintedBeast,paintUV);
+    // Ivory tuft and ochre cuffs are separate painted colours from the red skin.
+    float mask = tuft ? smoothstep(.69,.83,ink.g/max(.01,ink.r)) :
+                        smoothstep(.04,.13,ink.g-ink.b)*smoothstep(.55,.67,ink.g/max(.01,ink.r));
+    coverage = ink.a*mask;
+   }
+   float flow = .5+.5*sin(paintUV.y*32-t*5+2.4*sin(paintUV.x*27-t*1.7));
+   float value = dot(ink.rgb,float3(.30,.53,.17));
+   float heat = saturate(value*.80+flow*.22+pulse*.12);
+   half3 shade = mane ? half3(.46,.075,.11) : half3(.67,.24,.10);
+   half3 light = mane ? half3(.89,.31,.28) : half3(1,.76,.39);
+   half3 flame = lerp(shade,light,heat);
+   flame = lerp(flame,half3(1,.96,.86),smoothstep(.73,.92,heat));
+   float alpha = coverage+col.a*(1-coverage);
+   col.rgb = (flame*coverage+col.rgb*col.a*(1-coverage))/max(.0001,alpha);
+   col.a = alpha;
+   if (mane) {
+    // Recover missing coverage at the cut lines from the registered intact portrait.
+    half4 intact = tex2D(_PaintedBeast,uv);
+    float missing = max(0.0,intact.a-alpha);
+    float repaired = alpha+missing;
+    col.rgb = (col.rgb*alpha + intact.rgb*missing)/max(.0001,repaired);
+    col.a = repaired;
+   }
+  }
   col *= i.color;
   #ifdef UNITY_UI_CLIP_RECT
   col.a*=UnityGet2DClipping(i.local.xy,_ClipRect);
