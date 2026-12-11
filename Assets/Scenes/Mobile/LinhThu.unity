@@ -335,7 +335,7 @@ MonoBehaviour:
     swordAuraPrefab: {fileID: 11400000, guid: 8bd5c21ce51945d6b340a756ea0cea35, type: 3}
     beastName: "Thiết Đản"
     firePrefab: {fileID: 7521188490875130075, guid: f0c2aa40c52f42318b1198a58f5af477, type: 3}
-    previewOnly: 1
+    shardIcon: {fileID: 21300000, guid: 6b6b2d92f8394d20a9bc4e452cca25d4, type: 3}
     portrait: {fileID: 21300000, guid: ebb0864d88c0465e9a073045da70d38b, type: 3}
     button: {fileID: 18584}
     border: {fileID: 18643}

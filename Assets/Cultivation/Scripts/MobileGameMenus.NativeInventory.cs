@@ -70,7 +70,7 @@ public sealed partial class MobileGameMenus
   if(item.gem!=null)return BagGroup.Gem;
   return item.key switch {
    "ten" or "twenty" or "day" or "pill" => BagGroup.Training,
-   "shardGiaoLong" or "shardNganSuongHo" or "shardLoiVanKyLan" or "shardCuuTieuThanhLoan" or "shardHuyenMinhLinhQuy" => BagGroup.Material,
+   "shardGiaoLong" or "shardNganSuongHo" or "shardLoiVanKyLan" or "shardCuuTieuThanhLoan" or "shardHuyenMinhLinhQuy" or "shardThietDan" => BagGroup.Material,
    "herbTuLinhThao" or "herbKimLoSam" or "herbXichDiemChi" or "herbDiaMachDang" or "herbNguyetHoaLien" or "seedTuLinhThao" or "seedKimLoSam" or "seedXichDiemChi" or "seedDiaMachDang" or "seedNguyetHoaLien" or "enhanceStone" => BagGroup.Material,
    "retainerOuterTicket" or "retainerInnerTicket" or "retainerEliteTicket" => BagGroup.Card,
    "sectTransfer" => BagGroup.Card,

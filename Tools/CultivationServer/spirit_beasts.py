@@ -6,7 +6,7 @@ from threading import Lock
 from contextlib import closing
 
 SHARDS = ('shardGiaoLong', 'shardNganSuongHo', 'shardLoiVanKyLan',
-          'shardCuuTieuThanhLoan', 'shardHuyenMinhLinhQuy')
+          'shardCuuTieuThanhLoan', 'shardHuyenMinhLinhQuy', 'shardThietDan')
 
 
 def install(path):
@@ -110,4 +110,4 @@ def handle(path, progress, token, data):
             levels[key] = level + 1
             db.execute('INSERT OR REPLACE INTO spirit_beasts VALUES(?,?,?)', (user, key, level + 1))
         return 200, {'equippedSword':sword, 'beasts': [dict(shard=k, count=items.get(k, 0), level=levels.get(k, 0),
-                                     bonuses=panel_bonuses(k, levels.get(k, 0)), required=cost(levels.get(k, 0))) for k in (*SHARDS, 'shardThietDan')]}
+                                     bonuses=panel_bonuses(k, levels.get(k, 0)), required=cost(levels.get(k, 0))) for k in SHARDS]}
