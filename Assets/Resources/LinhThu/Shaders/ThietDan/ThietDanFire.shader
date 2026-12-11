@@ -29,20 +29,23 @@ SubShader {
  struct appdata {float4 vertex:POSITION;float4 color:COLOR;float4 uv:TEXCOORD0;};
  struct v2f {float4 vertex:SV_POSITION;fixed4 color:COLOR;float4 uv:TEXCOORD0;float4 local:TEXCOORD1;};
  sampler2D _MainTex;fixed4 _TextureSampleAdd;fixed4 _Color;float4 _ClipRect;
- v2f vert(appdata v){v2f o;o.local=v.vertex;o.vertex=UnityObjectToClipPos(v.vertex);o.uv=v.uv;o.color=v.color*_Color;return o;}
+ v2f vert(appdata v) {
+  float breath = .5-.5*cos(_Time.y*1.90);
+  float2 artUV = (v.uv.xy-.5)*1.06+.5;
+  float lift = lerp(-.012,.021,smoothstep(.31,.47,artUV.y));
+  float spread = .010*clamp((artUV.x-.46)/.17,-1,1);
+  v.vertex.xy += float2(spread,lift)*v.uv.w*breath;
+  v2f o;
+  o.local=v.vertex; o.vertex=UnityObjectToClipPos(v.vertex);
+  o.uv=v.uv; o.color=v.color*_Color;
+  return o;
+ }
  sampler2D _ManeShape, _PaintedBeast;
  fixed4 frag(v2f i):SV_Target {
   // Coordinates follow the uncropped portrait. Padding leaves room for the flame tips.
   float2 uv = (i.uv.xy - .5) * 1.06 + .5;
   float t = _Time.y;
   float pulse = saturate(i.uv.z);
-  // Expand around the ribs: lift the withers and let the underside drop on inhalation.
-  float breath = .5-.5*cos(t*1.90);
-  float torso = smoothstep(.18,.44,uv.x)*(1-smoothstep(.77,.97,uv.x))
-              * smoothstep(.22,.34,uv.y)*(1-smoothstep(.63,.84,uv.y));
-  float lift = lerp(-.010,.019,smoothstep(.31,.50,uv.y));
-  float widen = .011*clamp((uv.x-.47)/.29,-1.0,1.0);
-  uv -= float2(widen,lift)*torso*breath;
   float tail = (1 - smoothstep(.18, .48, uv.x)) * smoothstep(.27, .46, uv.y);
   float travel = saturate((.46 - uv.x) * 1.6 + (uv.y - .43));
   float sway = sin(t * 1.7 - travel * 1.8);

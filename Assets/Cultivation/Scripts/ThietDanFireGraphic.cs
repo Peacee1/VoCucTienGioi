@@ -42,16 +42,37 @@ public sealed class ThietDanFireGraphic : MaskableGraphic, IPointerClickHandler
         float fit = Mathf.Min(rect.width / size.x, rect.height / size.y);
         Vector2 half = size * (fit * .5f);
         float pulse = Mathf.Sin(Mathf.Clamp01((Time.unscaledTime - displayStarted) / 1.25f) * Mathf.PI);
-        for (int i = 0; i < 4; i++)
+        const int columns = 40, rows = 36;
+        int stride = columns + 1;
+        for (int y = 0; y <= rows; y++)
         {
-            Vector2 uv = new Vector2(i >= 2 ? 1 : 0, i == 1 || i == 2 ? 1 : 0);
-            var vertex = UIVertex.simpleVert;
-            vertex.position = rect.center + Vector2.Scale(uv * 2 - Vector2.one, half);
-            vertex.color = color;
-            vertex.uv0 = new Vector4(uv.x, uv.y, pulse, isMane ? 1f : 0f);
-            mesh.AddVert(vertex);
+            for (int x = 0; x <= columns; x++)
+            {
+                Vector2 uv = new Vector2((float)x / columns, (float)y / rows);
+                Vector2 artUV = (uv - Vector2.one * .5f) * 1.06f + Vector2.one * .5f;
+                float weight = isMane ? 0f : ChestWeight(artUV);
+                var vertex = UIVertex.simpleVert;
+                vertex.position = rect.center + Vector2.Scale(uv * 2 - Vector2.one, half);
+                vertex.color = color;
+                vertex.uv0 = new Vector4(uv.x, uv.y, pulse, weight * size.y * fit);
+                mesh.AddVert(vertex);
+                if (x == 0 || y == 0) continue;
+                int topRight = y * stride + x;
+                int bottomLeft = topRight - stride - 1;
+                mesh.AddTriangle(bottomLeft, topRight - 1, topRight);
+                mesh.AddTriangle(topRight, topRight - stride, bottomLeft);
+            }
         }
-        mesh.AddTriangle(0, 1, 2);
-        mesh.AddTriangle(2, 3, 0);
+    }
+
+    // Weight in the source portrait. Fade out before the neck seam and the legs.
+    private static float ChestWeight(Vector2 uv)
+    {
+        float neck = Mathf.InverseLerp(.45f, .72f, uv.x);
+        float top = Mathf.Lerp(.55f, .41f, neck);
+        float sides = Mathf.SmoothStep(0, 1, Mathf.InverseLerp(.23f, .43f, uv.x))
+                    * Mathf.SmoothStep(0, 1, Mathf.InverseLerp(.75f, .59f, uv.x));
+        float bottom = Mathf.SmoothStep(0, 1, Mathf.InverseLerp(.235f, .34f, uv.y));
+        return sides * bottom * Mathf.SmoothStep(0, 1, Mathf.InverseLerp(top, top - .060f, uv.y));
     }
 }
