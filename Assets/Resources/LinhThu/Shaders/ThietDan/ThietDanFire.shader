@@ -46,12 +46,24 @@ SubShader {
   float2 paintUV = uv;
   bool mane = uv.x>.42 && uv.y>.39;
   bool tuft = uv.x<.34 && uv.y>.61;
-  bool ankles = uv.y<.32;
+  // Painted cuff bounds (centre X, half width, bottom Y, top Y), from left to right.
+  float4 cuff = uv.x<.30 ? float4(.215,.054,.090,.304) :
+                uv.x<.46 ? float4(.380,.052,.102,.232) :
+                uv.x<.66 ? float4(.556,.073,.078,.274) :
+                           float4(.763,.078,.079,.252);
+  bool ankles = abs(uv.x-cuff.x)<cuff.y && uv.y>cuff.z && uv.y<cuff.w+.02;
   if (mane || tuft || ankles) {
    // Pin roots to the body. Only the exposed tips breathe with the updraft.
    float tips = mane ? smoothstep(.72,.98,uv.y) :
                 tuft ? smoothstep(.73,.98,uv.y) : smoothstep(.14,.28,uv.y);
    paintUV.x += .004*tips*sin(uv.y*28-t*4.6+uv.x*16)*(1+.4*pulse);
+   if (ankles) {
+    float height = cuff.w-cuff.z;
+    float h = smoothstep(.20,.95,(uv.y-cuff.z)/height);
+    float phase = uv.x*57 + h*3.8 - t*5.4;
+    paintUV.x = uv.x + cuff.y*.13*h*sin(phase);
+    paintUV.y = uv.y + height*.095*h*(sin(phase+.7)+.22*sin(phase*1.7));
+   }
    half4 ink;
    half coverage;
    if (mane) {
@@ -61,7 +73,7 @@ SubShader {
     ink = tex2D(_PaintedBeast,paintUV);
     // Ivory tuft and ochre cuffs are separate painted colours from the red skin.
     float mask = tuft ? smoothstep(.69,.83,ink.g/max(.01,ink.r)) :
-                        smoothstep(.04,.13,ink.g-ink.b)*smoothstep(.55,.67,ink.g/max(.01,ink.r));
+                        smoothstep(.11,.19,(ink.g-ink.b)/max(.01,ink.r))*smoothstep(.47,.61,ink.g/max(.01,ink.r));
     coverage = ink.a*mask;
    }
    float flow = .5+.5*sin(paintUV.y*32-t*5+2.4*sin(paintUV.x*27-t*1.7));
