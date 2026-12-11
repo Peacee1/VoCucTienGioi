@@ -1210,6 +1210,30 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
     private double autoNormalDamage;
     private double nextAutoAction;
     private bool autoDowned;
+    private ExpeditionAutoPath autoPath;
+    private readonly Dictionary<object,double> blockedAutoTargets = new();
+    private double retryCircleAt;
+
+    private bool AutoDirection(Vector2 from, Vector2 goal, float stopRange, Vector2 center,
+        float radiusSquared, double now, out Vector2 direction)
+    {
+        if (autoPath == null)
+        {
+            string scene = gameObject.scene.path;
+            if (scene == MobileExpeditionMapPicker.MineScene) autoPath = new ExpeditionAutoPath(CrystalMineTerrain.Clearance);
+            else if (scene == MobileExpeditionMapPicker.SeaScene) autoPath = new ExpeditionAutoPath(LongCungTerrain.Clearance);
+            else { direction = (goal-from).normalized; return true; }
+        }
+        return autoPath.Direction(from,goal,stopRange,center,radiusSquared,now,out direction);
+    }
+
+    private bool AutoTargetBlocked(object candidate,double now)
+    {
+        if (!blockedAutoTargets.TryGetValue(candidate,out double until)) return false;
+        if (until>now) return true;
+        blockedAutoTargets.Remove(candidate);
+        return false;
+    }
 
     private void Update()
     {
@@ -1232,14 +1256,24 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
         float safeRadius = hasCircle ? Mathf.Max(.1f, huntState.radius - 1.5f) : float.PositiveInfinity;
         if ((ground - center).sqrMagnitude > safeRadius * safeRadius)
         {
-            controls.AutoMovement = ExpeditionTerrain.Project(center - ground).normalized;
+            if(now >= retryCircleAt)
+            {
+                if(AutoDirection(ground,center,Mathf.Max(0,safeRadius-.5f),center,float.PositiveInfinity,now,out var inward))
+                    controls.AutoMovement = ExpeditionTerrain.Project(inward).normalized;
+                else retryCircleAt=now+.6;
+            }
             return;
         }
-        if (!TryAutoTarget(ground, center, safeRadius * safeRadius, out var target, out float distance, out var beastTarget)) return;
+        if (!TryAutoTarget(ground, center, safeRadius * safeRadius, out var target, out float distance, out var beastTarget,out var candidate,now)) return;
 
         if (distance > MobileExpeditionControls.AttackRange - .4f)
         {
-            var direction = target - ground;
+            if(!AutoDirection(ground,target,MobileExpeditionControls.AttackRange-1.5f,center,safeRadius*safeRadius,now,out var direction))
+            {
+                if(blockedAutoTargets.Count>=256) blockedAutoTargets.Clear();
+                blockedAutoTargets[candidate]=now+3;
+                return;
+            }
             controls.AutoMovement = ExpeditionTerrain.Project(direction).normalized;
         }
         if (sending || pendingAction >= 0 || now < nextAutoAction) return;
@@ -1303,19 +1337,21 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
         return false;
     }
 
-    private bool TryAutoTarget(Vector2 ground, Vector2 center, float safeRadiusSquared, out Vector2 point, out float distance, out Beast beastTarget)
+    private bool TryAutoTarget(Vector2 ground, Vector2 center, float safeRadiusSquared, out Vector2 point, out float distance, out Beast beastTarget, out object candidate, double now)
     {
+        candidate = null;
         beastTarget = null;
         point = default;
         float nearest = 24f * 24f;
         bool found = false;
         foreach (var peer in peers.Values)
         {
-            if (!peer.targetable || peer.sect == playerSect || (peer.ground - center).sqrMagnitude > safeRadiusSquared) continue;
+            if (!peer.targetable || peer.sect == playerSect || AutoTargetBlocked(peer,now) || (peer.ground - center).sqrMagnitude > safeRadiusSquared) continue;
             float squared = (peer.ground - ground).sqrMagnitude;
             if (squared >= nearest) continue;
             nearest = squared;
             point = peer.ground;
+            candidate = peer;
             found = true;
         }
         if (!found)
@@ -1323,7 +1359,7 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
             nearest = float.PositiveInfinity;
             foreach (var view in views.Values)
             {
-                if (view.state.hp <= 0) continue;
+                if (view.state.hp <= 0 || AutoTargetBlocked(view,now)) continue;
                 var position = new Vector2(view.state.x, view.state.y);
                 if ((position - center).sqrMagnitude > safeRadiusSquared) continue;
                 float squared = (position - ground).sqrMagnitude;
@@ -1331,6 +1367,7 @@ public sealed partial class ExpeditionBeastView : MonoBehaviour
                 nearest = squared;
                 point = position;
                 beastTarget = view.state;
+                candidate = view;
                 found = true;
             }
         }
