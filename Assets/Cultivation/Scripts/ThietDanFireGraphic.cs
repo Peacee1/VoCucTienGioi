@@ -49,12 +49,10 @@ public sealed class ThietDanFireGraphic : MaskableGraphic, IPointerClickHandler
             for (int x = 0; x <= columns; x++)
             {
                 Vector2 uv = new Vector2((float)x / columns, (float)y / rows);
-                Vector2 artUV = (uv - Vector2.one * .5f) * 1.06f + Vector2.one * .5f;
-                float weight = isMane ? 0f : ChestWeight(artUV);
                 var vertex = UIVertex.simpleVert;
                 vertex.position = rect.center + Vector2.Scale(uv * 2 - Vector2.one, half);
                 vertex.color = color;
-                vertex.uv0 = new Vector4(uv.x, uv.y, pulse, weight * size.y * fit);
+                vertex.uv0 = new Vector4(uv.x, uv.y, pulse, isMane ? -size.y * fit : size.y * fit);
                 mesh.AddVert(vertex);
                 if (x == 0 || y == 0) continue;
                 int topRight = y * stride + x;
@@ -63,16 +61,5 @@ public sealed class ThietDanFireGraphic : MaskableGraphic, IPointerClickHandler
                 mesh.AddTriangle(topRight, topRight - stride, bottomLeft);
             }
         }
-    }
-
-    // Weight in the source portrait. Fade out before the neck seam and the legs.
-    private static float ChestWeight(Vector2 uv)
-    {
-        float neck = Mathf.InverseLerp(.45f, .72f, uv.x);
-        float top = Mathf.Lerp(.55f, .41f, neck);
-        float sides = Mathf.SmoothStep(0, 1, Mathf.InverseLerp(.23f, .43f, uv.x))
-                    * Mathf.SmoothStep(0, 1, Mathf.InverseLerp(.75f, .59f, uv.x));
-        float bottom = Mathf.SmoothStep(0, 1, Mathf.InverseLerp(.235f, .34f, uv.y));
-        return sides * bottom * Mathf.SmoothStep(0, 1, Mathf.InverseLerp(top, top - .060f, uv.y));
     }
 }

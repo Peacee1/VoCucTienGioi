@@ -32,9 +32,17 @@ SubShader {
  v2f vert(appdata v) {
   float breath = .5-.5*cos(_Time.y*1.90);
   float2 artUV = (v.uv.xy-.5)*1.06+.5;
+  float top = lerp(.55,.41,saturate((artUV.x-.45)/.27));
+  float ribs = smoothstep(.23,.43,artUV.x)*(1-smoothstep(.59,.75,artUV.x))
+             * smoothstep(.235,.34,artUV.y)*(1-smoothstep(top-.060,top,artUV.y));
   float lift = lerp(-.012,.021,smoothstep(.31,.47,artUV.y));
   float spread = .010*clamp((artUV.x-.46)/.17,-1,1);
-  v.vertex.xy += float2(spread,lift)*v.uv.w*breath;
+  float2 chestOffset = float2(spread,lift)*(v.uv.w>=0 ? ribs : 0);
+  // The face and horns share one rigid translation; only the nape blends into the torso.
+  float neckBase = lerp(.50,.32,smoothstep(.44,.72,artUV.x));
+  float head = smoothstep(.34,.43,artUV.x)*smoothstep(neckBase,neckBase+.11,artUV.y);
+  float2 offset = lerp(chestOffset,float2(0,.009),head);
+  v.vertex.xy += offset*abs(v.uv.w)*breath;
   v2f o;
   o.local=v.vertex; o.vertex=UnityObjectToClipPos(v.vertex);
   o.uv=v.uv; o.color=v.color*_Color;
