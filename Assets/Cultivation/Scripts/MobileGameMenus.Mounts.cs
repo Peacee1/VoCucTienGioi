@@ -2,10 +2,10 @@ using System;using UnityEngine;using UnityEngine.UI;
 public sealed partial class MobileGameMenus {
  static string LotusPartBonus(string key, int stars = 1) => key switch
  {
-  "ghostBoatProw" => $"Công gốc +{5 * stars}%",
-  "ghostBoatHull" => $"Máu gốc +{5 * stars}%",
-  "ghostBoatStern" => $"Tỷ lệ bạo kích +{2 * stars}%",
-  "ghostBoatOars" => $"Sát thương bạo kích +{5 * stars}%",
+  "ghostBoatProw" or "bichThuyGiao" => $"Công gốc +{5 * stars}%",
+  "ghostBoatHull" or "kimLanNgu" => $"Máu gốc +{5 * stars}%",
+  "ghostBoatStern" or "huyenGiapGiai" => $"Tỷ lệ bạo kích +{2 * stars}%",
+  "ghostBoatOars" or "ngocTraiVanXa" => $"Sát thương bạo kích +{5 * stars}%",
   _ => ""
  };
 
@@ -48,12 +48,16 @@ public sealed partial class MobileGameMenus {
    icon.enabled=icon.texture; icon.uvRect=new Rect(0,0,1,1);
    MountUI<Text>(page,"Inspector/Name").text=WaterPalaceNames[index];
    MountUI<Text>(page,"Inspector/Stars").text=cell.Find("Stars").GetComponent<Text>().text.Split('\n')[0];
-   MountUI<Text>(page,"Inspector/Stats").text=WaterPalaceBonuses[index]+"\nĐủ 4 mảnh: +45% tốc chạy khi cưỡi Ngọc Hải Diêu.";
+   MountUI<Text>(page,"Inspector/Stats").text=LotusPartBonus(WaterPalaceKeys[index], Mathf.Clamp(WaterPalaceStars(index),1,5))+"\nĐủ 4 mảnh: +45% tốc chạy khi cưỡi Ngọc Hải Diêu.";
   }
   (browser.GetComponent<MountGalleryLayout>() ?? browser.gameObject.AddComponent<MountGalleryLayout>()).Bind(previewFootOffset);
  }
  static readonly string[] WaterPalaceNames={"Bích Thủy Giao","Kim Lân Ngư","Huyền Giáp Giải","Ngọc Trai Vân Xà"};
- static readonly string[] WaterPalaceBonuses={"Công gốc +5%","Máu gốc +5%","Tỷ lệ bạo kích +2%","Sát thương bạo kích +5%"};
+ static readonly string[] WaterPalaceKeys={"bichThuyGiao","kimLanNgu","huyenGiapGiai","ngocTraiVanXa"};
+ int WaterPalaceStars(int index) => index switch {
+  0 => bag?.items?.bichThuyGiao ?? 0, 1 => bag?.items?.kimLanNgu ?? 0,
+  2 => bag?.items?.huyenGiapGiai ?? 0, 3 => bag?.items?.ngocTraiVanXa ?? 0, _ => 0
+ };
  WaterPalaceArt waterPalaceArt;
  void UpdateWaterPalaceCard(RectTransform page)
  {
@@ -63,18 +67,19 @@ public sealed partial class MobileGameMenus {
   if(!card){card=Instantiate(template,template.parent);card.name="Set 6";}
   if(!waterPalaceArt)waterPalaceArt=GameResources.Load<WaterPalaceArt>("Mobile/UI/Mounts/WaterPalaceArt");
   var items=bag?.items;
-  int[] counts={items?.bichThuyGiao??0,items?.kimLanNgu??0,items?.huyenGiapGiai??0,items?.ngocTraiVanXa??0};
+
   int owned=0;
-  for(int i=0;i<counts.Length;i++){
+  for(int i=0;i<WaterPalaceKeys.Length;i++){
    var cell=(RectTransform)card.Find("Member "+i);
    int selection=24+i;
+   int stars=Mathf.Clamp(WaterPalaceStars(i),0,5);
    var icon=cell.Find("Icon").GetComponent<RawImage>();
    icon.texture=waterPalaceArt?waterPalaceArt.members[i]:null;
    icon.enabled=icon.texture;icon.uvRect=new Rect(0,0,1,1);
    cell.Find("Name").GetComponent<Text>().text=WaterPalaceNames[i];
-   cell.Find("Stars").GetComponent<Text>().text=(counts[i]>0?"Đã sở hữu":"Chưa sở hữu")+"\n"+WaterPalaceBonuses[i];
-   if(counts[i]>0)owned++;
-   ApplyCollectionOwnership(cell,counts[i]>0);
+   cell.Find("Stars").GetComponent<Text>().text=(stars>0?stars+"/5 sao":"Chưa sở hữu")+"\n"+LotusPartBonus(WaterPalaceKeys[i],Mathf.Max(1,stars));
+   if(stars>0)owned++;
+   ApplyCollectionOwnership(cell,stars>0);
    MobileUIPanelMotion.SetVisible(cell.Find("Selected").gameObject,selectedMount==selection);
    var button=cell.GetComponent<Button>();
    button.onClick.RemoveAllListeners();
@@ -88,7 +93,7 @@ public sealed partial class MobileGameMenus {
   equip.interactable=owned==4 && !busy;
   equip.GetComponentInChildren<Text>(true).text=riding?"Bỏ cưỡi":owned==4?"Cưỡi":"Chưa mở khóa";
   equip.onClick.RemoveAllListeners();
-  equip.onClick.AddListener(()=>{if(!busy)StartCoroutine(Mutate("equipment/ride/"+(riding?"default":"jadeRay")));});
+  equip.onClick.AddListener(()=>{if(!busy)StartCoroutine(Mutate("equipment/ride/"+(riding?"none":"jadeRay")));});
  }
  void UpdateGhostBoatCard(RectTransform page)
  {
@@ -133,7 +138,10 @@ public sealed partial class MobileGameMenus {
   card.Find("Name").GetComponent<Text>().text="VI · Tử Liên Đài";
   card.Find("Status").GetComponent<Text>().text=collected+"/4 mảnh · +40% tốc chạy khi cưỡi";
   var equip=card.Find("Equip").GetComponent<Button>();
-  equip.interactable=false;
-  equip.GetComponentInChildren<Text>(true).text=collected==4?(items?.jadeRayRiding==1?"Dự bị":"Tự cưỡi"):"Chưa mở khóa";
+  bool riding=collected==4 && items.rideDisabled==0 && items.jadeRayRiding==0;
+  equip.interactable=collected==4 && !busy;
+  equip.GetComponentInChildren<Text>(true).text=riding?"Bỏ cưỡi":collected==4?"Cưỡi":"Chưa mở khóa";
+  equip.onClick.RemoveAllListeners();
+  equip.onClick.AddListener(()=>{if(!busy)StartCoroutine(Mutate("equipment/ride/"+(riding?"none":"lotus")));});
  }
 }

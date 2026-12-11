@@ -95,7 +95,8 @@ public sealed partial class MobileGameMenus
         description.horizontalOverflow=HorizontalWrapMode.Wrap;
         description.resizeTextForBestFit=true;
         description.resizeTextMinSize=10;description.resizeTextMaxSize=13;
-        string[] rows={"Use","Bulk","Dismiss"};
+        if(count==4)Instantiate(card.Find("Bulk"),card,false).name="Merge";
+        string[] rows=count==4?new[]{"Use","Bulk","Merge","Dismiss"}:new[]{"Use","Bulk","Dismiss"};
         for(int i=0;i<rows.Length;i++){
             var button=card.Find(rows[i]).GetComponent<Button>();
             button.gameObject.SetActive(i<count);
@@ -126,6 +127,9 @@ public sealed partial class MobileGameMenus
                     else ShowOpenQuantity(e);
                 },!busy&&CanBulkItem(e)));
             }
+            int tier=Array.IndexOf(MountChestKeys,e.key);
+            if(tier>=0 && tier<MountChestKeys.Length-1)
+                actions.Add(("Ghép",()=>ShowOpenQuantity(e,true),!busy && e.amount>=2));
             actions.Add(("Bỏ đi",DiscardNativeItem,!busy));
         }else actions.Add(("Đóng",null,true));
         ItemInformation(host,e,actions.ToArray());

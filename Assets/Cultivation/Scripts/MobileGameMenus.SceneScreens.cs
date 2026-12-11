@@ -504,7 +504,7 @@ public sealed partial class MobileGameMenus
    rider.parent.GetComponent<MobilePortraitMotion>()?.FollowRider(rider,rayMount);
    return;
   }
-  if(!unlocked)
+  if(!unlocked || parts?.rideDisabled==1)
   {
    if(mount)mount.gameObject.SetActive(false);
    return;

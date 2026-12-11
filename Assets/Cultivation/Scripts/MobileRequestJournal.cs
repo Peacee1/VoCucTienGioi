@@ -7,7 +7,7 @@ public static class MobileRequestJournal
 {
  [Serializable] public sealed class Pending { public string route,json,requestId; }
  static string Key(string account)=>"Mobile.Inventory.Pending.v1."+(account??"").Trim().ToLowerInvariant();
- public static bool Supports(string route)=>route!=null&&(route.StartsWith("bag/use/",StringComparison.Ordinal)||route.StartsWith("bag/discard/",StringComparison.Ordinal)||route.StartsWith("equipment/armor/enhance/",StringComparison.Ordinal)||route.StartsWith("equipment/armor/star/",StringComparison.Ordinal)||route=="equipment/armor/star-weapon"||route.StartsWith("equipment/armor/merge/",StringComparison.Ordinal)||route.StartsWith("equipment/gem/merge/",StringComparison.Ordinal));
+ public static bool Supports(string route)=>route!=null&&(route.StartsWith("bag/use/",StringComparison.Ordinal)||route.StartsWith("bag/merge-mount/",StringComparison.Ordinal)||route.StartsWith("bag/discard/",StringComparison.Ordinal)||route.StartsWith("equipment/armor/enhance/",StringComparison.Ordinal)||route.StartsWith("equipment/armor/star/",StringComparison.Ordinal)||route=="equipment/armor/star-weapon"||route.StartsWith("equipment/armor/merge/",StringComparison.Ordinal)||route.StartsWith("equipment/gem/merge/",StringComparison.Ordinal));
  public static Pending Load(string account)
  {
   string value=PlayerPrefs.GetString(Key(account),"");if(string.IsNullOrEmpty(value))return null;

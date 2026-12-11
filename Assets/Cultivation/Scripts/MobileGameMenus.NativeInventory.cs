@@ -376,7 +376,7 @@ public sealed partial class MobileGameMenus
   quantity.contentType=InputField.ContentType.IntegerNumber;
   OpenUI<Button>("Close").onClick.AddListener(CloseOpenItemsModal);
   OpenUI<Button>("Secondary").onClick.AddListener(()=>{if(openResultPage>0){openResultPage--;DrawOpenResult();}});
-  OpenUI<Button>("Max").onClick.AddListener(()=>{if(openQuantityItem!=null)quantity.text=Mathf.Min(MaxOpenQuantity,openQuantityItem.amount).ToString();});
+  OpenUI<Button>("Max").onClick.AddListener(()=>{if(openQuantityItem!=null)quantity.text=QuantityLimit(openQuantityItem).ToString();});
   OpenUI<Button>("Primary").onClick.AddListener(()=>
   {
    if(openResult!=null)
@@ -394,6 +394,7 @@ public sealed partial class MobileGameMenus
  void CloseOpenItemsModal()
  {
   if(openItemsModal)MobileUIPanelMotion.SetVisible(openItemsModal.gameObject,false);
+  mergingMountChests=false;
   openQuantityItem=null;
   openResult=null;
  }
@@ -411,23 +412,34 @@ public sealed partial class MobileGameMenus
   MobileUIPanelMotion.SetVisible(openItemsModal.gameObject,true);
  }
 
- void ShowOpenQuantity(Entry item)
+ static readonly string[] MountChestKeys={"mount","alienMount","mountBox3","mountBox4","mountBox5","mountBox6","mountBox7"};
+ bool mergingMountChests;
+ int QuantityLimit(Entry item)=>Mathf.Min(MaxOpenQuantity,mergingMountChests?item.amount/2:item.amount);
+
+ void ShowOpenQuantity(Entry item,bool merge=false)
  {
   if(!openItemsModal)return;
+  mergingMountChests=merge;
   openQuantityItem=item;
   openResult=null;
   LayoutOpenItems(false);
   OpenUI<Text>("Name").text=(GroupOf(item)==BagGroup.Training?"Dùng nhiều · ":"Mở nhiều · ")+item.name;
   OpenUI<Text>("Amount").text="Số lượng tối đa: "+Mathf.Min(item.amount,MaxOpenQuantity);
   OpenUI<Text>("Primary/Label").text=BagAction(item);
+  if(merge){
+   int tier=Array.IndexOf(MountChestKeys,item.key)+1;
+   OpenUI<Text>("Name").text=$"Ghép hòm tọa kỵ {tier} → {tier+1}";
+   OpenUI<Text>("Amount").text=$"2 hòm đổi 1 · Số hòm nhận tối đa: {QuantityLimit(item)}";
+   OpenUI<Text>("Primary/Label").text="Ghép";
+  }
   OpenUI<InputField>("Quantity").text="1";
  }
 
  void OpenConsumable(Entry item,int count)
  {
-  if(busy||count<1||count>Mathf.Min(item.amount,MaxOpenQuantity))
+  if(busy||count<1||count>QuantityLimit(item))
   {
-   if(openQuantityItem!=null)OpenUI<Text>("Amount").text="Nhập từ 1 đến "+Mathf.Min(item.amount,MaxOpenQuantity)+".";
+   if(openQuantityItem!=null)OpenUI<Text>("Amount").text="Nhập từ 1 đến "+QuantityLimit(item)+".";
    return;
   }
   string id=typeof(Heads).GetField(item.key)?.GetValue(bag?.itemHeads??new Heads()) as string;
@@ -439,7 +451,7 @@ public sealed partial class MobileGameMenus
    Draw();
    return;
   }
-  StartCoroutine(Mutate("bag/use/"+item.key,JsonUtility.ToJson(new Use{quantity=count,itemId=id})));
+  StartCoroutine(Mutate((mergingMountChests?"bag/merge-mount/":"bag/use/")+item.key,JsonUtility.ToJson(new Use{quantity=count,itemId=id})));
  }
 
  void ShowOpenResult(OpenResult result)
